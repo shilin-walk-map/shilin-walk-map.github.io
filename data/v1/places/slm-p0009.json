@@ -1,0 +1,210 @@
+{
+  "schemaVersion": "1.2.0",
+  "id": "slm-p0009",
+  "legacy": {
+    "collection": "stores",
+    "key": "辛發亭"
+  },
+  "entityType": "food_vendor",
+  "names": {
+    "zh-Hant": {
+      "value": "辛發亭",
+      "evidenceState": "imported",
+      "sourceRefs": [
+        "src-legacy-map"
+      ],
+      "observedOn": null,
+      "reviewAfter": null
+    }
+  },
+  "location": {
+    "address": {
+      "value": "臺北市士林區安平街1號",
+      "evidenceState": "historical_confirmation",
+      "sourceRefs": [
+        "src-legacy-map",
+        "src-address-confirmations",
+        "src-link-015",
+        "src-link-016"
+      ],
+      "observedOn": "2026-10-27",
+      "reviewAfter": "2026-11-26"
+    },
+    "geo": {
+      "value": null,
+      "evidenceState": "unknown",
+      "sourceRefs": [],
+      "observedOn": null,
+      "reviewAfter": null
+    },
+    "mapPoint": {
+      "x": 1216.8375932500742,
+      "y": 746.5974166474188,
+      "coordinateSpace": "shilin-illustration-1536x1608",
+      "isGeographic": false
+    }
+  },
+  "openingHours": {
+    "value": {
+      "timeZone": "Asia/Taipei",
+      "weekly": [
+        {
+          "dayOfWeek": 1,
+          "closed": false,
+          "intervals": [
+            {
+              "opens": "14:00",
+              "closes": "23:00",
+              "endsNextDay": false
+            }
+          ]
+        },
+        {
+          "dayOfWeek": 3,
+          "closed": false,
+          "intervals": [
+            {
+              "opens": "14:00",
+              "closes": "23:00",
+              "endsNextDay": false
+            }
+          ]
+        },
+        {
+          "dayOfWeek": 4,
+          "closed": false,
+          "intervals": [
+            {
+              "opens": "14:00",
+              "closes": "23:00",
+              "endsNextDay": false
+            }
+          ]
+        },
+        {
+          "dayOfWeek": 5,
+          "closed": false,
+          "intervals": [
+            {
+              "opens": "14:00",
+              "closes": "23:00",
+              "endsNextDay": false
+            }
+          ]
+        },
+        {
+          "dayOfWeek": 6,
+          "closed": false,
+          "intervals": [
+            {
+              "opens": "14:00",
+              "closes": "23:00",
+              "endsNextDay": false
+            }
+          ]
+        },
+        {
+          "dayOfWeek": 7,
+          "closed": false,
+          "intervals": [
+            {
+              "opens": "14:00",
+              "closes": "23:00",
+              "endsNextDay": false
+            }
+          ]
+        }
+      ],
+      "exceptions": [],
+      "unknownDays": [
+        2
+      ]
+    },
+    "evidenceState": "published_source",
+    "sourceRefs": [
+      "src-maps-20261218-slm-p0009"
+    ],
+    "observedOn": null,
+    "reviewAfter": null,
+    "checkedOn": "2026-12-18",
+    "sourcePublishedOn": null,
+    "coverage": "partial_schedule",
+    "notes": "Google 地圖刊載的一般時段，並非已確認每天都營業或今日會開門。固定公休另列，未找到可採用的官方公告即維持未知。 地圖顯示「休息」的週二未轉成固定公休，該日時段未知。"
+  },
+  "prices": {
+    "value": [
+      {
+        "itemName": "新鮮芒果雪片",
+        "currency": "TWD",
+        "amount": 170,
+        "unit": "份",
+        "channel": "in_store",
+        "seasonal": true
+      }
+    ],
+    "evidenceState": "published_source",
+    "sourceRefs": [
+      "src-web-20261218-home-andy"
+    ],
+    "observedOn": null,
+    "reviewAfter": null,
+    "checkedOn": "2026-12-18",
+    "sourcePublishedOn": null,
+    "coverage": "price_examples",
+    "notes": "只採實吃文章文字明載的門市範例；未確認實訪日期，季節限定不代表12月仍販售。"
+  },
+  "paymentMethods": {
+    "value": [
+      "cash"
+    ],
+    "evidenceState": "published_source",
+    "sourceRefs": [
+      "src-maps-20261218-slm-p0009"
+    ],
+    "observedOn": null,
+    "reviewAfter": null,
+    "checkedOn": "2026-12-18",
+    "sourcePublishedOn": null,
+    "coverage": "reported_cash_only",
+    "notes": "Google 地圖簡介明列「只收現金」；記為平台刊載，未向店家確認；未列出電子支付品牌。"
+  },
+  "operationalStatus": {
+    "value": null,
+    "evidenceState": "unknown",
+    "sourceRefs": [],
+    "observedOn": null,
+    "reviewAfter": null
+  },
+  "restroom": {
+    "value": null,
+    "evidenceState": "unknown",
+    "sourceRefs": [],
+    "observedOn": null,
+    "reviewAfter": null
+  },
+  "navigation": {
+    "google": "https://www.google.com/maps/dir/?api=1&destination=%E8%BE%9B%E7%99%BC%E4%BA%AD%E5%86%B0%E5%93%81%E5%90%8D%E5%BA%97+%E8%87%BA%E5%8C%97%E5%B8%82%E5%A3%AB%E6%9E%97%E5%8D%80%E5%AE%89%E5%B9%B3%E8%A1%971%E8%99%9F&travelmode=walking&dir_action=navigate",
+    "apple": "https://maps.apple.com/directions?destination=%E8%BE%9B%E7%99%BC%E4%BA%AD%E5%86%B0%E5%93%81%E5%90%8D%E5%BA%97+%E8%87%BA%E5%8C%97%E5%B8%82%E5%A3%AB%E6%9E%97%E5%8D%80%E5%AE%89%E5%B9%B3%E8%A1%971%E8%99%9F&mode=walking",
+    "googlePlaceId": {
+      "value": null,
+      "evidenceState": "unknown",
+      "sourceRefs": [],
+      "observedOn": null,
+      "reviewAfter": null
+    },
+    "targetLabel": "辛發亭冰品名店",
+    "liveListingVerified": false
+  },
+  "relationships": {
+    "operatorConnection": "not_assessed"
+  },
+  "recordUpdatedOn": "2026-12-18",
+  "researchCheckedOn": "2026-12-18",
+  "regularClosures": {
+    "value": null,
+    "evidenceState": "unknown",
+    "sourceRefs": [],
+    "observedOn": null,
+    "reviewAfter": null
+  }
+}

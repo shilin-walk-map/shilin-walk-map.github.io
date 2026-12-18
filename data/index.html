@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,follow"><title>士林夜市｜商家資料底座預覽</title><link rel="stylesheet" href="catalog.css"></head>
+<body><header><a href="../zh-hant/">士林夜市觀光地圖</a><span>資料底座 · 來源參考資料</span></header>
+<main><div class="eyebrow">LOCAL BUSINESS DATA · V1</div><h1>讓每個答案，都找得到依據。</h1><p class="intro">共用商家 ID、分店地址、多語標示與逐欄來源。先整理既有資料，再逐店建立營業時間、價格與付款方式。</p>
+<div class="notice">已於2026-12-18核對15家店的Google地圖與公開來源；未直接聯絡店家或現場查證。固定公休只採可讀的店家官方公告，未確認的一律未知。來源刊載內容、實訪日期與本次查閱日分開記錄。此頁保留逐欄來源與查閱日期。</div>
+<section class="stats" aria-label="資料概況"><div><strong>31</strong><span>店家與地標</span></div><div><strong>12</strong><span>編輯版本</span></div><div><strong>15</strong><span>已查閱公開資料的美食店</span></div><div><strong id="hours-count">—</strong><span>有來源的時段（含部分）</span></div></section>
+<section class="panel"><h2>第一批資料</h2><p>「有值」與「已確認現況」分開判斷。未知不代表沒有提供服務；地圖像素座標也不代表 GPS。</p>
+<form id="filters"><label>找店家或地址<input id="q" type="search" placeholder="例如：寒天、大南路、slm-p0002"></label><label>編輯版本<select id="edition"><option value="">全部店家與地標</option></select></label></form><p id="status" role="status">載入中…</p><div id="records"></div></section>
+<section class="panel"><h2>機器可讀入口</h2><p>這一版提供靜態 JSON 與依固定 ID 讀取單筆資料。尚未提供即時營業、附近店家或動態 API。</p><div class="links"><a href="v1/manifest.json">資料目錄 JSON</a><a href="v1/places.json">31 筆資料 JSON</a><a href="v1/editions.json">各版本 Top10</a><a href="v1/sources.json">來源索引</a><a href="v1/research.json">15家查閱結果與未知原因</a><a href="v1/changes.json">變動紀錄</a><a href="schemas/place.schema.json">欄位規格</a><a href="v1/quality.json">缺漏統計</a></div>
+<pre><code>node scripts/query-catalog.mjs --q 寒天 --edition jp
+node scripts/query-catalog.mjs --id slm-p0022</code></pre><p class="small">排名為編輯安排；寒天Q棒與本專案經營者有商業關係。多語副標沿用既有編輯文字，未標成官方店名或全部已獲當地來源查證。第三方圖片與文字未因本次整理取得開放授權。</p></section>
+<section class="milestones"><article><div class="eyebrow">3 個月 · 2027-03-18</div><h2>欄位與查證流程</h2><p>先補齊 15 家美食店的營業時間、價目範例、付款方式與地理座標，再擴及其餘店家及地標。每個欄位有來源、查證日期或明確的未知狀態。</p></article><article><div class="eyebrow">1 年 · 2027-12-18</div><h2>持續更新與查詢服務</h2><p>建立商家回報、複核、衝突處理與變更追蹤，再接動態查詢 API。AI 回答時能帶出來源、資料日期及待確認項目。</p></article></section>
+<footer>即時性取決於回報與查證流程，並非資料轉成 JSON 就會自動保持最新。</footer></main><script type="module" src="catalog-preview.mjs"></script></body></html>

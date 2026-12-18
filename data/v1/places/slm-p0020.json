@@ -1,0 +1,97 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "slm-p0020",
+  "legacy": {
+    "collection": "places",
+    "key": "tpac"
+  },
+  "entityType": "landmark",
+  "names": {
+    "zh-Hant": {
+      "value": "臺北表演藝術中心",
+      "evidenceState": "imported",
+      "sourceRefs": [
+        "src-legacy-map"
+      ],
+      "observedOn": null,
+      "reviewAfter": null
+    }
+  },
+  "location": {
+    "address": {
+      "value": "臺北市士林區劍潭路1號",
+      "evidenceState": "imported",
+      "sourceRefs": [
+        "src-legacy-map",
+        "src-link-036"
+      ],
+      "observedOn": "2026-10-27",
+      "reviewAfter": "2026-11-26"
+    },
+    "geo": {
+      "value": null,
+      "evidenceState": "unknown",
+      "sourceRefs": [],
+      "observedOn": null,
+      "reviewAfter": null
+    },
+    "mapPoint": {
+      "x": 1012,
+      "y": 1555,
+      "coordinateSpace": "shilin-illustration-1536x1608",
+      "isGeographic": false
+    }
+  },
+  "openingHours": {
+    "value": null,
+    "evidenceState": "unknown",
+    "sourceRefs": [],
+    "observedOn": null,
+    "reviewAfter": null
+  },
+  "prices": {
+    "value": null,
+    "evidenceState": "unknown",
+    "sourceRefs": [],
+    "observedOn": null,
+    "reviewAfter": null
+  },
+  "paymentMethods": {
+    "value": null,
+    "evidenceState": "unknown",
+    "sourceRefs": [],
+    "observedOn": null,
+    "reviewAfter": null
+  },
+  "operationalStatus": {
+    "value": null,
+    "evidenceState": "unknown",
+    "sourceRefs": [],
+    "observedOn": null,
+    "reviewAfter": null
+  },
+  "restroom": {
+    "value": null,
+    "evidenceState": "unknown",
+    "sourceRefs": [],
+    "observedOn": null,
+    "reviewAfter": null
+  },
+  "navigation": {
+    "google": "https://www.google.com/maps/dir/?api=1&destination=%E8%87%BA%E5%8C%97%E8%A1%A8%E6%BC%94%E8%97%9D%E8%A1%93%E4%B8%AD%E5%BF%83+%E8%87%BA%E5%8C%97%E5%B8%82%E5%A3%AB%E6%9E%97%E5%8D%80%E5%8A%8D%E6%BD%AD%E8%B7%AF1%E8%99%9F&travelmode=walking&dir_action=navigate",
+    "apple": "https://maps.apple.com/directions?destination=%E8%87%BA%E5%8C%97%E8%A1%A8%E6%BC%94%E8%97%9D%E8%A1%93%E4%B8%AD%E5%BF%83+%E8%87%BA%E5%8C%97%E5%B8%82%E5%A3%AB%E6%9E%97%E5%8D%80%E5%8A%8D%E6%BD%AD%E8%B7%AF1%E8%99%9F&mode=walking",
+    "googlePlaceId": {
+      "value": null,
+      "evidenceState": "unknown",
+      "sourceRefs": [],
+      "observedOn": null,
+      "reviewAfter": null
+    },
+    "targetLabel": "臺北表演藝術中心",
+    "liveListingVerified": false
+  },
+  "relationships": {
+    "operatorConnection": "not_assessed"
+  },
+  "recordUpdatedOn": "2026-12-18"
+}

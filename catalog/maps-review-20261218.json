@@ -1,0 +1,729 @@
+{
+  "checkedOn": "2026-12-18",
+  "method": "direct_browser_ui",
+  "merchantsContacted": 0,
+  "scope": 15,
+  "closedLabelsAreNotOfficialAnnouncements": true,
+  "records": [
+    {
+      "placeId": "slm-p0001",
+      "checkedOn": "2026-12-18",
+      "url": "https://www.google.com/maps/place/?q=place_id:ChIJ7eHIpLquQjQRA7-Zdc5fy7w",
+      "branchMatch": "name_and_address",
+      "listedAddress": "大南路52號",
+      "listedPhone": null,
+      "weeklyListing": [
+        {
+          "dayOfWeek": 1,
+          "display": "15:30–23:30",
+          "adoptedAsFixedClosure": false
+        },
+        {
+          "dayOfWeek": 2,
+          "display": "15:30–23:30",
+          "adoptedAsFixedClosure": false
+        },
+        {
+          "dayOfWeek": 3,
+          "display": "15:30–23:30",
+          "adoptedAsFixedClosure": false
+        },
+        {
+          "dayOfWeek": 4,
+          "display": "15:30–23:30",
+          "adoptedAsFixedClosure": false
+        },
+        {
+          "dayOfWeek": 5,
+          "display": "15:30–23:30",
+          "adoptedAsFixedClosure": false
+        },
+        {
+          "dayOfWeek": 6,
+          "display": "15:30–23:30",
+          "adoptedAsFixedClosure": false
+        },
+        {
+          "dayOfWeek": 7,
+          "display": "15:30–23:30",
+          "adoptedAsFixedClosure": false
+        }
+      ],
+      "paymentListing": "只收現金",
+      "rawUpdateLabel": null,
+      "priceReview": null
+    },
+    {
+      "placeId": "slm-p0002",
+      "checkedOn": "2026-12-18",
+      "url": "https://www.google.com/maps/search/?api=1&query=%E5%AF%92%E5%A4%A9Q%E6%A3%92%20%E5%A4%A7%E5%8D%97%E8%B7%AF126%E8%99%9F",
+      "branchMatch": "name_and_address",
+      "listedAddress": "大南路126號",
+      "listedPhone": null,
+      "weeklyListing": [
+        {
+          "dayOfWeek": 1,
+          "display": "18:00–22:00",
+          "adoptedAsFixedClosure": false
+        },
+        {
+          "dayOfWeek": 2,
+          "display": "18:00–22:00",
+          "adoptedAsFixedClosure": false
+        },
+        {
+          "dayOfWeek": 3,
+          "display": "18:00–22:00",
+          "adoptedAsFixedClosure": false
+        },
+        {
+          "dayOfWeek": 4,
+          "display": "18:00–22:00",
+          "adoptedAsFixedClosure": false
+        },
+        {
+          "dayOfWeek": 5,
+          "display": "18:00–22:30",
+          "adoptedAsFixedClosure": false
+        },
+        {
+          "dayOfWeek": 6,
+          "display": "17:00–22:30",
+          "adoptedAsFixedClosure": false
+        },
+        {
+          "dayOfWeek": 7,
+          "display": "17:00–22:00",
+          "adoptedAsFixedClosure": false
+        }
+      ],
+      "paymentListing": "只收現金",
+      "rawUpdateLabel": null,
+      "priceReview": null
+    },
+    {
+      "placeId": "slm-p0003",
+      "checkedOn": "2026-12-18",
+      "url": "https://www.google.com/maps/search/?api=1&query=%E5%A5%BD%E6%9C%8B%E5%8F%8B%E6%B6%BC%E9%BA%B5%20%E5%A4%A7%E5%8D%97%E8%B7%AF31%E8%99%9F",
+      "branchMatch": "name_and_address",
+      "listedAddress": "大南路31號",
+      "listedPhone": null,
+      "weeklyListing": [
+        {
+          "dayOfWeek": 1,
+          "display": "16:30–23:30",
+          "adoptedAsFixedClosure": false
+        },
+        {
+          "dayOfWeek": 2,
+          "display": "16:30–23:30",
+          "adoptedAsFixedClosure": false
+        },
+        {
+          "dayOfWeek": 3,
+          "display": "16:30–23:30",
+          "adoptedAsFixedClosure": false
+        },
+        {
+          "dayOfWeek": 4,
+          "display": "休息",
+          "adoptedAsFixedClosure": false
+        },
+        {
+          "dayOfWeek": 5,
+          "display": "16:30–23:30",
+          "adoptedAsFixedClosure": false
+        },
+        {
+          "dayOfWeek": 6,
+          "display": "16:30–23:30",
+          "adoptedAsFixedClosure": false
+        },
+        {
+          "dayOfWeek": 7,
+          "display": "16:30–23:30",
+          "adoptedAsFixedClosure": false
+        }
+      ],
+      "paymentListing": "只收現金",
+      "rawUpdateLabel": "3 週前已透過電話更新",
+      "priceReview": null
+    },
+    {
+      "placeId": "slm-p0004",
+      "checkedOn": "2026-12-18",
+      "url": "https://www.google.com/maps/search/?api=1&query=%E9%8D%BE%E5%AE%B6%E5%8E%9F%E4%B8%8A%E6%B5%B7%E7%94%9F%E7%85%8E%E5%8C%85%20%E5%B0%8F%E6%9D%B1%E8%A1%9738%E8%99%9F",
+      "branchMatch": "name_and_address",
+      "listedAddress": "小東街38號",
+      "listedPhone": null,
+      "weeklyListing": [
+        {
+          "dayOfWeek": 1,
+          "display": "15:00–20:00",
+          "adoptedAsFixedClosure": false
+        },
+        {
+          "dayOfWeek": 2,
+          "display": "15:00–20:00",
+          "adoptedAsFixedClosure": false
+        },
+        {
+          "dayOfWeek": 3,
+          "display": "休息",
+          "adoptedAsFixedClosure": false
+        },
+        {
+          "dayOfWeek": 4,
+          "display": "15:00–20:00",
+          "adoptedAsFixedClosure": false
+        },
+        {
+          "dayOfWeek": 5,
+          "display": "15:00–20:00",
+          "adoptedAsFixedClosure": false
+        },
+        {
+          "dayOfWeek": 6,
+          "display": "14:00–20:00",
+          "adoptedAsFixedClosure": false
+        },
+        {
+          "dayOfWeek": 7,
+          "display": "14:00–20:00",
+          "adoptedAsFixedClosure": false
+        }
+      ],
+      "paymentListing": "只收現金",
+      "rawUpdateLabel": null,
+      "priceReview": null
+    },
+    {
+      "placeId": "slm-p0005",
+      "checkedOn": "2026-12-18",
+      "url": "https://www.google.com/maps/search/?api=1&query=%E5%AE%B6%E9%84%89%E7%A2%B3%E7%83%A4%E9%9B%9E%E6%8E%92%20%E5%9F%BA%E6%B2%B3%E8%B7%AF1%E8%99%9F",
+      "branchMatch": "name_and_address",
+      "listedAddress": "基河路1號",
+      "listedPhone": null,
+      "weeklyListing": [
+        {
+          "dayOfWeek": 1,
+          "display": "16:00–00:00",
+          "adoptedAsFixedClosure": false
+        },
+        {
+          "dayOfWeek": 2,
+          "display": "16:00–00:00",
+          "adoptedAsFixedClosure": false
+        },
+        {
+          "dayOfWeek": 3,
+          "display": "16:00–00:00",
+          "adoptedAsFixedClosure": false
+        },
+        {
+          "dayOfWeek": 4,
+          "display": "16:00–00:00",
+          "adoptedAsFixedClosure": false
+        },
+        {
+          "dayOfWeek": 5,
+          "display": "16:00–00:00",
+          "adoptedAsFixedClosure": false
+        },
+        {
+          "dayOfWeek": 6,
+          "display": "16:00–00:00",
+          "adoptedAsFixedClosure": false
+        },
+        {
+          "dayOfWeek": 7,
+          "display": "16:00–00:00",
+          "adoptedAsFixedClosure": false
+        }
+      ],
+      "paymentListing": "只收現金",
+      "rawUpdateLabel": null,
+      "priceReview": null
+    },
+    {
+      "placeId": "slm-p0006",
+      "checkedOn": "2026-12-18",
+      "url": "https://www.google.com/maps/search/?api=1&query=%E8%B1%AA%E5%A4%A7%E5%A4%A7%E9%9B%9E%E6%8E%92%20%E5%9F%BA%E6%B2%B3%E8%B7%AF115%E8%99%9F",
+      "branchMatch": "name_and_address",
+      "listedAddress": "基河路115號",
+      "listedPhone": null,
+      "weeklyListing": [
+        {
+          "dayOfWeek": 1,
+          "display": "15:30–00:00",
+          "adoptedAsFixedClosure": false
+        },
+        {
+          "dayOfWeek": 2,
+          "display": "15:30–00:00",
+          "adoptedAsFixedClosure": false
+        },
+        {
+          "dayOfWeek": 3,
+          "display": "15:30–00:00",
+          "adoptedAsFixedClosure": false
+        },
+        {
+          "dayOfWeek": 4,
+          "display": "15:30–00:00",
+          "adoptedAsFixedClosure": false
+        },
+        {
+          "dayOfWeek": 5,
+          "display": "15:30–00:00",
+          "adoptedAsFixedClosure": false
+        },
+        {
+          "dayOfWeek": 6,
+          "display": "15:30–00:00",
+          "adoptedAsFixedClosure": false
+        },
+        {
+          "dayOfWeek": 7,
+          "display": "15:30–00:00",
+          "adoptedAsFixedClosure": false
+        }
+      ],
+      "paymentListing": "只收現金",
+      "rawUpdateLabel": null,
+      "priceReview": null
+    },
+    {
+      "placeId": "slm-p0007",
+      "checkedOn": "2026-12-18",
+      "url": "https://www.google.com/maps/place/陳記臘腸大香腸/@25.0882579,121.5240562,17z/data=!4m6!3m5!1s0x3442aeb072bd76a3:0xfa2ce9bfe10d4bc2!8m2!3d25.0882579!4d121.5240562!16s%2Fg%2F11dfv58t1w",
+      "branchMatch": "name_and_phone_only",
+      "listedAddress": null,
+      "listedPhone": "0931-259-046",
+      "weeklyListing": [
+        {
+          "dayOfWeek": 1,
+          "display": "16:00–00:00",
+          "adoptedAsFixedClosure": false
+        },
+        {
+          "dayOfWeek": 2,
+          "display": "16:00–00:00",
+          "adoptedAsFixedClosure": false
+        },
+        {
+          "dayOfWeek": 3,
+          "display": "16:00–00:00",
+          "adoptedAsFixedClosure": false
+        },
+        {
+          "dayOfWeek": 4,
+          "display": "16:00–00:00",
+          "adoptedAsFixedClosure": false
+        },
+        {
+          "dayOfWeek": 5,
+          "display": "16:00–00:00",
+          "adoptedAsFixedClosure": false
+        },
+        {
+          "dayOfWeek": 6,
+          "display": "16:00–00:00",
+          "adoptedAsFixedClosure": false
+        },
+        {
+          "dayOfWeek": 7,
+          "display": "16:00–00:00",
+          "adoptedAsFixedClosure": false
+        }
+      ],
+      "paymentListing": "只收現金",
+      "rawUpdateLabel": null,
+      "priceReview": "Google地圖菜單相片標2025年4月及2020年3月；部分價牌可能與相鄰攤位重疊，未確認近期同品項、同份量現價，維持未知。"
+    },
+    {
+      "placeId": "slm-p0008",
+      "checkedOn": "2026-12-18",
+      "url": "https://www.google.com/maps/search/?api=1&query=%E7%A6%8F%E5%B7%9E%E4%B8%96%E7%A5%96%E8%83%A1%E6%A4%92%E9%A4%85%E5%A3%AB%E6%9E%97%E5%BA%97%20%E5%A4%A7%E5%8D%97%E8%B7%AF45%E8%99%9F",
+      "branchMatch": "name_and_address",
+      "listedAddress": "大南路45號",
+      "listedPhone": null,
+      "weeklyListing": [
+        {
+          "dayOfWeek": 1,
+          "display": "16:00–00:00",
+          "adoptedAsFixedClosure": false
+        },
+        {
+          "dayOfWeek": 2,
+          "display": "16:00–00:00",
+          "adoptedAsFixedClosure": false
+        },
+        {
+          "dayOfWeek": 3,
+          "display": "16:00–00:00",
+          "adoptedAsFixedClosure": false
+        },
+        {
+          "dayOfWeek": 4,
+          "display": "16:00–00:00",
+          "adoptedAsFixedClosure": false
+        },
+        {
+          "dayOfWeek": 5,
+          "display": "16:00–00:00",
+          "adoptedAsFixedClosure": false
+        },
+        {
+          "dayOfWeek": 6,
+          "display": "16:00–00:00",
+          "adoptedAsFixedClosure": false
+        },
+        {
+          "dayOfWeek": 7,
+          "display": "16:00–00:00",
+          "adoptedAsFixedClosure": false
+        }
+      ],
+      "paymentListing": "只收現金",
+      "rawUpdateLabel": null,
+      "priceReview": "Google地圖菜單相片：2024年7月60元、2025年9月65元；未找到可確認現價的近期價牌，維持未知。"
+    },
+    {
+      "placeId": "slm-p0009",
+      "checkedOn": "2026-12-18",
+      "url": "https://www.google.com/maps/search/?api=1&query=%E8%BE%9B%E7%99%BC%E4%BA%AD%20%E5%AE%89%E5%B9%B3%E8%A1%971%E8%99%9F",
+      "branchMatch": "name_and_address",
+      "listedAddress": "安平街1號",
+      "listedPhone": null,
+      "weeklyListing": [
+        {
+          "dayOfWeek": 1,
+          "display": "14:00–23:00",
+          "adoptedAsFixedClosure": false
+        },
+        {
+          "dayOfWeek": 2,
+          "display": "休息",
+          "adoptedAsFixedClosure": false
+        },
+        {
+          "dayOfWeek": 3,
+          "display": "14:00–23:00",
+          "adoptedAsFixedClosure": false
+        },
+        {
+          "dayOfWeek": 4,
+          "display": "14:00–23:00",
+          "adoptedAsFixedClosure": false
+        },
+        {
+          "dayOfWeek": 5,
+          "display": "14:00–23:00",
+          "adoptedAsFixedClosure": false
+        },
+        {
+          "dayOfWeek": 6,
+          "display": "14:00–23:00",
+          "adoptedAsFixedClosure": false
+        },
+        {
+          "dayOfWeek": 7,
+          "display": "14:00–23:00",
+          "adoptedAsFixedClosure": false
+        }
+      ],
+      "paymentListing": "只收現金",
+      "rawUpdateLabel": null,
+      "priceReview": null
+    },
+    {
+      "placeId": "slm-p0010",
+      "checkedOn": "2026-12-18",
+      "url": "https://www.google.com/maps/place/?q=place_id:ChIJt7Z7iLquQjQRNTa4Q9T43IE",
+      "branchMatch": "name_and_address",
+      "listedAddress": "大南路136號",
+      "listedPhone": null,
+      "weeklyListing": [
+        {
+          "dayOfWeek": 1,
+          "display": "14:00–00:00",
+          "adoptedAsFixedClosure": false
+        },
+        {
+          "dayOfWeek": 2,
+          "display": "14:00–00:00",
+          "adoptedAsFixedClosure": false
+        },
+        {
+          "dayOfWeek": 3,
+          "display": "14:00–00:00",
+          "adoptedAsFixedClosure": false
+        },
+        {
+          "dayOfWeek": 4,
+          "display": "14:00–00:00",
+          "adoptedAsFixedClosure": false
+        },
+        {
+          "dayOfWeek": 5,
+          "display": "14:00–00:00",
+          "adoptedAsFixedClosure": false
+        },
+        {
+          "dayOfWeek": 6,
+          "display": "14:00–00:00",
+          "adoptedAsFixedClosure": false
+        },
+        {
+          "dayOfWeek": 7,
+          "display": "14:00–00:00",
+          "adoptedAsFixedClosure": false
+        }
+      ],
+      "paymentListing": "未列付款方式",
+      "rawUpdateLabel": null,
+      "priceReview": "大南二店兩張菜單相片皆標2024年12月，50／60元為歷史品項；未套用文林路其他店菜單，現價維持未知。"
+    },
+    {
+      "placeId": "slm-p0011",
+      "checkedOn": "2026-12-18",
+      "url": "https://www.google.com/maps/search/?api=1&query=%E6%B5%B7%E5%8F%8B%E5%8D%81%E5%85%A8%E6%8E%92%E9%AA%A8%20%E5%A4%A7%E6%9D%B1%E8%B7%AF49%E8%99%9F",
+      "branchMatch": "name_and_address",
+      "listedAddress": "大東路49號",
+      "listedPhone": null,
+      "weeklyListing": [
+        {
+          "dayOfWeek": 1,
+          "display": "15:00–00:00",
+          "adoptedAsFixedClosure": false
+        },
+        {
+          "dayOfWeek": 2,
+          "display": "休息",
+          "adoptedAsFixedClosure": false
+        },
+        {
+          "dayOfWeek": 3,
+          "display": "15:00–00:00",
+          "adoptedAsFixedClosure": false
+        },
+        {
+          "dayOfWeek": 4,
+          "display": "15:00–00:00",
+          "adoptedAsFixedClosure": false
+        },
+        {
+          "dayOfWeek": 5,
+          "display": "15:00–00:00",
+          "adoptedAsFixedClosure": false
+        },
+        {
+          "dayOfWeek": 6,
+          "display": "15:00–00:00",
+          "adoptedAsFixedClosure": false
+        },
+        {
+          "dayOfWeek": 7,
+          "display": "15:00–00:00",
+          "adoptedAsFixedClosure": false
+        }
+      ],
+      "paymentListing": "只收現金",
+      "rawUpdateLabel": null,
+      "priceReview": null
+    },
+    {
+      "placeId": "slm-p0012",
+      "checkedOn": "2026-12-18",
+      "url": "https://www.google.com/maps/search/?api=1&query=%E5%BF%A0%E8%AA%A0%E8%99%9F%E8%9A%B5%E4%BB%94%E7%85%8E%20%E5%A4%A7%E6%9D%B1%E8%B7%AF15%E4%B9%8B32%E8%99%9F",
+      "branchMatch": "name_and_address",
+      "listedAddress": "大東路15之32號",
+      "listedPhone": null,
+      "weeklyListing": [
+        {
+          "dayOfWeek": 1,
+          "display": "16:00–01:00",
+          "adoptedAsFixedClosure": false
+        },
+        {
+          "dayOfWeek": 2,
+          "display": "16:00–01:00",
+          "adoptedAsFixedClosure": false
+        },
+        {
+          "dayOfWeek": 3,
+          "display": "16:00–01:00",
+          "adoptedAsFixedClosure": false
+        },
+        {
+          "dayOfWeek": 4,
+          "display": "16:00–01:00",
+          "adoptedAsFixedClosure": false
+        },
+        {
+          "dayOfWeek": 5,
+          "display": "16:00–01:00",
+          "adoptedAsFixedClosure": false
+        },
+        {
+          "dayOfWeek": 6,
+          "display": "16:00–01:00",
+          "adoptedAsFixedClosure": false
+        },
+        {
+          "dayOfWeek": 7,
+          "display": "16:00–01:00",
+          "adoptedAsFixedClosure": false
+        }
+      ],
+      "paymentListing": "只收現金",
+      "rawUpdateLabel": null,
+      "priceReview": null
+    },
+    {
+      "placeId": "slm-p0013",
+      "checkedOn": "2026-12-18",
+      "url": "https://www.google.com/maps/place/?q=place_id:ChIJRWVo-K-uQjQR7BzO1JBMPKI",
+      "branchMatch": "name_and_address",
+      "listedAddress": "基河路1號",
+      "listedPhone": null,
+      "weeklyListing": [
+        {
+          "dayOfWeek": 1,
+          "display": "16:00–00:00",
+          "adoptedAsFixedClosure": false
+        },
+        {
+          "dayOfWeek": 2,
+          "display": "16:00–00:00",
+          "adoptedAsFixedClosure": false
+        },
+        {
+          "dayOfWeek": 3,
+          "display": "16:00–00:00",
+          "adoptedAsFixedClosure": false
+        },
+        {
+          "dayOfWeek": 4,
+          "display": "16:00–00:00",
+          "adoptedAsFixedClosure": false
+        },
+        {
+          "dayOfWeek": 5,
+          "display": "16:00–01:00",
+          "adoptedAsFixedClosure": false
+        },
+        {
+          "dayOfWeek": 6,
+          "display": "16:00–01:00",
+          "adoptedAsFixedClosure": false
+        },
+        {
+          "dayOfWeek": 7,
+          "display": "15:40–00:30",
+          "adoptedAsFixedClosure": false
+        }
+      ],
+      "paymentListing": "只收現金",
+      "rawUpdateLabel": null,
+      "priceReview": null
+    },
+    {
+      "placeId": "slm-p0014",
+      "checkedOn": "2026-12-18",
+      "url": "https://www.google.com/maps/search/?api=1&query=%E8%8A%B1%E8%97%8F%E9%9B%AA%20%E5%A4%A7%E5%8C%97%E8%B7%AF27%E8%99%9F",
+      "branchMatch": "name_and_address",
+      "listedAddress": "大北路27號",
+      "listedPhone": null,
+      "weeklyListing": [
+        {
+          "dayOfWeek": 1,
+          "display": "13:30–21:00",
+          "adoptedAsFixedClosure": false
+        },
+        {
+          "dayOfWeek": 2,
+          "display": "13:30–21:00",
+          "adoptedAsFixedClosure": false
+        },
+        {
+          "dayOfWeek": 3,
+          "display": "13:30–21:00",
+          "adoptedAsFixedClosure": false
+        },
+        {
+          "dayOfWeek": 4,
+          "display": "13:30–21:00",
+          "adoptedAsFixedClosure": false
+        },
+        {
+          "dayOfWeek": 5,
+          "display": "13:30–21:00",
+          "adoptedAsFixedClosure": false
+        },
+        {
+          "dayOfWeek": 6,
+          "display": "13:00–21:00",
+          "adoptedAsFixedClosure": false
+        },
+        {
+          "dayOfWeek": 7,
+          "display": "13:00–21:00",
+          "adoptedAsFixedClosure": false
+        }
+      ],
+      "paymentListing": "只收現金",
+      "rawUpdateLabel": "這個商家在 3 週前更新過",
+      "priceReview": null
+    },
+    {
+      "placeId": "slm-p0015",
+      "checkedOn": "2026-12-18",
+      "url": "https://www.google.com/maps/search/?api=1&query=%E7%AD%89%E7%AD%89%E7%87%92%20%E5%A4%A7%E5%8D%97%E8%B7%AF84%E8%99%9F",
+      "branchMatch": "name_and_address",
+      "listedAddress": "大南路84號",
+      "listedPhone": null,
+      "weeklyListing": [
+        {
+          "dayOfWeek": 1,
+          "display": "16:00–22:00",
+          "adoptedAsFixedClosure": false
+        },
+        {
+          "dayOfWeek": 2,
+          "display": "休息",
+          "adoptedAsFixedClosure": false
+        },
+        {
+          "dayOfWeek": 3,
+          "display": "16:00–22:00",
+          "adoptedAsFixedClosure": false
+        },
+        {
+          "dayOfWeek": 4,
+          "display": "16:00–22:00",
+          "adoptedAsFixedClosure": false
+        },
+        {
+          "dayOfWeek": 5,
+          "display": "16:00–23:00",
+          "adoptedAsFixedClosure": false
+        },
+        {
+          "dayOfWeek": 6,
+          "display": "16:00–23:00",
+          "adoptedAsFixedClosure": false
+        },
+        {
+          "dayOfWeek": 7,
+          "display": "16:00–22:00",
+          "adoptedAsFixedClosure": false
+        }
+      ],
+      "paymentListing": "只收現金",
+      "rawUpdateLabel": "這個商家在 4 週前更新過",
+      "priceReview": "店家帳號的菜單相片標2024年11月及2024年3月，單餡70／雙餡80；照片過舊，未確認現行門市價，維持未知。"
+    }
+  ]
+}

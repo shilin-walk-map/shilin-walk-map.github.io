@@ -1,0 +1,1053 @@
+[
+  {
+    "eventId": "evt-20261218-0001",
+    "placeId": "slm-p0001",
+    "type": "initial_import",
+    "recordedOn": "2026-12-18",
+    "effectiveOn": null,
+    "sourceRefs": [
+      "src-legacy-map"
+    ],
+    "previousSha256": null,
+    "resultSha256": "047d7fd1ba011b2a4d7406a9004592bdef74ce0b83d12f51d4a7e821ca5c49fc",
+    "note": "Initial import of existing data. Import date is not a verification date; earlier changes are not reconstructed."
+  },
+  {
+    "eventId": "evt-20261218-0002",
+    "placeId": "slm-p0002",
+    "type": "initial_import",
+    "recordedOn": "2026-12-18",
+    "effectiveOn": null,
+    "sourceRefs": [
+      "src-legacy-map"
+    ],
+    "previousSha256": null,
+    "resultSha256": "d5bf48e64292e8d17327b2c5eac6384472b4ec5df218d5e0dd3f1e3f56f58828",
+    "note": "Initial import of existing data. Import date is not a verification date; earlier changes are not reconstructed."
+  },
+  {
+    "eventId": "evt-20261218-0003",
+    "placeId": "slm-p0003",
+    "type": "initial_import",
+    "recordedOn": "2026-12-18",
+    "effectiveOn": null,
+    "sourceRefs": [
+      "src-legacy-map"
+    ],
+    "previousSha256": null,
+    "resultSha256": "9e47b44c5455040409144e9d565ae84a3733ce5c0ec1b0406a7509f7acfcfa7e",
+    "note": "Initial import of existing data. Import date is not a verification date; earlier changes are not reconstructed."
+  },
+  {
+    "eventId": "evt-20261218-0004",
+    "placeId": "slm-p0004",
+    "type": "initial_import",
+    "recordedOn": "2026-12-18",
+    "effectiveOn": null,
+    "sourceRefs": [
+      "src-legacy-map"
+    ],
+    "previousSha256": null,
+    "resultSha256": "f6f4df9632b8929501637c9a73039df9e73caf65c0157a53a923578a6e880c42",
+    "note": "Initial import of existing data. Import date is not a verification date; earlier changes are not reconstructed."
+  },
+  {
+    "eventId": "evt-20261218-0005",
+    "placeId": "slm-p0005",
+    "type": "initial_import",
+    "recordedOn": "2026-12-18",
+    "effectiveOn": null,
+    "sourceRefs": [
+      "src-legacy-map"
+    ],
+    "previousSha256": null,
+    "resultSha256": "d578d16b6e291b3861bd3a908b8d3a3ecb5b17ce9444b1c987b6db13b5e501f1",
+    "note": "Initial import of existing data. Import date is not a verification date; earlier changes are not reconstructed."
+  },
+  {
+    "eventId": "evt-20261218-0006",
+    "placeId": "slm-p0006",
+    "type": "initial_import",
+    "recordedOn": "2026-12-18",
+    "effectiveOn": null,
+    "sourceRefs": [
+      "src-legacy-map"
+    ],
+    "previousSha256": null,
+    "resultSha256": "94fc236ef9db378f15e5b8b83c09938a6e4e480ce45ec3d6b2240d451480174b",
+    "note": "Initial import of existing data. Import date is not a verification date; earlier changes are not reconstructed."
+  },
+  {
+    "eventId": "evt-20261218-0007",
+    "placeId": "slm-p0007",
+    "type": "initial_import",
+    "recordedOn": "2026-12-18",
+    "effectiveOn": null,
+    "sourceRefs": [
+      "src-legacy-map"
+    ],
+    "previousSha256": null,
+    "resultSha256": "4e8edb6884b7351d3d58b6100c264f9c5618b5cd1f85d6260a060e6bf1d44798",
+    "note": "Initial import of existing data. Import date is not a verification date; earlier changes are not reconstructed."
+  },
+  {
+    "eventId": "evt-20261218-0008",
+    "placeId": "slm-p0008",
+    "type": "initial_import",
+    "recordedOn": "2026-12-18",
+    "effectiveOn": null,
+    "sourceRefs": [
+      "src-legacy-map"
+    ],
+    "previousSha256": null,
+    "resultSha256": "b80813cf4028dcc47c477cce649a421f897d64ab3c5487b2393e6b82a26db029",
+    "note": "Initial import of existing data. Import date is not a verification date; earlier changes are not reconstructed."
+  },
+  {
+    "eventId": "evt-20261218-0009",
+    "placeId": "slm-p0009",
+    "type": "initial_import",
+    "recordedOn": "2026-12-18",
+    "effectiveOn": null,
+    "sourceRefs": [
+      "src-legacy-map"
+    ],
+    "previousSha256": null,
+    "resultSha256": "713218128e94ccf42a45a0e9ab793818f67af64dbb6137121e93d3278484ef95",
+    "note": "Initial import of existing data. Import date is not a verification date; earlier changes are not reconstructed."
+  },
+  {
+    "eventId": "evt-20261218-0010",
+    "placeId": "slm-p0010",
+    "type": "initial_import",
+    "recordedOn": "2026-12-18",
+    "effectiveOn": null,
+    "sourceRefs": [
+      "src-legacy-map"
+    ],
+    "previousSha256": null,
+    "resultSha256": "6e7fcabe32bae90e62383456b14729db95db83dddf056a4f4db55e545dc217df",
+    "note": "Initial import of existing data. Import date is not a verification date; earlier changes are not reconstructed."
+  },
+  {
+    "eventId": "evt-20261218-0011",
+    "placeId": "slm-p0011",
+    "type": "initial_import",
+    "recordedOn": "2026-12-18",
+    "effectiveOn": null,
+    "sourceRefs": [
+      "src-legacy-map"
+    ],
+    "previousSha256": null,
+    "resultSha256": "c923c304cd7e806b343adf60e5569f988e2f0c5d805c6092a68526a3809dcc8d",
+    "note": "Initial import of existing data. Import date is not a verification date; earlier changes are not reconstructed."
+  },
+  {
+    "eventId": "evt-20261218-0012",
+    "placeId": "slm-p0012",
+    "type": "initial_import",
+    "recordedOn": "2026-12-18",
+    "effectiveOn": null,
+    "sourceRefs": [
+      "src-legacy-map"
+    ],
+    "previousSha256": null,
+    "resultSha256": "4e841acff4acc7cc8222f269cfa7198c9f5000d4fd0950823e31ec9bf3a2169d",
+    "note": "Initial import of existing data. Import date is not a verification date; earlier changes are not reconstructed."
+  },
+  {
+    "eventId": "evt-20261218-0013",
+    "placeId": "slm-p0013",
+    "type": "initial_import",
+    "recordedOn": "2026-12-18",
+    "effectiveOn": null,
+    "sourceRefs": [
+      "src-legacy-map"
+    ],
+    "previousSha256": null,
+    "resultSha256": "b575a3885a059cf47244b36f8cd4f5552d119f2c56ec5f9d389a7d302eda8622",
+    "note": "Initial import of existing data. Import date is not a verification date; earlier changes are not reconstructed."
+  },
+  {
+    "eventId": "evt-20261218-0014",
+    "placeId": "slm-p0014",
+    "type": "initial_import",
+    "recordedOn": "2026-12-18",
+    "effectiveOn": null,
+    "sourceRefs": [
+      "src-legacy-map"
+    ],
+    "previousSha256": null,
+    "resultSha256": "71a014ff82eeb1e1175db7476b90e3e29837aa484390a34db3e5a7edb0cb04ed",
+    "note": "Initial import of existing data. Import date is not a verification date; earlier changes are not reconstructed."
+  },
+  {
+    "eventId": "evt-20261218-0015",
+    "placeId": "slm-p0015",
+    "type": "initial_import",
+    "recordedOn": "2026-12-18",
+    "effectiveOn": null,
+    "sourceRefs": [
+      "src-legacy-map"
+    ],
+    "previousSha256": null,
+    "resultSha256": "a9492d8d2237a4cf0cee85b3f609019c94c1e936e09330b7607a392892956e49",
+    "note": "Initial import of existing data. Import date is not a verification date; earlier changes are not reconstructed."
+  },
+  {
+    "eventId": "evt-20261218-0016",
+    "placeId": "slm-p0016",
+    "type": "initial_import",
+    "recordedOn": "2026-12-18",
+    "effectiveOn": null,
+    "sourceRefs": [
+      "src-legacy-map"
+    ],
+    "previousSha256": null,
+    "resultSha256": "1319f82a759c831bb9387520da1b4bc28cbda04a56950592c8825b57aed5f987",
+    "note": "Initial import of existing data. Import date is not a verification date; earlier changes are not reconstructed."
+  },
+  {
+    "eventId": "evt-20261218-0017",
+    "placeId": "slm-p0017",
+    "type": "initial_import",
+    "recordedOn": "2026-12-18",
+    "effectiveOn": null,
+    "sourceRefs": [
+      "src-legacy-map"
+    ],
+    "previousSha256": null,
+    "resultSha256": "8c119bb63c69252516788c7599ec44b1530dc9ce53c17c879b7bbd85d670d60a",
+    "note": "Initial import of existing data. Import date is not a verification date; earlier changes are not reconstructed."
+  },
+  {
+    "eventId": "evt-20261218-0018",
+    "placeId": "slm-p0018",
+    "type": "initial_import",
+    "recordedOn": "2026-12-18",
+    "effectiveOn": null,
+    "sourceRefs": [
+      "src-legacy-map"
+    ],
+    "previousSha256": null,
+    "resultSha256": "0a94a668d8b469e8fd2384629c601e33b41c5a009a8c30fe01e7be2d052ac424",
+    "note": "Initial import of existing data. Import date is not a verification date; earlier changes are not reconstructed."
+  },
+  {
+    "eventId": "evt-20261218-0019",
+    "placeId": "slm-p0019",
+    "type": "initial_import",
+    "recordedOn": "2026-12-18",
+    "effectiveOn": null,
+    "sourceRefs": [
+      "src-legacy-map"
+    ],
+    "previousSha256": null,
+    "resultSha256": "9713b91152f972c624fb544d23800129493ec30c69d582d2451dd43072d1a05c",
+    "note": "Initial import of existing data. Import date is not a verification date; earlier changes are not reconstructed."
+  },
+  {
+    "eventId": "evt-20261218-0020",
+    "placeId": "slm-p0020",
+    "type": "initial_import",
+    "recordedOn": "2026-12-18",
+    "effectiveOn": null,
+    "sourceRefs": [
+      "src-legacy-map"
+    ],
+    "previousSha256": null,
+    "resultSha256": "aa02c349633aeb98fc2b367fca4cafab2e71c3865214e0d7aeac100759385b54",
+    "note": "Initial import of existing data. Import date is not a verification date; earlier changes are not reconstructed."
+  },
+  {
+    "eventId": "evt-20261218-0021",
+    "placeId": "slm-p0021",
+    "type": "initial_import",
+    "recordedOn": "2026-12-18",
+    "effectiveOn": null,
+    "sourceRefs": [
+      "src-legacy-map"
+    ],
+    "previousSha256": null,
+    "resultSha256": "6c6b9400ebf26266c6a4e1d29a00ae6ecb773f81e95d9fd7428056ad855e7596",
+    "note": "Initial import of existing data. Import date is not a verification date; earlier changes are not reconstructed."
+  },
+  {
+    "eventId": "evt-20261218-0022",
+    "placeId": "slm-p0022",
+    "type": "initial_import",
+    "recordedOn": "2026-12-18",
+    "effectiveOn": null,
+    "sourceRefs": [
+      "src-legacy-map"
+    ],
+    "previousSha256": null,
+    "resultSha256": "38f878f647321d95cd229c00c8b9aebc4d1c936eeccae1772e116f763b9254c8",
+    "note": "Initial import of existing data. Import date is not a verification date; earlier changes are not reconstructed."
+  },
+  {
+    "eventId": "evt-20261218-0023",
+    "placeId": "slm-p0023",
+    "type": "initial_import",
+    "recordedOn": "2026-12-18",
+    "effectiveOn": null,
+    "sourceRefs": [
+      "src-legacy-map"
+    ],
+    "previousSha256": null,
+    "resultSha256": "6cdce3c1f38e9f7fb6a0c70cd099a3804482858d82a6971b8ebc35f0c690abab",
+    "note": "Initial import of existing data. Import date is not a verification date; earlier changes are not reconstructed."
+  },
+  {
+    "eventId": "evt-20261218-0024",
+    "placeId": "slm-p0024",
+    "type": "initial_import",
+    "recordedOn": "2026-12-18",
+    "effectiveOn": null,
+    "sourceRefs": [
+      "src-legacy-map"
+    ],
+    "previousSha256": null,
+    "resultSha256": "43e0d9e0e0bba61ebdfac36d38230f64f1d0b679fd300d8f1d67336f76cd85e0",
+    "note": "Initial import of existing data. Import date is not a verification date; earlier changes are not reconstructed."
+  },
+  {
+    "eventId": "evt-20261218-0025",
+    "placeId": "slm-p0025",
+    "type": "initial_import",
+    "recordedOn": "2026-12-18",
+    "effectiveOn": null,
+    "sourceRefs": [
+      "src-legacy-map"
+    ],
+    "previousSha256": null,
+    "resultSha256": "a6e5464ff4b0c45aed81bdd47d9bd9c30cc386b982fe6789bff8f00f99f6b4ac",
+    "note": "Initial import of existing data. Import date is not a verification date; earlier changes are not reconstructed."
+  },
+  {
+    "eventId": "evt-20261218-0026",
+    "placeId": "slm-p0026",
+    "type": "initial_import",
+    "recordedOn": "2026-12-18",
+    "effectiveOn": null,
+    "sourceRefs": [
+      "src-legacy-map"
+    ],
+    "previousSha256": null,
+    "resultSha256": "69aa5596b93fefca411f78fcd810798070875961d11d033bbe6b662d88a2817a",
+    "note": "Initial import of existing data. Import date is not a verification date; earlier changes are not reconstructed."
+  },
+  {
+    "eventId": "evt-20261218-0027",
+    "placeId": "slm-p0027",
+    "type": "initial_import",
+    "recordedOn": "2026-12-18",
+    "effectiveOn": null,
+    "sourceRefs": [
+      "src-legacy-map"
+    ],
+    "previousSha256": null,
+    "resultSha256": "e619094cb9c671320d32f37a92c4784dbd65d06ac6577a329942611a256341c8",
+    "note": "Initial import of existing data. Import date is not a verification date; earlier changes are not reconstructed."
+  },
+  {
+    "eventId": "evt-20261218-0028",
+    "placeId": "slm-p0028",
+    "type": "initial_import",
+    "recordedOn": "2026-12-18",
+    "effectiveOn": null,
+    "sourceRefs": [
+      "src-legacy-map"
+    ],
+    "previousSha256": null,
+    "resultSha256": "97333ec3a3afc9c6b209bbd6c5070c4c3930d220c5b61ac5197de7d93becc432",
+    "note": "Initial import of existing data. Import date is not a verification date; earlier changes are not reconstructed."
+  },
+  {
+    "eventId": "evt-20261218-0029",
+    "placeId": "slm-p0029",
+    "type": "initial_import",
+    "recordedOn": "2026-12-18",
+    "effectiveOn": null,
+    "sourceRefs": [
+      "src-legacy-map"
+    ],
+    "previousSha256": null,
+    "resultSha256": "c0c1937a6bbdce1546ecb3f307ec79ceed366b65235b4501d8e814e8c95ffe10",
+    "note": "Initial import of existing data. Import date is not a verification date; earlier changes are not reconstructed."
+  },
+  {
+    "eventId": "evt-20261218-0030",
+    "placeId": "slm-p0030",
+    "type": "initial_import",
+    "recordedOn": "2026-12-18",
+    "effectiveOn": null,
+    "sourceRefs": [
+      "src-legacy-map"
+    ],
+    "previousSha256": null,
+    "resultSha256": "336979a5d550df88eadd7d28537d9989c35b4ac7952d82845605e537e6fe8df4",
+    "note": "Initial import of existing data. Import date is not a verification date; earlier changes are not reconstructed."
+  },
+  {
+    "eventId": "evt-20261218-0031",
+    "placeId": "slm-p0031",
+    "type": "initial_import",
+    "recordedOn": "2026-12-18",
+    "effectiveOn": null,
+    "sourceRefs": [
+      "src-legacy-map"
+    ],
+    "previousSha256": null,
+    "resultSha256": "df2a959c5e2d41bf9d87507c65103fbe731cdce946de01c5cdd7800d30b5daa5",
+    "note": "Initial import of existing data. Import date is not a verification date; earlier changes are not reconstructed."
+  },
+  {
+    "eventId": "evt-web-20261218-slm-p0001",
+    "placeId": "slm-p0001",
+    "type": "public_source_research",
+    "recordedOn": "2026-12-18",
+    "effectiveOn": null,
+    "sourceRefs": [
+      "src-web-20261218-ahui-carol",
+      "src-web-20261218-ahui-darren",
+      "src-web-20261218-ahui-city",
+      "src-web-20261218-ahui-jun",
+      "src-web-20261218-ahui-shark"
+    ],
+    "previousSha256": "047d7fd1ba011b2a4d7406a9004592bdef74ce0b83d12f51d4a7e821ca5c49fc",
+    "resultSha256": "e89160c0b1c4fb9de072b6d8a46927f7b0920faf0f818cf5c3e6719ccdde0462",
+    "changedFields": [
+      "schemaVersion",
+      "researchCheckedOn",
+      "openingHours",
+      "paymentMethods"
+    ],
+    "note": "Read public sources; not a merchant call or on-site verification. Source publication dates and retrieval dates are distinct. Unknown/conflicting assertions remain null."
+  },
+  {
+    "eventId": "evt-web-20261218-slm-p0002",
+    "placeId": "slm-p0002",
+    "type": "public_source_research",
+    "recordedOn": "2026-12-18",
+    "effectiveOn": null,
+    "sourceRefs": [
+      "src-web-20261218-agar-auto",
+      "src-web-20261218-agar-index",
+      "src-web-20261218-agar-old"
+    ],
+    "previousSha256": "d5bf48e64292e8d17327b2c5eac6384472b4ec5df218d5e0dd3f1e3f56f58828",
+    "resultSha256": "4b27d7b8343e543a1ccca648ce9365b652a399e13a217a1dfb7e1b5259fc2aaf",
+    "changedFields": [
+      "schemaVersion",
+      "researchCheckedOn"
+    ],
+    "note": "Read public sources; not a merchant call or on-site verification. Source publication dates and retrieval dates are distinct. Unknown/conflicting assertions remain null."
+  },
+  {
+    "eventId": "evt-web-20261218-slm-p0003",
+    "placeId": "slm-p0003",
+    "type": "public_source_research",
+    "recordedOn": "2026-12-18",
+    "effectiveOn": null,
+    "sourceRefs": [
+      "src-web-20261218-good-city",
+      "src-web-20261218-good-michelin",
+      "src-web-20261218-good-tvbs",
+      "src-web-20261218-good-whitney"
+    ],
+    "previousSha256": "9e47b44c5455040409144e9d565ae84a3733ce5c0ec1b0406a7509f7acfcfa7e",
+    "resultSha256": "6395791c8a6e38e310102f3f4566994189ceabea696cb6f5dd5b039db9ae6a52",
+    "changedFields": [
+      "schemaVersion",
+      "researchCheckedOn",
+      "openingHours",
+      "prices",
+      "paymentMethods"
+    ],
+    "note": "Read public sources; not a merchant call or on-site verification. Source publication dates and retrieval dates are distinct. Unknown/conflicting assertions remain null."
+  },
+  {
+    "eventId": "evt-web-20261218-slm-p0004",
+    "placeId": "slm-p0004",
+    "type": "public_source_research",
+    "recordedOn": "2026-12-18",
+    "effectiveOn": null,
+    "sourceRefs": [
+      "src-web-20261218-zhong-michelin",
+      "src-web-20261218-zhong-girls",
+      "src-web-20261218-zhong-k"
+    ],
+    "previousSha256": "f6f4df9632b8929501637c9a73039df9e73caf65c0157a53a923578a6e880c42",
+    "resultSha256": "db5ba0d8377fac86c70544d349baf550038e1fc0a94a2c464ce2d93993cbb5aa",
+    "changedFields": [
+      "schemaVersion",
+      "researchCheckedOn",
+      "openingHours",
+      "prices",
+      "paymentMethods"
+    ],
+    "note": "Read public sources; not a merchant call or on-site verification. Source publication dates and retrieval dates are distinct. Unknown/conflicting assertions remain null."
+  },
+  {
+    "eventId": "evt-web-20261218-slm-p0005",
+    "placeId": "slm-p0005",
+    "type": "public_source_research",
+    "recordedOn": "2026-12-18",
+    "effectiveOn": null,
+    "sourceRefs": [
+      "src-web-20261218-home-andy",
+      "src-web-20261218-home-lupanda",
+      "src-web-20261218-home-nownews"
+    ],
+    "previousSha256": "d578d16b6e291b3861bd3a908b8d3a3ecb5b17ce9444b1c987b6db13b5e501f1",
+    "resultSha256": "c8157fd2c4bb9e614e91de17e33ac0be74a340e4f353dc17cae7ffea975326ed",
+    "changedFields": [
+      "schemaVersion",
+      "researchCheckedOn",
+      "openingHours",
+      "prices"
+    ],
+    "note": "Read public sources; not a merchant call or on-site verification. Source publication dates and retrieval dates are distinct. Unknown/conflicting assertions remain null."
+  },
+  {
+    "eventId": "evt-web-20261218-slm-p0006",
+    "placeId": "slm-p0006",
+    "type": "public_source_research",
+    "recordedOn": "2026-12-18",
+    "effectiveOn": null,
+    "sourceRefs": [
+      "src-web-20261218-home-andy",
+      "src-web-20261218-hot-baliman"
+    ],
+    "previousSha256": "94fc236ef9db378f15e5b8b83c09938a6e4e480ce45ec3d6b2240d451480174b",
+    "resultSha256": "a6218d262473680aa412a35d588d97aa985969c4d9c3a449686456f541e6f5cb",
+    "changedFields": [
+      "schemaVersion",
+      "researchCheckedOn",
+      "openingHours",
+      "prices",
+      "paymentMethods"
+    ],
+    "note": "Read public sources; not a merchant call or on-site verification. Source publication dates and retrieval dates are distinct. Unknown/conflicting assertions remain null."
+  },
+  {
+    "eventId": "evt-web-20261218-slm-p0007",
+    "placeId": "slm-p0007",
+    "type": "public_source_research",
+    "recordedOn": "2026-12-18",
+    "effectiveOn": null,
+    "sourceRefs": [
+      "src-web-20261218-chen-tabelog",
+      "src-web-20261218-chen-tripool"
+    ],
+    "previousSha256": "4e8edb6884b7351d3d58b6100c264f9c5618b5cd1f85d6260a060e6bf1d44798",
+    "resultSha256": "e6286b9848d12935d379a7e5974759381f6df6db17649874c48a8e3179754291",
+    "changedFields": [
+      "schemaVersion",
+      "researchCheckedOn"
+    ],
+    "note": "Read public sources; not a merchant call or on-site verification. Source publication dates and retrieval dates are distinct. Unknown/conflicting assertions remain null."
+  },
+  {
+    "eventId": "evt-web-20261218-slm-p0008",
+    "placeId": "slm-p0008",
+    "type": "public_source_research",
+    "recordedOn": "2026-12-18",
+    "effectiveOn": null,
+    "sourceRefs": [
+      "src-web-20261218-fuzhou-openrice",
+      "src-web-20261218-fuzhou-tabelog",
+      "src-web-20261218-fuzhou-taiwanderers"
+    ],
+    "previousSha256": "b80813cf4028dcc47c477cce649a421f897d64ab3c5487b2393e6b82a26db029",
+    "resultSha256": "055000fa89e2c8a4f4230434348029d46dbe94703765fe14b94ce5ff8b85d0dc",
+    "changedFields": [
+      "schemaVersion",
+      "researchCheckedOn",
+      "openingHours",
+      "paymentMethods"
+    ],
+    "note": "Read public sources; not a merchant call or on-site verification. Source publication dates and retrieval dates are distinct. Unknown/conflicting assertions remain null."
+  },
+  {
+    "eventId": "evt-web-20261218-slm-p0009",
+    "placeId": "slm-p0009",
+    "type": "public_source_research",
+    "recordedOn": "2026-12-18",
+    "effectiveOn": null,
+    "sourceRefs": [
+      "src-web-20261218-home-andy",
+      "src-web-20261218-xin-auto",
+      "src-web-20261218-xin-openrice"
+    ],
+    "previousSha256": "713218128e94ccf42a45a0e9ab793818f67af64dbb6137121e93d3278484ef95",
+    "resultSha256": "88a2282bfce8d910450917cbdf6bd8c98f5bd41053f1b28e187e68a8997960ec",
+    "changedFields": [
+      "schemaVersion",
+      "researchCheckedOn",
+      "prices",
+      "paymentMethods"
+    ],
+    "note": "Read public sources; not a merchant call or on-site verification. Source publication dates and retrieval dates are distinct. Unknown/conflicting assertions remain null."
+  },
+  {
+    "eventId": "evt-web-20261218-slm-p0010",
+    "placeId": "slm-p0010",
+    "type": "public_source_research",
+    "recordedOn": "2026-12-18",
+    "effectiveOn": null,
+    "sourceRefs": [
+      "src-web-20261218-wang-footinder"
+    ],
+    "previousSha256": "6e7fcabe32bae90e62383456b14729db95db83dddf056a4f4db55e545dc217df",
+    "resultSha256": "2fd93c17f026ec417163c3e5fb84ae8018f87897c915e0350865e1b43878e37c",
+    "changedFields": [
+      "schemaVersion",
+      "researchCheckedOn"
+    ],
+    "note": "Read public sources; not a merchant call or on-site verification. Source publication dates and retrieval dates are distinct. Unknown/conflicting assertions remain null."
+  },
+  {
+    "eventId": "evt-web-20261218-slm-p0011",
+    "placeId": "slm-p0011",
+    "type": "public_source_research",
+    "recordedOn": "2026-12-18",
+    "effectiveOn": null,
+    "sourceRefs": [
+      "src-web-20261218-hai-claire",
+      "src-web-20261218-hai-udn",
+      "src-web-20261218-hai-openrice"
+    ],
+    "previousSha256": "c923c304cd7e806b343adf60e5569f988e2f0c5d805c6092a68526a3809dcc8d",
+    "resultSha256": "3d511a07405af9639bdae11de1f24a148c2d4112c0450e18be059e6af2298a1c",
+    "changedFields": [
+      "schemaVersion",
+      "researchCheckedOn",
+      "openingHours",
+      "prices",
+      "paymentMethods"
+    ],
+    "note": "Read public sources; not a merchant call or on-site verification. Source publication dates and retrieval dates are distinct. Unknown/conflicting assertions remain null."
+  },
+  {
+    "eventId": "evt-web-20261218-slm-p0012",
+    "placeId": "slm-p0012",
+    "type": "public_source_research",
+    "recordedOn": "2026-12-18",
+    "effectiveOn": null,
+    "sourceRefs": [
+      "src-web-20261218-loyal-andy",
+      "src-web-20261218-loyal-afu",
+      "src-web-20261218-loyal-openrice",
+      "src-web-20261218-home-nownews",
+      "src-web-20261218-loyal-conflict"
+    ],
+    "previousSha256": "4e841acff4acc7cc8222f269cfa7198c9f5000d4fd0950823e31ec9bf3a2169d",
+    "resultSha256": "f56117c2c31ae1afdf2f41bf4cbbd530899b941e631e7c6edfcc62a7017eafc3",
+    "changedFields": [
+      "schemaVersion",
+      "researchCheckedOn",
+      "prices",
+      "paymentMethods"
+    ],
+    "note": "Read public sources; not a merchant call or on-site verification. Source publication dates and retrieval dates are distinct. Unknown/conflicting assertions remain null."
+  },
+  {
+    "eventId": "evt-web-20261218-slm-p0013",
+    "placeId": "slm-p0013",
+    "type": "public_source_research",
+    "recordedOn": "2026-12-18",
+    "effectiveOn": null,
+    "sourceRefs": [
+      "src-web-20261218-prince-tenjo",
+      "src-web-20261218-prince-1111",
+      "src-web-20261218-prince-other"
+    ],
+    "previousSha256": "b575a3885a059cf47244b36f8cd4f5552d119f2c56ec5f9d389a7d302eda8622",
+    "resultSha256": "d0b5e170dbe20c77a02c402d7f70edc996aba913d5c4463d6d704b63a2de6acf",
+    "changedFields": [
+      "schemaVersion",
+      "researchCheckedOn",
+      "prices"
+    ],
+    "note": "Read public sources; not a merchant call or on-site verification. Source publication dates and retrieval dates are distinct. Unknown/conflicting assertions remain null."
+  },
+  {
+    "eventId": "evt-web-20261218-slm-p0014",
+    "placeId": "slm-p0014",
+    "type": "public_source_research",
+    "recordedOn": "2026-12-18",
+    "effectiveOn": null,
+    "sourceRefs": [
+      "src-web-20261218-flower-mirror",
+      "src-web-20261218-flower-wanteat",
+      "src-web-20261218-flower-oldpay"
+    ],
+    "previousSha256": "71a014ff82eeb1e1175db7476b90e3e29837aa484390a34db3e5a7edb0cb04ed",
+    "resultSha256": "319ad71c375fa57a45f1e1602e34d07ab0d37ba096e8bb64274848928f864c71",
+    "changedFields": [
+      "schemaVersion",
+      "researchCheckedOn",
+      "openingHours",
+      "prices"
+    ],
+    "note": "Read public sources; not a merchant call or on-site verification. Source publication dates and retrieval dates are distinct. Unknown/conflicting assertions remain null."
+  },
+  {
+    "eventId": "evt-web-20261218-slm-p0015",
+    "placeId": "slm-p0015",
+    "type": "public_source_research",
+    "recordedOn": "2026-12-18",
+    "effectiveOn": null,
+    "sourceRefs": [
+      "src-web-20261218-deng-official",
+      "src-web-20261218-deng-openrice",
+      "src-web-20261218-deng-uber"
+    ],
+    "previousSha256": "a9492d8d2237a4cf0cee85b3f609019c94c1e936e09330b7607a392892956e49",
+    "resultSha256": "5c669730d49bfb3faa266a61c9181e06d439f4ded38ed36d2767e01db7f57b9e",
+    "changedFields": [
+      "schemaVersion",
+      "researchCheckedOn",
+      "paymentMethods"
+    ],
+    "note": "Read public sources; not a merchant call or on-site verification. Source publication dates and retrieval dates are distinct. Unknown/conflicting assertions remain null."
+  },
+  {
+    "eventId": "evt-maps-20261218-slm-p0001",
+    "placeId": "slm-p0001",
+    "type": "public_maps_research_and_closure_policy",
+    "recordedOn": "2026-12-18",
+    "effectiveOn": null,
+    "sourceRefs": [
+      "src-web-20261218-ahui-carol",
+      "src-web-20261218-ahui-darren",
+      "src-web-20261218-ahui-city",
+      "src-maps-20261218-slm-p0001",
+      "src-web-20261218-ahui-jun",
+      "src-web-20261218-ahui-shark",
+      "src-maps-20261218-ahui-menu-photo"
+    ],
+    "previousSha256": "e89160c0b1c4fb9de072b6d8a46927f7b0920faf0f818cf5c3e6719ccdde0462",
+    "resultSha256": "7f6f980785ab3306943603a15c70b99035cab80322cedc64a9ea0a1204c63518",
+    "changedFields": [
+      "schemaVersion",
+      "openingHours",
+      "prices",
+      "paymentMethods",
+      "regularClosures"
+    ],
+    "note": "Read public Google Maps UI; not a merchant call or visit. Unconfirmed closure days remain unknown. Previous research preserved, including prior third-party closure claims."
+  },
+  {
+    "eventId": "evt-maps-20261218-slm-p0002",
+    "placeId": "slm-p0002",
+    "type": "public_maps_research_and_closure_policy",
+    "recordedOn": "2026-12-18",
+    "effectiveOn": null,
+    "sourceRefs": [
+      "src-web-20261218-agar-auto",
+      "src-web-20261218-agar-index",
+      "src-web-20261218-agar-old",
+      "src-maps-20261218-slm-p0002",
+      "src-maps-20261218-agar-official-menu"
+    ],
+    "previousSha256": "4b27d7b8343e543a1ccca648ce9365b652a399e13a217a1dfb7e1b5259fc2aaf",
+    "resultSha256": "136b00a6f90f9888cacea631bee715e7ae82fb63b3f6f9849f4746945ebd60b4",
+    "changedFields": [
+      "schemaVersion",
+      "openingHours",
+      "prices",
+      "paymentMethods",
+      "regularClosures"
+    ],
+    "note": "Read public Google Maps UI; not a merchant call or visit. Unconfirmed closure days remain unknown. Previous research preserved, including prior third-party closure claims."
+  },
+  {
+    "eventId": "evt-maps-20261218-slm-p0003",
+    "placeId": "slm-p0003",
+    "type": "public_maps_research_and_closure_policy",
+    "recordedOn": "2026-12-18",
+    "effectiveOn": null,
+    "sourceRefs": [
+      "src-web-20261218-good-city",
+      "src-web-20261218-good-michelin",
+      "src-web-20261218-good-tvbs",
+      "src-web-20261218-good-whitney",
+      "src-maps-20261218-slm-p0003"
+    ],
+    "previousSha256": "6395791c8a6e38e310102f3f4566994189ceabea696cb6f5dd5b039db9ae6a52",
+    "resultSha256": "403bc6ab6a072100c02dcb5075f8266a29e3ee33e66e08eb853dd21e736dedb6",
+    "changedFields": [
+      "schemaVersion",
+      "openingHours",
+      "paymentMethods",
+      "regularClosures"
+    ],
+    "note": "Read public Google Maps UI; not a merchant call or visit. Unconfirmed closure days remain unknown. Previous research preserved, including prior third-party closure claims."
+  },
+  {
+    "eventId": "evt-maps-20261218-slm-p0004",
+    "placeId": "slm-p0004",
+    "type": "public_maps_research_and_closure_policy",
+    "recordedOn": "2026-12-18",
+    "effectiveOn": null,
+    "sourceRefs": [
+      "src-web-20261218-zhong-michelin",
+      "src-web-20261218-zhong-girls",
+      "src-maps-20261218-slm-p0004",
+      "src-web-20261218-zhong-k",
+      "src-maps-20261218-zhong-official-attempt"
+    ],
+    "previousSha256": "db5ba0d8377fac86c70544d349baf550038e1fc0a94a2c464ce2d93993cbb5aa",
+    "resultSha256": "b7121a8116238c03d767671c913d028a3e46f6a036dc6d64ed34236ca09a985d",
+    "changedFields": [
+      "schemaVersion",
+      "openingHours",
+      "paymentMethods",
+      "regularClosures"
+    ],
+    "note": "Read public Google Maps UI; not a merchant call or visit. Unconfirmed closure days remain unknown. Previous research preserved, including prior third-party closure claims."
+  },
+  {
+    "eventId": "evt-maps-20261218-slm-p0005",
+    "placeId": "slm-p0005",
+    "type": "public_maps_research_and_closure_policy",
+    "recordedOn": "2026-12-18",
+    "effectiveOn": null,
+    "sourceRefs": [
+      "src-web-20261218-home-andy",
+      "src-web-20261218-home-lupanda",
+      "src-web-20261218-home-nownews",
+      "src-maps-20261218-slm-p0005"
+    ],
+    "previousSha256": "c8157fd2c4bb9e614e91de17e33ac0be74a340e4f353dc17cae7ffea975326ed",
+    "resultSha256": "a09cf471d57c318ede596df03e3d8927254327bb20f8578089d2c45996eaacb9",
+    "changedFields": [
+      "schemaVersion",
+      "openingHours",
+      "paymentMethods",
+      "regularClosures"
+    ],
+    "note": "Read public Google Maps UI; not a merchant call or visit. Unconfirmed closure days remain unknown. Previous research preserved, including prior third-party closure claims."
+  },
+  {
+    "eventId": "evt-maps-20261218-slm-p0006",
+    "placeId": "slm-p0006",
+    "type": "public_maps_research_and_closure_policy",
+    "recordedOn": "2026-12-18",
+    "effectiveOn": null,
+    "sourceRefs": [
+      "src-web-20261218-home-andy",
+      "src-web-20261218-hot-baliman",
+      "src-maps-20261218-slm-p0006"
+    ],
+    "previousSha256": "a6218d262473680aa412a35d588d97aa985969c4d9c3a449686456f541e6f5cb",
+    "resultSha256": "af911635f1cce48346c0f8d8fc0c1f092b2446a4384b67a3dbbfda125d9bb327",
+    "changedFields": [
+      "schemaVersion",
+      "openingHours",
+      "paymentMethods",
+      "regularClosures"
+    ],
+    "note": "Read public Google Maps UI; not a merchant call or visit. Unconfirmed closure days remain unknown. Previous research preserved, including prior third-party closure claims."
+  },
+  {
+    "eventId": "evt-maps-20261218-slm-p0007",
+    "placeId": "slm-p0007",
+    "type": "public_maps_research_and_closure_policy",
+    "recordedOn": "2026-12-18",
+    "effectiveOn": null,
+    "sourceRefs": [
+      "src-web-20261218-chen-tabelog",
+      "src-web-20261218-chen-tripool",
+      "src-maps-20261218-slm-p0007"
+    ],
+    "previousSha256": "e6286b9848d12935d379a7e5974759381f6df6db17649874c48a8e3179754291",
+    "resultSha256": "cc223bf092a3939a5aa91d4c8c8c723a55627272dac33efb0510092d760e4b26",
+    "changedFields": [
+      "schemaVersion",
+      "openingHours",
+      "paymentMethods",
+      "regularClosures"
+    ],
+    "note": "Read public Google Maps UI; not a merchant call or visit. Unconfirmed closure days remain unknown. Previous research preserved, including prior third-party closure claims."
+  },
+  {
+    "eventId": "evt-maps-20261218-slm-p0008",
+    "placeId": "slm-p0008",
+    "type": "public_maps_research_and_closure_policy",
+    "recordedOn": "2026-12-18",
+    "effectiveOn": null,
+    "sourceRefs": [
+      "src-web-20261218-fuzhou-openrice",
+      "src-web-20261218-fuzhou-tabelog",
+      "src-maps-20261218-slm-p0008",
+      "src-web-20261218-fuzhou-taiwanderers"
+    ],
+    "previousSha256": "055000fa89e2c8a4f4230434348029d46dbe94703765fe14b94ce5ff8b85d0dc",
+    "resultSha256": "01943a570830ae13454b7247958629d5d8861ece74ad48cb8cb6e42984bd5557",
+    "changedFields": [
+      "schemaVersion",
+      "openingHours",
+      "paymentMethods",
+      "regularClosures"
+    ],
+    "note": "Read public Google Maps UI; not a merchant call or visit. Unconfirmed closure days remain unknown. Previous research preserved, including prior third-party closure claims."
+  },
+  {
+    "eventId": "evt-maps-20261218-slm-p0009",
+    "placeId": "slm-p0009",
+    "type": "public_maps_research_and_closure_policy",
+    "recordedOn": "2026-12-18",
+    "effectiveOn": null,
+    "sourceRefs": [
+      "src-web-20261218-home-andy",
+      "src-web-20261218-xin-auto",
+      "src-web-20261218-xin-openrice",
+      "src-maps-20261218-slm-p0009"
+    ],
+    "previousSha256": "88a2282bfce8d910450917cbdf6bd8c98f5bd41053f1b28e187e68a8997960ec",
+    "resultSha256": "f4b3c72ba16b6178e5c43e5c9393cd507eaa5d4713e43a2ef8317625c2b54097",
+    "changedFields": [
+      "schemaVersion",
+      "openingHours",
+      "paymentMethods",
+      "regularClosures"
+    ],
+    "note": "Read public Google Maps UI; not a merchant call or visit. Unconfirmed closure days remain unknown. Previous research preserved, including prior third-party closure claims."
+  },
+  {
+    "eventId": "evt-maps-20261218-slm-p0010",
+    "placeId": "slm-p0010",
+    "type": "public_maps_research_and_closure_policy",
+    "recordedOn": "2026-12-18",
+    "effectiveOn": null,
+    "sourceRefs": [
+      "src-web-20261218-wang-footinder",
+      "src-maps-20261218-slm-p0010"
+    ],
+    "previousSha256": "2fd93c17f026ec417163c3e5fb84ae8018f87897c915e0350865e1b43878e37c",
+    "resultSha256": "a9ada05abe38bee3145e7df173a64da46c0e870a45c2aa929d5f5434f7868481",
+    "changedFields": [
+      "schemaVersion",
+      "openingHours",
+      "regularClosures"
+    ],
+    "note": "Read public Google Maps UI; not a merchant call or visit. Unconfirmed closure days remain unknown. Previous research preserved, including prior third-party closure claims."
+  },
+  {
+    "eventId": "evt-maps-20261218-slm-p0011",
+    "placeId": "slm-p0011",
+    "type": "public_maps_research_and_closure_policy",
+    "recordedOn": "2026-12-18",
+    "effectiveOn": null,
+    "sourceRefs": [
+      "src-web-20261218-hai-claire",
+      "src-web-20261218-hai-udn",
+      "src-web-20261218-hai-openrice",
+      "src-maps-20261218-slm-p0011"
+    ],
+    "previousSha256": "3d511a07405af9639bdae11de1f24a148c2d4112c0450e18be059e6af2298a1c",
+    "resultSha256": "ddbd4147fe6770a100ee4840cf10805dae69e8c308b5515beea5b233743c4441",
+    "changedFields": [
+      "schemaVersion",
+      "openingHours",
+      "paymentMethods",
+      "regularClosures"
+    ],
+    "note": "Read public Google Maps UI; not a merchant call or visit. Unconfirmed closure days remain unknown. Previous research preserved, including prior third-party closure claims."
+  },
+  {
+    "eventId": "evt-maps-20261218-slm-p0012",
+    "placeId": "slm-p0012",
+    "type": "public_maps_research_and_closure_policy",
+    "recordedOn": "2026-12-18",
+    "effectiveOn": null,
+    "sourceRefs": [
+      "src-web-20261218-loyal-andy",
+      "src-web-20261218-loyal-afu",
+      "src-web-20261218-loyal-openrice",
+      "src-web-20261218-home-nownews",
+      "src-maps-20261218-slm-p0012",
+      "src-web-20261218-loyal-conflict"
+    ],
+    "previousSha256": "f56117c2c31ae1afdf2f41bf4cbbd530899b941e631e7c6edfcc62a7017eafc3",
+    "resultSha256": "f0e7cc4c85dbfb2cd1910da01cbde87f6442352c91298bae98e7cc791e6c832f",
+    "changedFields": [
+      "schemaVersion",
+      "openingHours",
+      "paymentMethods",
+      "regularClosures"
+    ],
+    "note": "Read public Google Maps UI; not a merchant call or visit. Unconfirmed closure days remain unknown. Previous research preserved, including prior third-party closure claims."
+  },
+  {
+    "eventId": "evt-maps-20261218-slm-p0013",
+    "placeId": "slm-p0013",
+    "type": "public_maps_research_and_closure_policy",
+    "recordedOn": "2026-12-18",
+    "effectiveOn": null,
+    "sourceRefs": [
+      "src-web-20261218-prince-tenjo",
+      "src-web-20261218-prince-1111",
+      "src-maps-20261218-slm-p0013",
+      "src-web-20261218-prince-other"
+    ],
+    "previousSha256": "d0b5e170dbe20c77a02c402d7f70edc996aba913d5c4463d6d704b63a2de6acf",
+    "resultSha256": "a7b83479713d03ac44ede3849d147b1acc7ff1316df839046951a9abebe9a7a9",
+    "changedFields": [
+      "schemaVersion",
+      "openingHours",
+      "paymentMethods",
+      "regularClosures"
+    ],
+    "note": "Read public Google Maps UI; not a merchant call or visit. Unconfirmed closure days remain unknown. Previous research preserved, including prior third-party closure claims."
+  },
+  {
+    "eventId": "evt-maps-20261218-slm-p0014",
+    "placeId": "slm-p0014",
+    "type": "public_maps_research_and_closure_policy",
+    "recordedOn": "2026-12-18",
+    "effectiveOn": null,
+    "sourceRefs": [
+      "src-web-20261218-flower-mirror",
+      "src-web-20261218-flower-wanteat",
+      "src-maps-20261218-slm-p0014",
+      "src-web-20261218-flower-oldpay"
+    ],
+    "previousSha256": "319ad71c375fa57a45f1e1602e34d07ab0d37ba096e8bb64274848928f864c71",
+    "resultSha256": "363267b386290a54a07eb3ff632315fe436c58b4903c44275d20740d9c14ec62",
+    "changedFields": [
+      "schemaVersion",
+      "openingHours",
+      "paymentMethods",
+      "regularClosures"
+    ],
+    "note": "Read public Google Maps UI; not a merchant call or visit. Unconfirmed closure days remain unknown. Previous research preserved, including prior third-party closure claims."
+  },
+  {
+    "eventId": "evt-maps-20261218-slm-p0015",
+    "placeId": "slm-p0015",
+    "type": "public_maps_research_and_closure_policy",
+    "recordedOn": "2026-12-18",
+    "effectiveOn": null,
+    "sourceRefs": [
+      "src-web-20261218-deng-official",
+      "src-web-20261218-deng-openrice",
+      "src-web-20261218-deng-uber",
+      "src-maps-20261218-slm-p0015",
+      "src-maps-20261218-deng-official-attempt"
+    ],
+    "previousSha256": "5c669730d49bfb3faa266a61c9181e06d439f4ded38ed36d2767e01db7f57b9e",
+    "resultSha256": "711200009997f44a906270cfbbf034255efa7d796a9eb4a973ccac5481c785f7",
+    "changedFields": [
+      "schemaVersion",
+      "openingHours",
+      "paymentMethods",
+      "regularClosures"
+    ],
+    "note": "Read public Google Maps UI; not a merchant call or visit. Unconfirmed closure days remain unknown. Previous research preserved, including prior third-party closure claims."
+  }
+]

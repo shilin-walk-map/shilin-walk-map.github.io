@@ -1,0 +1,224 @@
+{
+  "schemaVersion": "1.2.0",
+  "id": "slm-p0001",
+  "legacy": {
+    "collection": "stores",
+    "key": "阿輝麵線"
+  },
+  "entityType": "food_vendor",
+  "names": {
+    "zh-Hant": {
+      "value": "阿輝麵線",
+      "evidenceState": "imported",
+      "sourceRefs": [
+        "src-legacy-map"
+      ],
+      "observedOn": null,
+      "reviewAfter": null
+    }
+  },
+  "location": {
+    "address": {
+      "value": "臺北市士林區大南路52號",
+      "evidenceState": "historical_confirmation",
+      "sourceRefs": [
+        "src-legacy-map",
+        "src-address-confirmations",
+        "src-link-001"
+      ],
+      "observedOn": "2026-10-27",
+      "reviewAfter": "2026-11-26"
+    },
+    "geo": {
+      "value": null,
+      "evidenceState": "unknown",
+      "sourceRefs": [],
+      "observedOn": null,
+      "reviewAfter": null
+    },
+    "mapPoint": {
+      "x": 848.0309158933129,
+      "y": 469.22592621267347,
+      "coordinateSpace": "shilin-illustration-1536x1608",
+      "isGeographic": false
+    }
+  },
+  "openingHours": {
+    "value": {
+      "timeZone": "Asia/Taipei",
+      "weekly": [
+        {
+          "dayOfWeek": 1,
+          "closed": false,
+          "intervals": [
+            {
+              "opens": "15:30",
+              "closes": "23:30",
+              "endsNextDay": false
+            }
+          ]
+        },
+        {
+          "dayOfWeek": 2,
+          "closed": false,
+          "intervals": [
+            {
+              "opens": "15:30",
+              "closes": "23:30",
+              "endsNextDay": false
+            }
+          ]
+        },
+        {
+          "dayOfWeek": 3,
+          "closed": false,
+          "intervals": [
+            {
+              "opens": "15:30",
+              "closes": "23:30",
+              "endsNextDay": false
+            }
+          ]
+        },
+        {
+          "dayOfWeek": 4,
+          "closed": false,
+          "intervals": [
+            {
+              "opens": "15:30",
+              "closes": "23:30",
+              "endsNextDay": false
+            }
+          ]
+        },
+        {
+          "dayOfWeek": 5,
+          "closed": false,
+          "intervals": [
+            {
+              "opens": "15:30",
+              "closes": "23:30",
+              "endsNextDay": false
+            }
+          ]
+        },
+        {
+          "dayOfWeek": 6,
+          "closed": false,
+          "intervals": [
+            {
+              "opens": "15:30",
+              "closes": "23:30",
+              "endsNextDay": false
+            }
+          ]
+        },
+        {
+          "dayOfWeek": 7,
+          "closed": false,
+          "intervals": [
+            {
+              "opens": "15:30",
+              "closes": "23:30",
+              "endsNextDay": false
+            }
+          ]
+        }
+      ],
+      "exceptions": [],
+      "unknownDays": []
+    },
+    "evidenceState": "published_source",
+    "sourceRefs": [
+      "src-maps-20261218-slm-p0001"
+    ],
+    "observedOn": null,
+    "reviewAfter": null,
+    "checkedOn": "2026-12-18",
+    "sourcePublishedOn": null,
+    "coverage": "complete_schedule",
+    "notes": "Google 地圖刊載的一般時段，並非已確認每天都營業或今日會開門。固定公休另列，未找到可採用的官方公告即維持未知。"
+  },
+  "prices": {
+    "value": [
+      {
+        "itemName": "綜合麵線（小）",
+        "currency": "TWD",
+        "amount": 60,
+        "unit": "碗",
+        "channel": "in_store"
+      },
+      {
+        "itemName": "綜合麵線（大）",
+        "currency": "TWD",
+        "amount": 70,
+        "unit": "碗",
+        "channel": "in_store"
+      }
+    ],
+    "evidenceState": "published_source",
+    "sourceRefs": [
+      "src-maps-20261218-ahui-menu-photo"
+    ],
+    "observedOn": null,
+    "reviewAfter": null,
+    "checkedOn": "2026-12-18",
+    "sourcePublishedOn": null,
+    "coverage": "price_examples",
+    "notes": "Google 地圖菜單相簿第2張標「2026年3月」，價牌小60／大70。與2026年小60食記一致，另一40元文章仍保留於歷史查閱。照片標示月份不是可確認的拍攝日，現價仍須以店家公告為準。"
+  },
+  "paymentMethods": {
+    "value": [
+      "cash"
+    ],
+    "evidenceState": "published_source",
+    "sourceRefs": [
+      "src-maps-20261218-slm-p0001"
+    ],
+    "observedOn": null,
+    "reviewAfter": null,
+    "checkedOn": "2026-12-18",
+    "sourcePublishedOn": null,
+    "coverage": "known_methods_only",
+    "notes": "Google 地圖列只收現金，但政府及部分食記提及電子支付，排他性說法仍有歧異；只填已支持的現金，不填現金限定或未確認的支付品牌。"
+  },
+  "operationalStatus": {
+    "value": null,
+    "evidenceState": "unknown",
+    "sourceRefs": [],
+    "observedOn": null,
+    "reviewAfter": null
+  },
+  "restroom": {
+    "value": null,
+    "evidenceState": "unknown",
+    "sourceRefs": [],
+    "observedOn": null,
+    "reviewAfter": null
+  },
+  "navigation": {
+    "google": "https://www.google.com/maps/dir/?api=1&destination=%E5%A3%AB%E6%9E%97%E5%BB%9F%E5%8F%A3%E9%98%BF%E8%BC%9D%E9%BA%B5%E7%B7%9A+%E8%87%BA%E5%8C%97%E5%B8%82%E5%A3%AB%E6%9E%97%E5%8D%80%E5%A4%A7%E5%8D%97%E8%B7%AF52%E8%99%9F&travelmode=walking&dir_action=navigate",
+    "apple": "https://maps.apple.com/directions?destination=%E5%A3%AB%E6%9E%97%E5%BB%9F%E5%8F%A3%E9%98%BF%E8%BC%9D%E9%BA%B5%E7%B7%9A+%E8%87%BA%E5%8C%97%E5%B8%82%E5%A3%AB%E6%9E%97%E5%8D%80%E5%A4%A7%E5%8D%97%E8%B7%AF52%E8%99%9F&mode=walking",
+    "googlePlaceId": {
+      "value": null,
+      "evidenceState": "unknown",
+      "sourceRefs": [],
+      "observedOn": null,
+      "reviewAfter": null
+    },
+    "targetLabel": "士林廟口阿輝麵線",
+    "liveListingVerified": false
+  },
+  "relationships": {
+    "operatorConnection": "not_assessed"
+  },
+  "recordUpdatedOn": "2026-12-18",
+  "researchCheckedOn": "2026-12-18",
+  "regularClosures": {
+    "value": null,
+    "evidenceState": "unknown",
+    "sourceRefs": [],
+    "observedOn": null,
+    "reviewAfter": null
+  }
+}

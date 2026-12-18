@@ -1,0 +1,97 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "slm-p0016",
+  "legacy": {
+    "collection": "places",
+    "key": "cixian"
+  },
+  "entityType": "landmark",
+  "names": {
+    "zh-Hant": {
+      "value": "慈諴宮",
+      "evidenceState": "imported",
+      "sourceRefs": [
+        "src-legacy-map"
+      ],
+      "observedOn": null,
+      "reviewAfter": null
+    }
+  },
+  "location": {
+    "address": {
+      "value": "臺北市士林區大南路84號",
+      "evidenceState": "imported",
+      "sourceRefs": [
+        "src-legacy-map",
+        "src-link-032"
+      ],
+      "observedOn": "2026-10-27",
+      "reviewAfter": "2026-11-26"
+    },
+    "geo": {
+      "value": null,
+      "evidenceState": "unknown",
+      "sourceRefs": [],
+      "observedOn": null,
+      "reviewAfter": null
+    },
+    "mapPoint": {
+      "x": 765,
+      "y": 421,
+      "coordinateSpace": "shilin-illustration-1536x1608",
+      "isGeographic": false
+    }
+  },
+  "openingHours": {
+    "value": null,
+    "evidenceState": "unknown",
+    "sourceRefs": [],
+    "observedOn": null,
+    "reviewAfter": null
+  },
+  "prices": {
+    "value": null,
+    "evidenceState": "unknown",
+    "sourceRefs": [],
+    "observedOn": null,
+    "reviewAfter": null
+  },
+  "paymentMethods": {
+    "value": null,
+    "evidenceState": "unknown",
+    "sourceRefs": [],
+    "observedOn": null,
+    "reviewAfter": null
+  },
+  "operationalStatus": {
+    "value": null,
+    "evidenceState": "unknown",
+    "sourceRefs": [],
+    "observedOn": null,
+    "reviewAfter": null
+  },
+  "restroom": {
+    "value": null,
+    "evidenceState": "unknown",
+    "sourceRefs": [],
+    "observedOn": null,
+    "reviewAfter": null
+  },
+  "navigation": {
+    "google": "https://www.google.com/maps/dir/?api=1&destination=%E6%85%88%E8%AB%B4%E5%AE%AE+%E8%87%BA%E5%8C%97%E5%B8%82%E5%A3%AB%E6%9E%97%E5%8D%80%E5%A4%A7%E5%8D%97%E8%B7%AF84%E8%99%9F&travelmode=walking&dir_action=navigate",
+    "apple": "https://maps.apple.com/directions?destination=%E6%85%88%E8%AB%B4%E5%AE%AE+%E8%87%BA%E5%8C%97%E5%B8%82%E5%A3%AB%E6%9E%97%E5%8D%80%E5%A4%A7%E5%8D%97%E8%B7%AF84%E8%99%9F&mode=walking",
+    "googlePlaceId": {
+      "value": null,
+      "evidenceState": "unknown",
+      "sourceRefs": [],
+      "observedOn": null,
+      "reviewAfter": null
+    },
+    "targetLabel": "慈諴宮",
+    "liveListingVerified": false
+  },
+  "relationships": {
+    "operatorConnection": "not_assessed"
+  },
+  "recordUpdatedOn": "2026-12-18"
+}

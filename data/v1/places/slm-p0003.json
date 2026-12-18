@@ -1,0 +1,223 @@
+{
+  "schemaVersion": "1.2.0",
+  "id": "slm-p0003",
+  "legacy": {
+    "collection": "stores",
+    "key": "好朋友涼麵"
+  },
+  "entityType": "food_vendor",
+  "names": {
+    "zh-Hant": {
+      "value": "好朋友涼麵",
+      "evidenceState": "imported",
+      "sourceRefs": [
+        "src-legacy-map"
+      ],
+      "observedOn": null,
+      "reviewAfter": null
+    }
+  },
+  "location": {
+    "address": {
+      "value": "臺北市士林區大南路31號",
+      "evidenceState": "historical_confirmation",
+      "sourceRefs": [
+        "src-legacy-map",
+        "src-address-confirmations",
+        "src-link-005"
+      ],
+      "observedOn": "2026-10-27",
+      "reviewAfter": "2026-11-26"
+    },
+    "geo": {
+      "value": null,
+      "evidenceState": "unknown",
+      "sourceRefs": [],
+      "observedOn": null,
+      "reviewAfter": null
+    },
+    "mapPoint": {
+      "x": 1113.2059649018934,
+      "y": 554.571000192595,
+      "coordinateSpace": "shilin-illustration-1536x1608",
+      "isGeographic": false
+    }
+  },
+  "openingHours": {
+    "value": {
+      "timeZone": "Asia/Taipei",
+      "weekly": [
+        {
+          "dayOfWeek": 1,
+          "closed": false,
+          "intervals": [
+            {
+              "opens": "16:30",
+              "closes": "23:30",
+              "endsNextDay": false
+            }
+          ]
+        },
+        {
+          "dayOfWeek": 2,
+          "closed": false,
+          "intervals": [
+            {
+              "opens": "16:30",
+              "closes": "23:30",
+              "endsNextDay": false
+            }
+          ]
+        },
+        {
+          "dayOfWeek": 3,
+          "closed": false,
+          "intervals": [
+            {
+              "opens": "16:30",
+              "closes": "23:30",
+              "endsNextDay": false
+            }
+          ]
+        },
+        {
+          "dayOfWeek": 5,
+          "closed": false,
+          "intervals": [
+            {
+              "opens": "16:30",
+              "closes": "23:30",
+              "endsNextDay": false
+            }
+          ]
+        },
+        {
+          "dayOfWeek": 6,
+          "closed": false,
+          "intervals": [
+            {
+              "opens": "16:30",
+              "closes": "23:30",
+              "endsNextDay": false
+            }
+          ]
+        },
+        {
+          "dayOfWeek": 7,
+          "closed": false,
+          "intervals": [
+            {
+              "opens": "16:30",
+              "closes": "23:30",
+              "endsNextDay": false
+            }
+          ]
+        }
+      ],
+      "exceptions": [],
+      "unknownDays": [
+        4
+      ]
+    },
+    "evidenceState": "published_source",
+    "sourceRefs": [
+      "src-maps-20261218-slm-p0003"
+    ],
+    "observedOn": null,
+    "reviewAfter": null,
+    "checkedOn": "2026-12-18",
+    "sourcePublishedOn": null,
+    "coverage": "partial_schedule",
+    "notes": "Google 地圖刊載的一般時段，並非已確認每天都營業或今日會開門。固定公休另列，未找到可採用的官方公告即維持未知。 地圖顯示「休息」的週四未轉成固定公休，該日時段未知。"
+  },
+  "prices": {
+    "value": [
+      {
+        "itemName": "涼麵（小）",
+        "currency": "TWD",
+        "amount": 60,
+        "unit": "碗",
+        "channel": "in_store"
+      },
+      {
+        "itemName": "涼麵（大）",
+        "currency": "TWD",
+        "amount": 75,
+        "unit": "碗",
+        "channel": "in_store"
+      },
+      {
+        "itemName": "味噌湯加蛋",
+        "currency": "TWD",
+        "amount": 45,
+        "unit": "碗",
+        "channel": "in_store"
+      }
+    ],
+    "evidenceState": "published_source",
+    "sourceRefs": [
+      "src-web-20261218-good-whitney",
+      "src-web-20261218-good-tvbs"
+    ],
+    "observedOn": "2026-03-27",
+    "reviewAfter": "2026-04-26",
+    "checkedOn": "2026-12-18",
+    "sourcePublishedOn": "2026-05-05",
+    "coverage": "price_examples",
+    "notes": "用餐日期取食記明載2026-03-27；為歷史門市價目範例，未保證目前售價。"
+  },
+  "paymentMethods": {
+    "value": [
+      "cash"
+    ],
+    "evidenceState": "published_source",
+    "sourceRefs": [
+      "src-maps-20261218-slm-p0003"
+    ],
+    "observedOn": null,
+    "reviewAfter": null,
+    "checkedOn": "2026-12-18",
+    "sourcePublishedOn": null,
+    "coverage": "reported_cash_only",
+    "notes": "Google 地圖簡介明列「只收現金」；記為平台刊載，未向店家確認；未列出電子支付品牌。"
+  },
+  "operationalStatus": {
+    "value": null,
+    "evidenceState": "unknown",
+    "sourceRefs": [],
+    "observedOn": null,
+    "reviewAfter": null
+  },
+  "restroom": {
+    "value": null,
+    "evidenceState": "unknown",
+    "sourceRefs": [],
+    "observedOn": null,
+    "reviewAfter": null
+  },
+  "navigation": {
+    "google": "https://www.google.com/maps/dir/?api=1&destination=%E5%A5%BD%E6%9C%8B%E5%8F%8B%E6%B6%BC%E9%BA%B5+%E8%87%BA%E5%8C%97%E5%B8%82%E5%A3%AB%E6%9E%97%E5%8D%80%E5%A4%A7%E5%8D%97%E8%B7%AF31%E8%99%9F&travelmode=walking&dir_action=navigate",
+    "apple": "https://maps.apple.com/directions?destination=%E5%A5%BD%E6%9C%8B%E5%8F%8B%E6%B6%BC%E9%BA%B5+%E8%87%BA%E5%8C%97%E5%B8%82%E5%A3%AB%E6%9E%97%E5%8D%80%E5%A4%A7%E5%8D%97%E8%B7%AF31%E8%99%9F&mode=walking",
+    "googlePlaceId": {
+      "value": null,
+      "evidenceState": "unknown",
+      "sourceRefs": [],
+      "observedOn": null,
+      "reviewAfter": null
+    },
+    "targetLabel": "好朋友涼麵",
+    "liveListingVerified": false
+  },
+  "relationships": {
+    "operatorConnection": "not_assessed"
+  },
+  "recordUpdatedOn": "2026-12-18",
+  "researchCheckedOn": "2026-12-18",
+  "regularClosures": {
+    "value": null,
+    "evidenceState": "unknown",
+    "sourceRefs": [],
+    "observedOn": null,
+    "reviewAfter": null
+  }
+}

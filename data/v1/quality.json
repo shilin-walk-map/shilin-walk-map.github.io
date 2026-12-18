@@ -1,0 +1,54 @@
+{
+  "asOf": "2026-12-18",
+  "recordCount": 31,
+  "editionCount": 12,
+  "assertionCounts": {
+    "openingHours": {
+      "known": 15,
+      "unknown": 16
+    },
+    "prices": {
+      "known": 11,
+      "unknown": 20
+    },
+    "paymentMethods": {
+      "known": 14,
+      "unknown": 17
+    },
+    "operationalStatus": {
+      "known": 0,
+      "unknown": 31
+    },
+    "restroom": {
+      "known": 1,
+      "unknown": 30
+    }
+  },
+  "geoKnown": 0,
+  "foodResearch": {
+    "researched": 15,
+    "fields": {
+      "openingHours": {
+        "filled": 15,
+        "partial": 5,
+        "unknown": 0
+      },
+      "regularClosures": {
+        "filled": 0,
+        "partial": 0,
+        "unknown": 15
+      },
+      "prices": {
+        "filled": 11,
+        "partial": 0,
+        "unknown": 4
+      },
+      "paymentMethods": {
+        "filled": 14,
+        "partial": 0,
+        "unknown": 1
+      }
+    }
+  },
+  "note": "Known means a published assertion exists, not verified current. Public sources were researched on 2026-12-18; no merchants were contacted and there were no on-site visits. Check coverage, source date, retrieval date, notes and unresolved findings."
+}

@@ -1,0 +1,193 @@
+{
+  "schemaVersion": "1.2.0",
+  "releaseDate": "2026-12-18",
+  "status": "published_reference",
+  "title": "士林夜市在地商業資料庫・第一版底座",
+  "description": "Versioned static records with field-level evidence and editorial language editions.",
+  "realTime": false,
+  "serverSideQuery": false,
+  "records": 31,
+  "editions": 12,
+  "entrypoints": {
+    "allPlaces": "./places.json",
+    "placeById": "./places/{id}.json",
+    "editions": "./editions.json",
+    "sources": "./sources.json",
+    "changes": "./changes.json",
+    "quality": "./quality.json",
+    "research": "./research.json",
+    "policy": "./policy.json",
+    "schema": "../schemas/place.schema.json",
+    "client": "../client.mjs"
+  },
+  "supportedQueries": [
+    "id",
+    "text_in_existing_labels_and_addresses",
+    "editorial_edition",
+    "entity_type",
+    "field_evidence_and_review_dates"
+  ],
+  "unsupportedQueries": [
+    "open_now",
+    "live_prices",
+    "nearest_from_gps",
+    "real_time_inventory",
+    "verified_current_payment_availability"
+  ],
+  "importIsVerification": false,
+  "license": "No blanket reuse license is granted by this prototype. Third-party text, photos and logos are not relicensed. A public data license must be decided before promoting third-party reuse.",
+  "files": {
+    "places.json": {
+      "sha256": "83b41e87a8e65c77486a02cb437d757b7668d78917f3eab65326c4959b90fde7",
+      "bytes": 135047
+    },
+    "editions.json": {
+      "sha256": "f2a43fcd45563b5e59fe8785e46e2e2bda0fa21d5ad8703ba10d0e5a15e93bb1",
+      "bytes": 83353
+    },
+    "sources.json": {
+      "sha256": "706fd4c73e2d77dc76b77f2bef59e4fadca6db518dd51352b3b179a8453edc12",
+      "bytes": 50890
+    },
+    "changes.json": {
+      "sha256": "48886494733a47fa7a3203c00412ef809cb09fecedaf1b1901ac9ffdfa96ef86",
+      "bytes": 39083
+    },
+    "policy.json": {
+      "sha256": "58c4c4a751c7ce50a5643eaef3d59718b13cc02039769c6ff6fd0301666a3a01",
+      "bytes": 4585
+    },
+    "research.json": {
+      "sha256": "ceb2e1d83f1927fe998f46260e3cb45cd8729d466165cf0c04d1f73d7e7af0fc",
+      "bytes": 49448
+    },
+    "places/slm-p0001.json": {
+      "sha256": "919bc0eac7659a87dec05af7964aced8ad24b066e7e11ab5d73cd05867adc359",
+      "bytes": 6024
+    },
+    "places/slm-p0002.json": {
+      "sha256": "41f10172a0693b4ce88b0601d4bfea2c15cca48914506f1f9f6cbb18ac03c9ff",
+      "bytes": 5818
+    },
+    "places/slm-p0003.json": {
+      "sha256": "b9af559a46ba74a5dd8ff558b3c0de98397d429d02f670a7539e2041d8582215",
+      "bytes": 5820
+    },
+    "places/slm-p0004.json": {
+      "sha256": "53467b58b0331bb9b58ed944358dd6f4882d9588b87e26ae2ebb7fd2f95625e7",
+      "bytes": 5723
+    },
+    "places/slm-p0005.json": {
+      "sha256": "0d4bde8cef8a48055c681e93322f54f0abe8320cca9583e244369fddfef234f1",
+      "bytes": 5740
+    },
+    "places/slm-p0006.json": {
+      "sha256": "5399edd1cefd2a5fd72c92b6e90a9d2525237a9ec6f05cdd508c9e9547260eb8",
+      "bytes": 5740
+    },
+    "places/slm-p0007.json": {
+      "sha256": "8ac3c53ef08f205cc9e7b5234b7576e52eb00624f8d49ebeee9d4f5fb5df1bc3",
+      "bytes": 5338
+    },
+    "places/slm-p0008.json": {
+      "sha256": "b14f3663dd1b6f736fbf46fce8757d8e04b1d2325c422251c22b39d5c13632b7",
+      "bytes": 5324
+    },
+    "places/slm-p0009.json": {
+      "sha256": "c30c291ef8f17f1df42ac0c800dee3775b35b1899eaa62f321bb83ec5a454bd3",
+      "bytes": 5539
+    },
+    "places/slm-p0010.json": {
+      "sha256": "bb3591158015641e29ff0fdf51c78f5c1d01f47e848bca50574400981140cb07",
+      "bytes": 5042
+    },
+    "places/slm-p0011.json": {
+      "sha256": "6cce4cf652ef9dd6fb7c38d23c8d4540d2c9970eff5c9e10d598e148afe17a28",
+      "bytes": 5981
+    },
+    "places/slm-p0012.json": {
+      "sha256": "f84696b111b279a3523c4e556392c164ad9a9b8be106605c5cbd4e742f6bac9f",
+      "bytes": 5694
+    },
+    "places/slm-p0013.json": {
+      "sha256": "ac0a12d04963f4a38a013083023d9518f10c4477d30ec9dd773a336e63236433",
+      "bytes": 5822
+    },
+    "places/slm-p0014.json": {
+      "sha256": "83fe81b620d0ba59757da82df1c0dd6c9d8a9e535ba72bfd0cf5b3caa456fa31",
+      "bytes": 6072
+    },
+    "places/slm-p0015.json": {
+      "sha256": "70037b7bd96d3fd51bd38a5413a8e8a4920a88328cd39c8e9c23415ac7739607",
+      "bytes": 5196
+    },
+    "places/slm-p0016.json": {
+      "sha256": "8f369fed4cd640a46a617e1429f4a411203486a8980a78b1b83a93e70cabba06",
+      "bytes": 2433
+    },
+    "places/slm-p0017.json": {
+      "sha256": "d40e3b49a61a795bb583db4fce5801bb02117ab9517e7a1d8d6038cec5bca9af",
+      "bytes": 2506
+    },
+    "places/slm-p0018.json": {
+      "sha256": "7b25ad23be5b0507e61ea7f709fa5d7dcc36160a358d5259b10640720fcee354",
+      "bytes": 2460
+    },
+    "places/slm-p0019.json": {
+      "sha256": "7927cb0e6ed9a118d765986821775aac29c2f4f763e53b126d6ca526c5b10659",
+      "bytes": 2607
+    },
+    "places/slm-p0020.json": {
+      "sha256": "92048470e22c07ac233eec88c2e41bb303c875b85af77895b40d02f3f02945fb",
+      "bytes": 2550
+    },
+    "places/slm-p0021.json": {
+      "sha256": "91ad19ad1748edf384b6518bdbde28437a4e1066198bb71a952d6364e449adc2",
+      "bytes": 2621
+    },
+    "places/slm-p0022.json": {
+      "sha256": "c69e38473c196506c7ee2807f14693f884dfa562971d606856b82db8a2fd0843",
+      "bytes": 2628
+    },
+    "places/slm-p0023.json": {
+      "sha256": "1abc4a432c788231c638b031ab87bffc271423e99557475558ddee7c77ee1b45",
+      "bytes": 2520
+    },
+    "places/slm-p0024.json": {
+      "sha256": "f17f40ab78f130dd77932bc7dadf6602a226b7496e5b7d23798d0cc7ef6d9333",
+      "bytes": 2523
+    },
+    "places/slm-p0025.json": {
+      "sha256": "bd22a365baa8db249190112838a0763892bb423f5511e2fa031f610147b5a600",
+      "bytes": 2526
+    },
+    "places/slm-p0026.json": {
+      "sha256": "2aae38e73b2ccd8344ab840228b38f3f5f149193e2375d858b9e2771892656f2",
+      "bytes": 2544
+    },
+    "places/slm-p0027.json": {
+      "sha256": "ab52f135e04ec8d5c6a9c9f381b659e963aa04376b3aa5e5da82684824f971e3",
+      "bytes": 2487
+    },
+    "places/slm-p0028.json": {
+      "sha256": "931acb62aac20a12ad96ea2cdebd24338381b9361828877684190bee18f46b83",
+      "bytes": 2513
+    },
+    "places/slm-p0029.json": {
+      "sha256": "7f180bcb3143bfb5fd81ac3c731c95f2a300770fdf583cd83b2e08d8d3f37f3c",
+      "bytes": 2560
+    },
+    "places/slm-p0030.json": {
+      "sha256": "8d970f81e33e5a4f591976010e5089cf4ff73ae3437e21a815b4d440da5bf808",
+      "bytes": 2552
+    },
+    "places/slm-p0031.json": {
+      "sha256": "6fa3bb241b54f1bbb439502c655800cc315553deb8b324aa0a92e65ae4faaadc",
+      "bytes": 2554
+    },
+    "quality.json": {
+      "sha256": "ae67fbc56e040936ff228b573d578bbffad2deb2be4b98dee4263bb97fb74989",
+      "bytes": 1169
+    }
+  }
+}

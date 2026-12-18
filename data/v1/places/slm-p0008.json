@@ -1,0 +1,204 @@
+{
+  "schemaVersion": "1.2.0",
+  "id": "slm-p0008",
+  "legacy": {
+    "collection": "stores",
+    "key": "福州世祖胡椒餅士林店"
+  },
+  "entityType": "food_vendor",
+  "names": {
+    "zh-Hant": {
+      "value": "福州世祖胡椒餅士林店",
+      "evidenceState": "imported",
+      "sourceRefs": [
+        "src-legacy-map"
+      ],
+      "observedOn": null,
+      "reviewAfter": null
+    }
+  },
+  "location": {
+    "address": {
+      "value": "臺北市士林區大南路45號",
+      "evidenceState": "historical_confirmation",
+      "sourceRefs": [
+        "src-legacy-map",
+        "src-address-confirmations",
+        "src-link-013",
+        "src-link-014"
+      ],
+      "observedOn": "2026-10-27",
+      "reviewAfter": "2026-11-26"
+    },
+    "geo": {
+      "value": null,
+      "evidenceState": "unknown",
+      "sourceRefs": [],
+      "observedOn": null,
+      "reviewAfter": null
+    },
+    "mapPoint": {
+      "x": 921.1826535508521,
+      "y": 533.2347316976146,
+      "coordinateSpace": "shilin-illustration-1536x1608",
+      "isGeographic": false
+    }
+  },
+  "openingHours": {
+    "value": {
+      "timeZone": "Asia/Taipei",
+      "weekly": [
+        {
+          "dayOfWeek": 1,
+          "closed": false,
+          "intervals": [
+            {
+              "opens": "16:00",
+              "closes": "00:00",
+              "endsNextDay": true
+            }
+          ]
+        },
+        {
+          "dayOfWeek": 2,
+          "closed": false,
+          "intervals": [
+            {
+              "opens": "16:00",
+              "closes": "00:00",
+              "endsNextDay": true
+            }
+          ]
+        },
+        {
+          "dayOfWeek": 3,
+          "closed": false,
+          "intervals": [
+            {
+              "opens": "16:00",
+              "closes": "00:00",
+              "endsNextDay": true
+            }
+          ]
+        },
+        {
+          "dayOfWeek": 4,
+          "closed": false,
+          "intervals": [
+            {
+              "opens": "16:00",
+              "closes": "00:00",
+              "endsNextDay": true
+            }
+          ]
+        },
+        {
+          "dayOfWeek": 5,
+          "closed": false,
+          "intervals": [
+            {
+              "opens": "16:00",
+              "closes": "00:00",
+              "endsNextDay": true
+            }
+          ]
+        },
+        {
+          "dayOfWeek": 6,
+          "closed": false,
+          "intervals": [
+            {
+              "opens": "16:00",
+              "closes": "00:00",
+              "endsNextDay": true
+            }
+          ]
+        },
+        {
+          "dayOfWeek": 7,
+          "closed": false,
+          "intervals": [
+            {
+              "opens": "16:00",
+              "closes": "00:00",
+              "endsNextDay": true
+            }
+          ]
+        }
+      ],
+      "exceptions": [],
+      "unknownDays": []
+    },
+    "evidenceState": "published_source",
+    "sourceRefs": [
+      "src-maps-20261218-slm-p0008"
+    ],
+    "observedOn": null,
+    "reviewAfter": null,
+    "checkedOn": "2026-12-18",
+    "sourcePublishedOn": null,
+    "coverage": "complete_schedule",
+    "notes": "Google 地圖刊載的一般時段，並非已確認每天都營業或今日會開門。固定公休另列，未找到可採用的官方公告即維持未知。"
+  },
+  "prices": {
+    "value": null,
+    "evidenceState": "unknown",
+    "sourceRefs": [],
+    "observedOn": null,
+    "reviewAfter": null
+  },
+  "paymentMethods": {
+    "value": [
+      "cash"
+    ],
+    "evidenceState": "published_source",
+    "sourceRefs": [
+      "src-maps-20261218-slm-p0008"
+    ],
+    "observedOn": null,
+    "reviewAfter": null,
+    "checkedOn": "2026-12-18",
+    "sourcePublishedOn": null,
+    "coverage": "reported_cash_only",
+    "notes": "Google 地圖簡介明列「只收現金」；記為平台刊載，未向店家確認；未列出電子支付品牌。"
+  },
+  "operationalStatus": {
+    "value": null,
+    "evidenceState": "unknown",
+    "sourceRefs": [],
+    "observedOn": null,
+    "reviewAfter": null
+  },
+  "restroom": {
+    "value": null,
+    "evidenceState": "unknown",
+    "sourceRefs": [],
+    "observedOn": null,
+    "reviewAfter": null
+  },
+  "navigation": {
+    "google": "https://www.google.com/maps/dir/?api=1&destination=%E7%A6%8F%E5%B7%9E%E4%B8%96%E7%A5%96%E8%83%A1%E6%A4%92%E9%A4%85+%E5%A3%AB%E6%9E%97%E5%BA%97+%E8%87%BA%E5%8C%97%E5%B8%82%E5%A3%AB%E6%9E%97%E5%8D%80%E5%A4%A7%E5%8D%97%E8%B7%AF45%E8%99%9F&travelmode=walking&dir_action=navigate",
+    "apple": "https://maps.apple.com/directions?destination=%E7%A6%8F%E5%B7%9E%E4%B8%96%E7%A5%96%E8%83%A1%E6%A4%92%E9%A4%85+%E5%A3%AB%E6%9E%97%E5%BA%97+%E8%87%BA%E5%8C%97%E5%B8%82%E5%A3%AB%E6%9E%97%E5%8D%80%E5%A4%A7%E5%8D%97%E8%B7%AF45%E8%99%9F&mode=walking",
+    "googlePlaceId": {
+      "value": null,
+      "evidenceState": "unknown",
+      "sourceRefs": [],
+      "observedOn": null,
+      "reviewAfter": null
+    },
+    "targetLabel": "福州世祖胡椒餅 士林店",
+    "liveListingVerified": false
+  },
+  "relationships": {
+    "operatorConnection": "not_assessed"
+  },
+  "recordUpdatedOn": "2026-12-18",
+  "researchCheckedOn": "2026-12-18",
+  "regularClosures": {
+    "value": null,
+    "evidenceState": "unknown",
+    "sourceRefs": [],
+    "observedOn": null,
+    "reviewAfter": null
+  }
+}

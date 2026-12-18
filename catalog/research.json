@@ -1,0 +1,1376 @@
+[
+  {
+    "placeId": "slm-p0001",
+    "name": "阿輝麵線",
+    "address": "臺北市士林區大南路52號",
+    "checkedOn": "2026-12-18",
+    "merchantContacted": false,
+    "fields": {
+      "openingHours": {
+        "decision": "filled",
+        "examinedSourceRefs": [
+          "src-web-20261218-ahui-carol",
+          "src-web-20261218-ahui-darren",
+          "src-web-20261218-ahui-city",
+          "src-maps-20261218-slm-p0001"
+        ],
+        "summary": "週一 15:30–23:30；週二 15:30–23:30；週三 15:30–23:30；週四 15:30–23:30；週五 15:30–23:30；週六 15:30–23:30；週日 15:30–23:30（Google 地圖參考）",
+        "reason": null
+      },
+      "prices": {
+        "decision": "filled",
+        "examinedSourceRefs": [
+          "src-web-20261218-ahui-jun",
+          "src-web-20261218-ahui-shark",
+          "src-maps-20261218-ahui-menu-photo"
+        ],
+        "summary": "綜合麵線小60／大70（相片標2026年3月）",
+        "reason": null
+      },
+      "paymentMethods": {
+        "decision": "filled",
+        "examinedSourceRefs": [
+          "src-web-20261218-ahui-carol",
+          "src-web-20261218-ahui-darren",
+          "src-web-20261218-ahui-city",
+          "src-maps-20261218-slm-p0001"
+        ],
+        "summary": "現金；其他方式未知（來源有歧異）",
+        "reason": null
+      },
+      "regularClosures": {
+        "decision": "unknown",
+        "examinedSourceRefs": [
+          "src-maps-20261218-slm-p0001",
+          "src-web-20261218-ahui-carol",
+          "src-web-20261218-ahui-darren",
+          "src-web-20261218-ahui-city"
+        ],
+        "summary": "未知（待店家官方公告）",
+        "reason": "未讀到可採用的店家官方固定公休公告；不將Google地圖「休息」、食記或轉載推定為固定公休。"
+      }
+    },
+    "previousReviews": [
+      {
+        "checkedOn": "2026-12-18",
+        "method": "initial_public_web_research",
+        "fields": {
+          "openingHours": {
+            "decision": "filled",
+            "examinedSourceRefs": [
+              "src-web-20261218-ahui-carol",
+              "src-web-20261218-ahui-darren",
+              "src-web-20261218-ahui-city"
+            ],
+            "summary": "每日15:30–23:30（刊載時段）",
+            "reason": null
+          },
+          "prices": {
+            "decision": "unknown",
+            "examinedSourceRefs": [
+              "src-web-20261218-ahui-jun",
+              "src-web-20261218-ahui-shark"
+            ],
+            "summary": "未知",
+            "reason": "近期同店食記的小碗綜合麵線分別40與60元，未確認容量與拍攝日期，不選一個當現價。"
+          },
+          "paymentMethods": {
+            "decision": "filled",
+            "examinedSourceRefs": [
+              "src-web-20261218-ahui-carol",
+              "src-web-20261218-ahui-darren",
+              "src-web-20261218-ahui-city"
+            ],
+            "summary": "現金；其他支付方式未知",
+            "reason": null
+          }
+        }
+      }
+    ],
+    "googleMapsReview": {
+      "checkedOn": "2026-12-18",
+      "merchantContacted": false,
+      "sourceRef": "src-maps-20261218-slm-p0001",
+      "rawUpdateLabel": null,
+      "scope": "weekly_hours_and_about_payment_for_all_15; menu_review_for_previously_unknown_prices",
+      "branchMatch": "name_and_address"
+    }
+  },
+  {
+    "placeId": "slm-p0002",
+    "name": "寒天Q棒",
+    "address": "臺北市士林區大南路126號",
+    "checkedOn": "2026-12-18",
+    "merchantContacted": false,
+    "fields": {
+      "openingHours": {
+        "decision": "filled",
+        "examinedSourceRefs": [
+          "src-web-20261218-agar-auto",
+          "src-web-20261218-agar-index",
+          "src-web-20261218-agar-old",
+          "src-maps-20261218-slm-p0002"
+        ],
+        "summary": "週一 18:00–22:00；週二 18:00–22:00；週三 18:00–22:00；週四 18:00–22:00；週五 18:00–22:30；週六 17:00–22:30；週日 17:00–22:00（Google 地圖參考）",
+        "reason": null
+      },
+      "prices": {
+        "decision": "filled",
+        "examinedSourceRefs": [
+          "src-web-20261218-agar-old",
+          "src-web-20261218-agar-auto",
+          "src-maps-20261218-agar-official-menu"
+        ],
+        "summary": "寒天Q棒15元／支（官方菜單；更新日不明）",
+        "reason": null
+      },
+      "paymentMethods": {
+        "decision": "filled",
+        "examinedSourceRefs": [
+          "src-web-20261218-agar-auto",
+          "src-web-20261218-agar-old",
+          "src-maps-20261218-slm-p0002"
+        ],
+        "summary": "現金（Google 地圖列只收現金）",
+        "reason": null
+      },
+      "regularClosures": {
+        "decision": "unknown",
+        "examinedSourceRefs": [
+          "src-maps-20261218-slm-p0002",
+          "src-web-20261218-agar-auto",
+          "src-web-20261218-agar-index",
+          "src-web-20261218-agar-old"
+        ],
+        "summary": "未知（待店家官方公告）",
+        "reason": "未讀到可採用的店家官方固定公休公告；不將Google地圖「休息」、食記或轉載推定為固定公休。"
+      }
+    },
+    "previousReviews": [
+      {
+        "checkedOn": "2026-12-18",
+        "method": "initial_public_web_research",
+        "fields": {
+          "openingHours": {
+            "decision": "unknown",
+            "examinedSourceRefs": [
+              "src-web-20261218-agar-auto",
+              "src-web-20261218-agar-index",
+              "src-web-20261218-agar-old"
+            ],
+            "summary": "未知",
+            "reason": "18:00–22:00與週末17:00起、部分日22:30收攤等記載不一致，且公休機動，缺近期官方時刻。"
+          },
+          "prices": {
+            "decision": "unknown",
+            "examinedSourceRefs": [
+              "src-web-20261218-agar-old",
+              "src-web-20261218-agar-auto"
+            ],
+            "summary": "未知",
+            "reason": "10元只找到約2019–2020年紀錄；平台100元是預算，不是單支售價，均未採入。"
+          },
+          "paymentMethods": {
+            "decision": "unknown",
+            "examinedSourceRefs": [
+              "src-web-20261218-agar-auto",
+              "src-web-20261218-agar-old"
+            ],
+            "summary": "未知",
+            "reason": "現金記載來自過舊食記與自述不保證正確的未註日期列表，未獲近期商家確認。"
+          }
+        }
+      }
+    ],
+    "googleMapsReview": {
+      "checkedOn": "2026-12-18",
+      "merchantContacted": false,
+      "sourceRef": "src-maps-20261218-slm-p0002",
+      "rawUpdateLabel": null,
+      "scope": "weekly_hours_and_about_payment_for_all_15; menu_review_for_previously_unknown_prices",
+      "branchMatch": "name_and_address"
+    }
+  },
+  {
+    "placeId": "slm-p0003",
+    "name": "好朋友涼麵",
+    "address": "臺北市士林區大南路31號",
+    "checkedOn": "2026-12-18",
+    "merchantContacted": false,
+    "fields": {
+      "openingHours": {
+        "decision": "partially_filled",
+        "examinedSourceRefs": [
+          "src-web-20261218-good-city",
+          "src-web-20261218-good-michelin",
+          "src-web-20261218-good-tvbs",
+          "src-web-20261218-good-whitney",
+          "src-maps-20261218-slm-p0003"
+        ],
+        "summary": "週一 16:30–23:30；週二 16:30–23:30；週三 16:30–23:30；週五 16:30–23:30；週六 16:30–23:30；週日 16:30–23:30；週四時段未知（Google 地圖參考）",
+        "reason": null
+      },
+      "prices": {
+        "decision": "filled",
+        "examinedSourceRefs": [
+          "src-web-20261218-good-tvbs",
+          "src-web-20261218-good-whitney"
+        ],
+        "summary": "涼麵小60／大75；味噌湯加蛋45",
+        "reason": null
+      },
+      "paymentMethods": {
+        "decision": "filled",
+        "examinedSourceRefs": [
+          "src-web-20261218-good-michelin",
+          "src-maps-20261218-slm-p0003"
+        ],
+        "summary": "現金（Google 地圖列只收現金）",
+        "reason": null
+      },
+      "regularClosures": {
+        "decision": "unknown",
+        "examinedSourceRefs": [
+          "src-maps-20261218-slm-p0003",
+          "src-web-20261218-good-city",
+          "src-web-20261218-good-michelin",
+          "src-web-20261218-good-tvbs",
+          "src-web-20261218-good-whitney"
+        ],
+        "summary": "未知（待店家官方公告）",
+        "reason": "未讀到可採用的店家官方固定公休公告；不將Google地圖「休息」、食記或轉載推定為固定公休。"
+      }
+    },
+    "previousReviews": [
+      {
+        "checkedOn": "2026-12-18",
+        "method": "initial_public_web_research",
+        "fields": {
+          "openingHours": {
+            "decision": "partially_filled",
+            "examinedSourceRefs": [
+              "src-web-20261218-good-city",
+              "src-web-20261218-good-michelin",
+              "src-web-20261218-good-tvbs",
+              "src-web-20261218-good-whitney"
+            ],
+            "summary": "週一二三五六日16:30–23:30；週四未知",
+            "reason": null
+          },
+          "prices": {
+            "decision": "filled",
+            "examinedSourceRefs": [
+              "src-web-20261218-good-tvbs",
+              "src-web-20261218-good-whitney"
+            ],
+            "summary": "涼麵小60／大75；味噌湯加蛋45",
+            "reason": null
+          },
+          "paymentMethods": {
+            "decision": "filled",
+            "examinedSourceRefs": [
+              "src-web-20261218-good-michelin"
+            ],
+            "summary": "現金（米其林列現金限定）",
+            "reason": null
+          }
+        }
+      }
+    ],
+    "googleMapsReview": {
+      "checkedOn": "2026-12-18",
+      "merchantContacted": false,
+      "sourceRef": "src-maps-20261218-slm-p0003",
+      "rawUpdateLabel": "3 週前已透過電話更新",
+      "scope": "weekly_hours_and_about_payment_for_all_15; menu_review_for_previously_unknown_prices",
+      "branchMatch": "name_and_address"
+    }
+  },
+  {
+    "placeId": "slm-p0004",
+    "name": "鍾家原上海生煎包",
+    "address": "臺北市士林區小東街38號",
+    "checkedOn": "2026-12-18",
+    "merchantContacted": false,
+    "fields": {
+      "openingHours": {
+        "decision": "partially_filled",
+        "examinedSourceRefs": [
+          "src-web-20261218-zhong-michelin",
+          "src-web-20261218-zhong-girls",
+          "src-maps-20261218-slm-p0004"
+        ],
+        "summary": "週一 15:00–20:00；週二 15:00–20:00；週四 15:00–20:00；週五 15:00–20:00；週六 14:00–20:00；週日 14:00–20:00；週三時段未知（Google 地圖參考）",
+        "reason": null
+      },
+      "prices": {
+        "decision": "filled",
+        "examinedSourceRefs": [
+          "src-web-20261218-zhong-girls",
+          "src-web-20261218-zhong-k"
+        ],
+        "summary": "高麗菜包20／鮮肉包20，每顆",
+        "reason": null
+      },
+      "paymentMethods": {
+        "decision": "filled",
+        "examinedSourceRefs": [
+          "src-web-20261218-zhong-michelin",
+          "src-maps-20261218-slm-p0004"
+        ],
+        "summary": "現金（Google 地圖列只收現金）",
+        "reason": null
+      },
+      "regularClosures": {
+        "decision": "unknown",
+        "examinedSourceRefs": [
+          "src-maps-20261218-slm-p0004",
+          "src-web-20261218-zhong-michelin",
+          "src-web-20261218-zhong-girls",
+          "src-maps-20261218-zhong-official-attempt"
+        ],
+        "summary": "未知（待店家官方公告）",
+        "reason": "未讀到可採用的店家官方固定公休公告；不將Google地圖「休息」、食記或轉載推定為固定公休。 粉絲頁需要登入，未確認公告。"
+      }
+    },
+    "previousReviews": [
+      {
+        "checkedOn": "2026-12-18",
+        "method": "initial_public_web_research",
+        "fields": {
+          "openingHours": {
+            "decision": "partially_filled",
+            "examinedSourceRefs": [
+              "src-web-20261218-zhong-michelin",
+              "src-web-20261218-zhong-girls"
+            ],
+            "summary": "週三公休；其他日開收時間未知",
+            "reason": null
+          },
+          "prices": {
+            "decision": "filled",
+            "examinedSourceRefs": [
+              "src-web-20261218-zhong-girls",
+              "src-web-20261218-zhong-k"
+            ],
+            "summary": "高麗菜包20／鮮肉包20，每顆",
+            "reason": null
+          },
+          "paymentMethods": {
+            "decision": "filled",
+            "examinedSourceRefs": [
+              "src-web-20261218-zhong-michelin"
+            ],
+            "summary": "現金（米其林列現金限定）",
+            "reason": null
+          }
+        }
+      }
+    ],
+    "googleMapsReview": {
+      "checkedOn": "2026-12-18",
+      "merchantContacted": false,
+      "sourceRef": "src-maps-20261218-slm-p0004",
+      "rawUpdateLabel": null,
+      "scope": "weekly_hours_and_about_payment_for_all_15; menu_review_for_previously_unknown_prices",
+      "branchMatch": "name_and_address"
+    }
+  },
+  {
+    "placeId": "slm-p0005",
+    "name": "家鄉碳烤雞排",
+    "address": "臺北市士林區基河路1號",
+    "checkedOn": "2026-12-18",
+    "merchantContacted": false,
+    "fields": {
+      "openingHours": {
+        "decision": "filled",
+        "examinedSourceRefs": [
+          "src-web-20261218-home-andy",
+          "src-web-20261218-home-lupanda",
+          "src-web-20261218-home-nownews",
+          "src-maps-20261218-slm-p0005"
+        ],
+        "summary": "週一 16:00–翌日00:00；週二 16:00–翌日00:00；週三 16:00–翌日00:00；週四 16:00–翌日00:00；週五 16:00–翌日00:00；週六 16:00–翌日00:00；週日 16:00–翌日00:00（Google 地圖參考）",
+        "reason": null
+      },
+      "prices": {
+        "decision": "filled",
+        "examinedSourceRefs": [
+          "src-web-20261218-home-andy",
+          "src-web-20261218-home-lupanda"
+        ],
+        "summary": "碳烤雞排100／片",
+        "reason": null
+      },
+      "paymentMethods": {
+        "decision": "filled",
+        "examinedSourceRefs": [
+          "src-web-20261218-home-lupanda",
+          "src-maps-20261218-slm-p0005"
+        ],
+        "summary": "現金（Google 地圖列只收現金）",
+        "reason": null
+      },
+      "regularClosures": {
+        "decision": "unknown",
+        "examinedSourceRefs": [
+          "src-maps-20261218-slm-p0005",
+          "src-web-20261218-home-andy",
+          "src-web-20261218-home-lupanda",
+          "src-web-20261218-home-nownews"
+        ],
+        "summary": "未知（待店家官方公告）",
+        "reason": "未讀到可採用的店家官方固定公休公告；不將Google地圖「休息」、食記或轉載推定為固定公休。"
+      }
+    },
+    "previousReviews": [
+      {
+        "checkedOn": "2026-12-18",
+        "method": "initial_public_web_research",
+        "fields": {
+          "openingHours": {
+            "decision": "filled",
+            "examinedSourceRefs": [
+              "src-web-20261218-home-andy",
+              "src-web-20261218-home-lupanda",
+              "src-web-20261218-home-nownews"
+            ],
+            "summary": "每日16:00–翌日00:00（刊載時段）",
+            "reason": null
+          },
+          "prices": {
+            "decision": "filled",
+            "examinedSourceRefs": [
+              "src-web-20261218-home-andy",
+              "src-web-20261218-home-lupanda"
+            ],
+            "summary": "碳烤雞排100／片",
+            "reason": null
+          },
+          "paymentMethods": {
+            "decision": "unknown",
+            "examinedSourceRefs": [
+              "src-web-20261218-home-lupanda"
+            ],
+            "summary": "未知",
+            "reason": "近期可核對的實吃與價目文章未明載付款方式；僅有舊文及轉貼評論稱收現金，暫不填現況。"
+          }
+        }
+      }
+    ],
+    "googleMapsReview": {
+      "checkedOn": "2026-12-18",
+      "merchantContacted": false,
+      "sourceRef": "src-maps-20261218-slm-p0005",
+      "rawUpdateLabel": null,
+      "scope": "weekly_hours_and_about_payment_for_all_15; menu_review_for_previously_unknown_prices",
+      "branchMatch": "name_and_address"
+    }
+  },
+  {
+    "placeId": "slm-p0006",
+    "name": "豪大大雞排",
+    "address": "臺北市士林區基河路115號",
+    "checkedOn": "2026-12-18",
+    "merchantContacted": false,
+    "fields": {
+      "openingHours": {
+        "decision": "filled",
+        "examinedSourceRefs": [
+          "src-web-20261218-home-andy",
+          "src-web-20261218-hot-baliman",
+          "src-maps-20261218-slm-p0006"
+        ],
+        "summary": "週一 15:30–翌日00:00；週二 15:30–翌日00:00；週三 15:30–翌日00:00；週四 15:30–翌日00:00；週五 15:30–翌日00:00；週六 15:30–翌日00:00；週日 15:30–翌日00:00（Google 地圖參考）",
+        "reason": null
+      },
+      "prices": {
+        "decision": "filled",
+        "examinedSourceRefs": [
+          "src-web-20261218-hot-baliman"
+        ],
+        "summary": "招牌雞排95／片",
+        "reason": null
+      },
+      "paymentMethods": {
+        "decision": "filled",
+        "examinedSourceRefs": [
+          "src-web-20261218-hot-baliman",
+          "src-maps-20261218-slm-p0006"
+        ],
+        "summary": "現金（Google 地圖列只收現金）",
+        "reason": null
+      },
+      "regularClosures": {
+        "decision": "unknown",
+        "examinedSourceRefs": [
+          "src-maps-20261218-slm-p0006",
+          "src-web-20261218-home-andy",
+          "src-web-20261218-hot-baliman"
+        ],
+        "summary": "未知（待店家官方公告）",
+        "reason": "未讀到可採用的店家官方固定公休公告；不將Google地圖「休息」、食記或轉載推定為固定公休。"
+      }
+    },
+    "previousReviews": [
+      {
+        "checkedOn": "2026-12-18",
+        "method": "initial_public_web_research",
+        "fields": {
+          "openingHours": {
+            "decision": "filled",
+            "examinedSourceRefs": [
+              "src-web-20261218-home-andy",
+              "src-web-20261218-hot-baliman"
+            ],
+            "summary": "每日約15:30–翌日00:00（刊載時段）",
+            "reason": null
+          },
+          "prices": {
+            "decision": "filled",
+            "examinedSourceRefs": [
+              "src-web-20261218-hot-baliman"
+            ],
+            "summary": "招牌雞排95／片",
+            "reason": null
+          },
+          "paymentMethods": {
+            "decision": "filled",
+            "examinedSourceRefs": [
+              "src-web-20261218-hot-baliman"
+            ],
+            "summary": "現金（來源列現金限定）",
+            "reason": null
+          }
+        }
+      }
+    ],
+    "googleMapsReview": {
+      "checkedOn": "2026-12-18",
+      "merchantContacted": false,
+      "sourceRef": "src-maps-20261218-slm-p0006",
+      "rawUpdateLabel": null,
+      "scope": "weekly_hours_and_about_payment_for_all_15; menu_review_for_previously_unknown_prices",
+      "branchMatch": "name_and_address"
+    }
+  },
+  {
+    "placeId": "slm-p0007",
+    "name": "陳記臘腸大香腸",
+    "address": "臺北市士林區大南路89之15號",
+    "checkedOn": "2026-12-18",
+    "merchantContacted": false,
+    "fields": {
+      "openingHours": {
+        "decision": "filled",
+        "examinedSourceRefs": [
+          "src-web-20261218-chen-tabelog",
+          "src-web-20261218-chen-tripool",
+          "src-maps-20261218-slm-p0007"
+        ],
+        "summary": "週一 16:00–翌日00:00；週二 16:00–翌日00:00；週三 16:00–翌日00:00；週四 16:00–翌日00:00；週五 16:00–翌日00:00；週六 16:00–翌日00:00；週日 16:00–翌日00:00（Google 地圖參考）",
+        "reason": null
+      },
+      "prices": {
+        "decision": "unknown",
+        "examinedSourceRefs": [
+          "src-web-20261218-chen-tripool",
+          "src-web-20261218-chen-tabelog",
+          "src-maps-20261218-slm-p0007"
+        ],
+        "summary": "未知",
+        "reason": "Google地圖菜單相片標2025年4月及2020年3月；部分價牌可能與相鄰攤位重疊，未確認近期同品項、同份量現價，維持未知。"
+      },
+      "paymentMethods": {
+        "decision": "filled",
+        "examinedSourceRefs": [
+          "src-web-20261218-chen-tabelog",
+          "src-maps-20261218-slm-p0007"
+        ],
+        "summary": "現金（Google 地圖列只收現金）",
+        "reason": null
+      },
+      "regularClosures": {
+        "decision": "unknown",
+        "examinedSourceRefs": [
+          "src-maps-20261218-slm-p0007",
+          "src-web-20261218-chen-tabelog",
+          "src-web-20261218-chen-tripool"
+        ],
+        "summary": "未知（待店家官方公告）",
+        "reason": "未讀到可採用的店家官方固定公休公告；不將Google地圖「休息」、食記或轉載推定為固定公休。"
+      }
+    },
+    "previousReviews": [
+      {
+        "checkedOn": "2026-12-18",
+        "method": "initial_public_web_research",
+        "fields": {
+          "openingHours": {
+            "decision": "unknown",
+            "examinedSourceRefs": [
+              "src-web-20261218-chen-tabelog",
+              "src-web-20261218-chen-tripool"
+            ],
+            "summary": "未知",
+            "reason": "食べログ已標營運狀況待確認；不能拿舊16:00–24:00作現況，也不能據此宣稱歇業。"
+          },
+          "prices": {
+            "decision": "unknown",
+            "examinedSourceRefs": [
+              "src-web-20261218-chen-tripool",
+              "src-web-20261218-chen-tabelog"
+            ],
+            "summary": "未知",
+            "reason": "僅見舊攻略200元，份量單位與現行菜單不明，未採。"
+          },
+          "paymentMethods": {
+            "decision": "unknown",
+            "examinedSourceRefs": [
+              "src-web-20261218-chen-tabelog"
+            ],
+            "summary": "未知",
+            "reason": "不接受信用卡不等於只收現金；頁面本身也在營運狀況待確認狀態。"
+          }
+        }
+      }
+    ],
+    "googleMapsReview": {
+      "checkedOn": "2026-12-18",
+      "merchantContacted": false,
+      "sourceRef": "src-maps-20261218-slm-p0007",
+      "rawUpdateLabel": null,
+      "scope": "weekly_hours_and_about_payment_for_all_15; menu_review_for_previously_unknown_prices",
+      "branchMatch": "name_and_phone_only"
+    }
+  },
+  {
+    "placeId": "slm-p0008",
+    "name": "福州世祖胡椒餅士林店",
+    "address": "臺北市士林區大南路45號",
+    "checkedOn": "2026-12-18",
+    "merchantContacted": false,
+    "fields": {
+      "openingHours": {
+        "decision": "filled",
+        "examinedSourceRefs": [
+          "src-web-20261218-fuzhou-openrice",
+          "src-web-20261218-fuzhou-tabelog",
+          "src-maps-20261218-slm-p0008"
+        ],
+        "summary": "週一 16:00–翌日00:00；週二 16:00–翌日00:00；週三 16:00–翌日00:00；週四 16:00–翌日00:00；週五 16:00–翌日00:00；週六 16:00–翌日00:00；週日 16:00–翌日00:00（Google 地圖參考）",
+        "reason": null
+      },
+      "prices": {
+        "decision": "unknown",
+        "examinedSourceRefs": [
+          "src-web-20261218-fuzhou-taiwanderers",
+          "src-maps-20261218-slm-p0008"
+        ],
+        "summary": "未知",
+        "reason": "Google地圖菜單相片：2024年7月60元、2025年9月65元；未找到可確認現價的近期價牌，維持未知。"
+      },
+      "paymentMethods": {
+        "decision": "filled",
+        "examinedSourceRefs": [
+          "src-web-20261218-fuzhou-openrice",
+          "src-web-20261218-fuzhou-tabelog",
+          "src-maps-20261218-slm-p0008"
+        ],
+        "summary": "現金（Google 地圖列只收現金）",
+        "reason": null
+      },
+      "regularClosures": {
+        "decision": "unknown",
+        "examinedSourceRefs": [
+          "src-maps-20261218-slm-p0008",
+          "src-web-20261218-fuzhou-openrice",
+          "src-web-20261218-fuzhou-tabelog"
+        ],
+        "summary": "未知（待店家官方公告）",
+        "reason": "未讀到可採用的店家官方固定公休公告；不將Google地圖「休息」、食記或轉載推定為固定公休。"
+      }
+    },
+    "previousReviews": [
+      {
+        "checkedOn": "2026-12-18",
+        "method": "initial_public_web_research",
+        "fields": {
+          "openingHours": {
+            "decision": "filled",
+            "examinedSourceRefs": [
+              "src-web-20261218-fuzhou-openrice",
+              "src-web-20261218-fuzhou-tabelog"
+            ],
+            "summary": "每日16:00–翌日00:00（刊載時段）",
+            "reason": null
+          },
+          "prices": {
+            "decision": "unknown",
+            "examinedSourceRefs": [
+              "src-web-20261218-fuzhou-taiwanderers"
+            ],
+            "summary": "未知",
+            "reason": "可讀取的士林分店65元紀錄，來源明言是2025年初；文章2026年更新不等於價格重查，未填成現行價格。其他分店65元也不套用。"
+          },
+          "paymentMethods": {
+            "decision": "filled",
+            "examinedSourceRefs": [
+              "src-web-20261218-fuzhou-openrice",
+              "src-web-20261218-fuzhou-tabelog"
+            ],
+            "summary": "現金；其他方式未知",
+            "reason": null
+          }
+        }
+      }
+    ],
+    "googleMapsReview": {
+      "checkedOn": "2026-12-18",
+      "merchantContacted": false,
+      "sourceRef": "src-maps-20261218-slm-p0008",
+      "rawUpdateLabel": null,
+      "scope": "weekly_hours_and_about_payment_for_all_15; menu_review_for_previously_unknown_prices",
+      "branchMatch": "name_and_address"
+    }
+  },
+  {
+    "placeId": "slm-p0009",
+    "name": "辛發亭",
+    "address": "臺北市士林區安平街1號",
+    "checkedOn": "2026-12-18",
+    "merchantContacted": false,
+    "fields": {
+      "openingHours": {
+        "decision": "partially_filled",
+        "examinedSourceRefs": [
+          "src-web-20261218-home-andy",
+          "src-web-20261218-xin-auto",
+          "src-web-20261218-xin-openrice",
+          "src-maps-20261218-slm-p0009"
+        ],
+        "summary": "週一 14:00–23:00；週三 14:00–23:00；週四 14:00–23:00；週五 14:00–23:00；週六 14:00–23:00；週日 14:00–23:00；週二時段未知（Google 地圖參考）",
+        "reason": null
+      },
+      "prices": {
+        "decision": "filled",
+        "examinedSourceRefs": [
+          "src-web-20261218-home-andy"
+        ],
+        "summary": "新鮮芒果雪片170／份（季節品、紀錄日期不明）",
+        "reason": null
+      },
+      "paymentMethods": {
+        "decision": "filled",
+        "examinedSourceRefs": [
+          "src-web-20261218-xin-openrice",
+          "src-web-20261218-xin-auto",
+          "src-maps-20261218-slm-p0009"
+        ],
+        "summary": "現金（Google 地圖列只收現金）",
+        "reason": null
+      },
+      "regularClosures": {
+        "decision": "unknown",
+        "examinedSourceRefs": [
+          "src-maps-20261218-slm-p0009",
+          "src-web-20261218-home-andy",
+          "src-web-20261218-xin-auto",
+          "src-web-20261218-xin-openrice"
+        ],
+        "summary": "未知（待店家官方公告）",
+        "reason": "未讀到可採用的店家官方固定公休公告；不將Google地圖「休息」、食記或轉載推定為固定公休。"
+      }
+    },
+    "previousReviews": [
+      {
+        "checkedOn": "2026-12-18",
+        "method": "initial_public_web_research",
+        "fields": {
+          "openingHours": {
+            "decision": "unknown",
+            "examinedSourceRefs": [
+              "src-web-20261218-home-andy",
+              "src-web-20261218-xin-auto",
+              "src-web-20261218-xin-openrice"
+            ],
+            "summary": "未知",
+            "reason": "週二休、週四休、無固定休與14:00或14:30開門等版本互相不一致，未能確認。"
+          },
+          "prices": {
+            "decision": "filled",
+            "examinedSourceRefs": [
+              "src-web-20261218-home-andy"
+            ],
+            "summary": "新鮮芒果雪片170／份（季節品、紀錄日期不明）",
+            "reason": null
+          },
+          "paymentMethods": {
+            "decision": "filled",
+            "examinedSourceRefs": [
+              "src-web-20261218-xin-openrice",
+              "src-web-20261218-xin-auto"
+            ],
+            "summary": "現金；其他方式未知",
+            "reason": null
+          }
+        }
+      }
+    ],
+    "googleMapsReview": {
+      "checkedOn": "2026-12-18",
+      "merchantContacted": false,
+      "sourceRef": "src-maps-20261218-slm-p0009",
+      "rawUpdateLabel": null,
+      "scope": "weekly_hours_and_about_payment_for_all_15; menu_review_for_previously_unknown_prices",
+      "branchMatch": "name_and_address"
+    }
+  },
+  {
+    "placeId": "slm-p0010",
+    "name": "王記青蛙下蛋",
+    "address": "臺北市士林區大南路136號",
+    "checkedOn": "2026-12-18",
+    "merchantContacted": false,
+    "fields": {
+      "openingHours": {
+        "decision": "filled",
+        "examinedSourceRefs": [
+          "src-web-20261218-wang-footinder",
+          "src-maps-20261218-slm-p0010"
+        ],
+        "summary": "週一 14:00–翌日00:00；週二 14:00–翌日00:00；週三 14:00–翌日00:00；週四 14:00–翌日00:00；週五 14:00–翌日00:00；週六 14:00–翌日00:00；週日 14:00–翌日00:00（Google 地圖參考）",
+        "reason": null
+      },
+      "prices": {
+        "decision": "unknown",
+        "examinedSourceRefs": [
+          "src-web-20261218-wang-footinder",
+          "src-maps-20261218-slm-p0010"
+        ],
+        "summary": "未知",
+        "reason": "大南二店兩張菜單相片皆標2024年12月，50／60元為歷史品項；未套用文林路其他店菜單，現價維持未知。"
+      },
+      "paymentMethods": {
+        "decision": "unknown",
+        "examinedSourceRefs": [
+          "src-web-20261218-wang-footinder",
+          "src-maps-20261218-slm-p0010"
+        ],
+        "summary": "未知",
+        "reason": "Google 地圖簡介未列付款欄；未以顧客付鈔照片推定完整付款方式，也未套用其他分店。"
+      },
+      "regularClosures": {
+        "decision": "unknown",
+        "examinedSourceRefs": [
+          "src-maps-20261218-slm-p0010",
+          "src-web-20261218-wang-footinder"
+        ],
+        "summary": "未知（待店家官方公告）",
+        "reason": "未讀到可採用的店家官方固定公休公告；不將Google地圖「休息」、食記或轉載推定為固定公休。"
+      }
+    },
+    "previousReviews": [
+      {
+        "checkedOn": "2026-12-18",
+        "method": "initial_public_web_research",
+        "fields": {
+          "openingHours": {
+            "decision": "unknown",
+            "examinedSourceRefs": [
+              "src-web-20261218-wang-footinder"
+            ],
+            "summary": "未知",
+            "reason": "大南路136號只找到約2023年彙整頁，缺近期分店證據；未搬用文林路101巷總店時段。"
+          },
+          "prices": {
+            "decision": "unknown",
+            "examinedSourceRefs": [
+              "src-web-20261218-wang-footinder"
+            ],
+            "summary": "未知",
+            "reason": "沒有讀到可核對日期及品項份量的該分店菜單；不套其他青蛙下蛋店的35或50元。"
+          },
+          "paymentMethods": {
+            "decision": "unknown",
+            "examinedSourceRefs": [
+              "src-web-20261218-wang-footinder"
+            ],
+            "summary": "未知",
+            "reason": "頁尾現金／信用卡等字樣是整站泛用標籤，不是此門市付款欄。"
+          }
+        }
+      }
+    ],
+    "googleMapsReview": {
+      "checkedOn": "2026-12-18",
+      "merchantContacted": false,
+      "sourceRef": "src-maps-20261218-slm-p0010",
+      "rawUpdateLabel": null,
+      "scope": "weekly_hours_and_about_payment_for_all_15; menu_review_for_previously_unknown_prices",
+      "branchMatch": "name_and_address"
+    }
+  },
+  {
+    "placeId": "slm-p0011",
+    "name": "海友十全排骨",
+    "address": "臺北市士林區大東路49號",
+    "checkedOn": "2026-12-18",
+    "merchantContacted": false,
+    "fields": {
+      "openingHours": {
+        "decision": "partially_filled",
+        "examinedSourceRefs": [
+          "src-web-20261218-hai-claire",
+          "src-web-20261218-hai-udn",
+          "src-web-20261218-hai-openrice",
+          "src-maps-20261218-slm-p0011"
+        ],
+        "summary": "週一 15:00–翌日00:00；週三 15:00–翌日00:00；週四 15:00–翌日00:00；週五 15:00–翌日00:00；週六 15:00–翌日00:00；週日 15:00–翌日00:00；週二時段未知（Google 地圖參考）",
+        "reason": null
+      },
+      "prices": {
+        "decision": "filled",
+        "examinedSourceRefs": [
+          "src-web-20261218-hai-claire"
+        ],
+        "summary": "排骨110／肋排120／雞腿120／羊排180，每碗",
+        "reason": null
+      },
+      "paymentMethods": {
+        "decision": "filled",
+        "examinedSourceRefs": [
+          "src-web-20261218-hai-openrice",
+          "src-maps-20261218-slm-p0011"
+        ],
+        "summary": "現金（Google 地圖列只收現金）",
+        "reason": null
+      },
+      "regularClosures": {
+        "decision": "unknown",
+        "examinedSourceRefs": [
+          "src-maps-20261218-slm-p0011",
+          "src-web-20261218-hai-claire",
+          "src-web-20261218-hai-udn",
+          "src-web-20261218-hai-openrice"
+        ],
+        "summary": "未知（待店家官方公告）",
+        "reason": "未讀到可採用的店家官方固定公休公告；不將Google地圖「休息」、食記或轉載推定為固定公休。"
+      }
+    },
+    "previousReviews": [
+      {
+        "checkedOn": "2026-12-18",
+        "method": "initial_public_web_research",
+        "fields": {
+          "openingHours": {
+            "decision": "filled",
+            "examinedSourceRefs": [
+              "src-web-20261218-hai-claire",
+              "src-web-20261218-hai-udn",
+              "src-web-20261218-hai-openrice"
+            ],
+            "summary": "週三至週一15:00–翌日00:00；週二公休",
+            "reason": null
+          },
+          "prices": {
+            "decision": "filled",
+            "examinedSourceRefs": [
+              "src-web-20261218-hai-claire"
+            ],
+            "summary": "排骨110／肋排120／雞腿120／羊排180，每碗",
+            "reason": null
+          },
+          "paymentMethods": {
+            "decision": "filled",
+            "examinedSourceRefs": [
+              "src-web-20261218-hai-openrice"
+            ],
+            "summary": "現金；其他方式未知",
+            "reason": null
+          }
+        }
+      }
+    ],
+    "googleMapsReview": {
+      "checkedOn": "2026-12-18",
+      "merchantContacted": false,
+      "sourceRef": "src-maps-20261218-slm-p0011",
+      "rawUpdateLabel": null,
+      "scope": "weekly_hours_and_about_payment_for_all_15; menu_review_for_previously_unknown_prices",
+      "branchMatch": "name_and_address"
+    }
+  },
+  {
+    "placeId": "slm-p0012",
+    "name": "忠誠號蚵仔煎",
+    "address": "臺北市士林區大東路15之32號",
+    "checkedOn": "2026-12-18",
+    "merchantContacted": false,
+    "fields": {
+      "openingHours": {
+        "decision": "filled",
+        "examinedSourceRefs": [
+          "src-web-20261218-loyal-andy",
+          "src-web-20261218-loyal-afu",
+          "src-web-20261218-loyal-openrice",
+          "src-web-20261218-home-nownews",
+          "src-maps-20261218-slm-p0012"
+        ],
+        "summary": "週一 16:00–翌日01:00；週二 16:00–翌日01:00；週三 16:00–翌日01:00；週四 16:00–翌日01:00；週五 16:00–翌日01:00；週六 16:00–翌日01:00；週日 16:00–翌日01:00（Google 地圖參考）",
+        "reason": null
+      },
+      "prices": {
+        "decision": "filled",
+        "examinedSourceRefs": [
+          "src-web-20261218-loyal-afu",
+          "src-web-20261218-loyal-andy"
+        ],
+        "summary": "基隆天婦羅60／份；蚵仔煎價格未知",
+        "reason": null
+      },
+      "paymentMethods": {
+        "decision": "filled",
+        "examinedSourceRefs": [
+          "src-web-20261218-loyal-openrice",
+          "src-web-20261218-loyal-conflict",
+          "src-maps-20261218-slm-p0012"
+        ],
+        "summary": "現金（Google 地圖列只收現金）",
+        "reason": null
+      },
+      "regularClosures": {
+        "decision": "unknown",
+        "examinedSourceRefs": [
+          "src-maps-20261218-slm-p0012",
+          "src-web-20261218-loyal-andy",
+          "src-web-20261218-loyal-afu",
+          "src-web-20261218-loyal-openrice",
+          "src-web-20261218-home-nownews"
+        ],
+        "summary": "未知（待店家官方公告）",
+        "reason": "未讀到可採用的店家官方固定公休公告；不將Google地圖「休息」、食記或轉載推定為固定公休。"
+      }
+    },
+    "previousReviews": [
+      {
+        "checkedOn": "2026-12-18",
+        "method": "initial_public_web_research",
+        "fields": {
+          "openingHours": {
+            "decision": "unknown",
+            "examinedSourceRefs": [
+              "src-web-20261218-loyal-andy",
+              "src-web-20261218-loyal-afu",
+              "src-web-20261218-loyal-openrice",
+              "src-web-20261218-home-nownews"
+            ],
+            "summary": "未知",
+            "reason": "每日16或17點開，以及週末15點開等時段不一致，未能確認現行分日時間。"
+          },
+          "prices": {
+            "decision": "filled",
+            "examinedSourceRefs": [
+              "src-web-20261218-loyal-afu",
+              "src-web-20261218-loyal-andy"
+            ],
+            "summary": "基隆天婦羅60／份；蚵仔煎價格未知",
+            "reason": null
+          },
+          "paymentMethods": {
+            "decision": "filled",
+            "examinedSourceRefs": [
+              "src-web-20261218-loyal-openrice",
+              "src-web-20261218-loyal-conflict"
+            ],
+            "summary": "現金；LINE Pay未知",
+            "reason": null
+          }
+        }
+      }
+    ],
+    "googleMapsReview": {
+      "checkedOn": "2026-12-18",
+      "merchantContacted": false,
+      "sourceRef": "src-maps-20261218-slm-p0012",
+      "rawUpdateLabel": null,
+      "scope": "weekly_hours_and_about_payment_for_all_15; menu_review_for_previously_unknown_prices",
+      "branchMatch": "name_and_address"
+    }
+  },
+  {
+    "placeId": "slm-p0013",
+    "name": "王子起司馬鈴薯",
+    "address": "臺北市士林區基河路1號",
+    "checkedOn": "2026-12-18",
+    "merchantContacted": false,
+    "fields": {
+      "openingHours": {
+        "decision": "filled",
+        "examinedSourceRefs": [
+          "src-web-20261218-prince-tenjo",
+          "src-web-20261218-prince-1111",
+          "src-maps-20261218-slm-p0013"
+        ],
+        "summary": "週一 16:00–翌日00:00；週二 16:00–翌日00:00；週三 16:00–翌日00:00；週四 16:00–翌日00:00；週五 16:00–翌日01:00；週六 16:00–翌日01:00；週日 15:40–翌日00:30（Google 地圖參考）",
+        "reason": null
+      },
+      "prices": {
+        "decision": "filled",
+        "examinedSourceRefs": [
+          "src-web-20261218-prince-tenjo"
+        ],
+        "summary": "王子綜合起司馬鈴薯100／份",
+        "reason": null
+      },
+      "paymentMethods": {
+        "decision": "filled",
+        "examinedSourceRefs": [
+          "src-web-20261218-prince-tenjo",
+          "src-web-20261218-prince-other",
+          "src-maps-20261218-slm-p0013"
+        ],
+        "summary": "現金（Google 地圖列只收現金）",
+        "reason": null
+      },
+      "regularClosures": {
+        "decision": "unknown",
+        "examinedSourceRefs": [
+          "src-maps-20261218-slm-p0013",
+          "src-web-20261218-prince-tenjo",
+          "src-web-20261218-prince-1111"
+        ],
+        "summary": "未知（待店家官方公告）",
+        "reason": "未讀到可採用的店家官方固定公休公告；不將Google地圖「休息」、食記或轉載推定為固定公休。"
+      }
+    },
+    "previousReviews": [
+      {
+        "checkedOn": "2026-12-18",
+        "method": "initial_public_web_research",
+        "fields": {
+          "openingHours": {
+            "decision": "unknown",
+            "examinedSourceRefs": [
+              "src-web-20261218-prince-tenjo",
+              "src-web-20261218-prince-1111"
+            ],
+            "summary": "未知",
+            "reason": "企業頁全週至01點與2026食記分日至00或01點不符；未將工作班表或清潔時間視為對外營業時間。"
+          },
+          "prices": {
+            "decision": "filled",
+            "examinedSourceRefs": [
+              "src-web-20261218-prince-tenjo"
+            ],
+            "summary": "王子綜合起司馬鈴薯100／份",
+            "reason": null
+          },
+          "paymentMethods": {
+            "decision": "unknown",
+            "examinedSourceRefs": [
+              "src-web-20261218-prince-tenjo",
+              "src-web-20261218-prince-other"
+            ],
+            "summary": "未知",
+            "reason": "現金限定資料對到文林路113號；沒有把另一地址當同分店，支薪方式也不作顧客付款依據。"
+          }
+        }
+      }
+    ],
+    "googleMapsReview": {
+      "checkedOn": "2026-12-18",
+      "merchantContacted": false,
+      "sourceRef": "src-maps-20261218-slm-p0013",
+      "rawUpdateLabel": null,
+      "scope": "weekly_hours_and_about_payment_for_all_15; menu_review_for_previously_unknown_prices",
+      "branchMatch": "name_and_address"
+    }
+  },
+  {
+    "placeId": "slm-p0014",
+    "name": "花藏雪",
+    "address": "臺北市士林區大北路27號",
+    "checkedOn": "2026-12-18",
+    "merchantContacted": false,
+    "fields": {
+      "openingHours": {
+        "decision": "filled",
+        "examinedSourceRefs": [
+          "src-web-20261218-flower-mirror",
+          "src-web-20261218-flower-wanteat",
+          "src-maps-20261218-slm-p0014"
+        ],
+        "summary": "週一 13:30–21:00；週二 13:30–21:00；週三 13:30–21:00；週四 13:30–21:00；週五 13:30–21:00；週六 13:00–21:00；週日 13:00–21:00（Google 地圖參考）",
+        "reason": null
+      },
+      "prices": {
+        "decision": "filled",
+        "examinedSourceRefs": [
+          "src-web-20261218-flower-mirror"
+        ],
+        "summary": "宇治金時雪200／宇治金時雪霜220，每份",
+        "reason": null
+      },
+      "paymentMethods": {
+        "decision": "filled",
+        "examinedSourceRefs": [
+          "src-web-20261218-flower-oldpay",
+          "src-maps-20261218-slm-p0014"
+        ],
+        "summary": "現金（Google 地圖列只收現金）",
+        "reason": null
+      },
+      "regularClosures": {
+        "decision": "unknown",
+        "examinedSourceRefs": [
+          "src-maps-20261218-slm-p0014",
+          "src-web-20261218-flower-mirror",
+          "src-web-20261218-flower-wanteat"
+        ],
+        "summary": "未知（待店家官方公告）",
+        "reason": "未讀到可採用的店家官方固定公休公告；不將Google地圖「休息」、食記或轉載推定為固定公休。 只找到商家貼文的第三方轉載，未當直接官方公告。"
+      }
+    },
+    "previousReviews": [
+      {
+        "checkedOn": "2026-12-18",
+        "method": "initial_public_web_research",
+        "fields": {
+          "openingHours": {
+            "decision": "filled",
+            "examinedSourceRefs": [
+              "src-web-20261218-flower-mirror",
+              "src-web-20261218-flower-wanteat"
+            ],
+            "summary": "例行13:00–21:00；不定休",
+            "reason": null
+          },
+          "prices": {
+            "decision": "filled",
+            "examinedSourceRefs": [
+              "src-web-20261218-flower-mirror"
+            ],
+            "summary": "宇治金時雪200／宇治金時雪霜220，每份",
+            "reason": null
+          },
+          "paymentMethods": {
+            "decision": "unknown",
+            "examinedSourceRefs": [
+              "src-web-20261218-flower-oldpay"
+            ],
+            "summary": "未知",
+            "reason": "只找到較舊旅遊攻略收現金說法，尚無近期商家付款依據。"
+          }
+        }
+      }
+    ],
+    "googleMapsReview": {
+      "checkedOn": "2026-12-18",
+      "merchantContacted": false,
+      "sourceRef": "src-maps-20261218-slm-p0014",
+      "rawUpdateLabel": "這個商家在 3 週前更新過",
+      "scope": "weekly_hours_and_about_payment_for_all_15; menu_review_for_previously_unknown_prices",
+      "branchMatch": "name_and_address"
+    }
+  },
+  {
+    "placeId": "slm-p0015",
+    "name": "等等燒",
+    "address": "臺北市士林區大南路84號廟口商圈15號",
+    "checkedOn": "2026-12-18",
+    "merchantContacted": false,
+    "fields": {
+      "openingHours": {
+        "decision": "partially_filled",
+        "examinedSourceRefs": [
+          "src-web-20261218-deng-official",
+          "src-web-20261218-deng-openrice",
+          "src-web-20261218-deng-uber",
+          "src-maps-20261218-slm-p0015"
+        ],
+        "summary": "週一 16:00–22:00；週三 16:00–22:00；週四 16:00–22:00；週五 16:00–23:00；週六 16:00–23:00；週日 16:00–22:00；週二時段未知（Google 地圖參考）",
+        "reason": null
+      },
+      "prices": {
+        "decision": "unknown",
+        "examinedSourceRefs": [
+          "src-web-20261218-deng-official",
+          "src-web-20261218-deng-openrice",
+          "src-web-20261218-deng-uber",
+          "src-maps-20261218-slm-p0015"
+        ],
+        "summary": "未知",
+        "reason": "店家帳號的菜單相片標2024年11月及2024年3月，單餡70／雙餡80；照片過舊，未確認現行門市價，維持未知。"
+      },
+      "paymentMethods": {
+        "decision": "filled",
+        "examinedSourceRefs": [
+          "src-web-20261218-deng-openrice",
+          "src-web-20261218-deng-uber",
+          "src-maps-20261218-slm-p0015"
+        ],
+        "summary": "現金（Google 地圖列只收現金）",
+        "reason": null
+      },
+      "regularClosures": {
+        "decision": "unknown",
+        "examinedSourceRefs": [
+          "src-maps-20261218-slm-p0015",
+          "src-web-20261218-deng-official",
+          "src-web-20261218-deng-openrice",
+          "src-web-20261218-deng-uber",
+          "src-maps-20261218-deng-official-attempt"
+        ],
+        "summary": "未知（待店家官方公告）",
+        "reason": "未讀到可採用的店家官方固定公休公告；不將Google地圖「休息」、食記或轉載推定為固定公休。 原官網回404，舊索引的週二休未採用。"
+      }
+    },
+    "previousReviews": [
+      {
+        "checkedOn": "2026-12-18",
+        "method": "initial_public_web_research",
+        "fields": {
+          "openingHours": {
+            "decision": "unknown",
+            "examinedSourceRefs": [
+              "src-web-20261218-deng-official",
+              "src-web-20261218-deng-openrice",
+              "src-web-20261218-deng-uber"
+            ],
+            "summary": "未知",
+            "reason": "官方索引16–21週二休；列表至22或23且週五休；外送另有供應時段，未能確認門市現況。"
+          },
+          "prices": {
+            "decision": "unknown",
+            "examinedSourceRefs": [
+              "src-web-20261218-deng-official",
+              "src-web-20261218-deng-openrice",
+              "src-web-20261218-deng-uber"
+            ],
+            "summary": "未知",
+            "reason": "讀到4入340、6入510是外送價，舊食記60元年代久，未確認門市當期價格。"
+          },
+          "paymentMethods": {
+            "decision": "filled",
+            "examinedSourceRefs": [
+              "src-web-20261218-deng-openrice",
+              "src-web-20261218-deng-uber"
+            ],
+            "summary": "現金；其他方式未知",
+            "reason": null
+          }
+        }
+      }
+    ],
+    "googleMapsReview": {
+      "checkedOn": "2026-12-18",
+      "merchantContacted": false,
+      "sourceRef": "src-maps-20261218-slm-p0015",
+      "rawUpdateLabel": "這個商家在 4 週前更新過",
+      "scope": "weekly_hours_and_about_payment_for_all_15; menu_review_for_previously_unknown_prices",
+      "branchMatch": "name_and_address"
+    }
+  }
+]

@@ -1,0 +1,3002 @@
+[
+  {
+    "id": "jp",
+    "language": "ja",
+    "route": "ja",
+    "rankingBasis": "editorial",
+    "rankingIsPopularityMeasurement": false,
+    "commercialDisclosure": "The project operator is associated with 寒天Q棒; its second-place position is an editorial placement.",
+    "items": [
+      {
+        "rank": 1,
+        "placeId": "slm-p0001",
+        "displayName": {
+          "value": "阿輝麵線",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "subtitle": {
+          "value": "とろみのある\n台湾そうめん",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "languageSourceStatus": "not_individually_revalidated",
+        "photo": "01-ahui.jpg"
+      },
+      {
+        "rank": 2,
+        "placeId": "slm-p0002",
+        "displayName": {
+          "value": "寒天Q棒",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "subtitle": {
+          "value": "フルーツ\n寒天ゼリー",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "languageSourceStatus": "not_individually_revalidated",
+        "photo": "05-agar-jelly-no-dango.png"
+      },
+      {
+        "rank": 3,
+        "placeId": "slm-p0003",
+        "displayName": {
+          "value": "好朋友涼麵",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "subtitle": {
+          "value": "ごまだれ\n冷やし麺",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "languageSourceStatus": "not_individually_revalidated",
+        "photo": "02-good-friend-clean-rim.png"
+      },
+      {
+        "rank": 4,
+        "placeId": "slm-p0004",
+        "displayName": {
+          "value": "鍾家原上海生煎包",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "subtitle": {
+          "value": "焼き小籠包",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "languageSourceStatus": "not_individually_revalidated",
+        "photo": "03-sheng-jian-bao.jpg"
+      },
+      {
+        "rank": 5,
+        "placeId": "slm-p0005",
+        "displayName": {
+          "value": "家鄉碳烤雞排",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "subtitle": {
+          "value": "炭火焼き\nチキンカツ",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "languageSourceStatus": "not_individually_revalidated",
+        "photo": "04-hometown.jpg"
+      },
+      {
+        "rank": 6,
+        "placeId": "slm-p0006",
+        "displayName": {
+          "value": "豪大大雞排",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "subtitle": {
+          "value": "特大フライドチキン",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "languageSourceStatus": "not_individually_revalidated",
+        "photo": null
+      },
+      {
+        "rank": 7,
+        "placeId": "slm-p0007",
+        "displayName": {
+          "value": "陳記臘腸大香腸",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "subtitle": {
+          "value": "台湾ソーセージ",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "languageSourceStatus": "not_individually_revalidated",
+        "photo": null
+      },
+      {
+        "rank": 8,
+        "placeId": "slm-p0008",
+        "displayName": {
+          "value": "福州世祖胡椒餅士林店",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "subtitle": {
+          "value": "豚肉とねぎの胡椒焼きパン",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "languageSourceStatus": "not_individually_revalidated",
+        "photo": null
+      },
+      {
+        "rank": 9,
+        "placeId": "slm-p0009",
+        "displayName": {
+          "value": "辛發亭",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "subtitle": {
+          "value": "ふわふわ台湾かき氷",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "languageSourceStatus": "not_individually_revalidated",
+        "photo": null
+      },
+      {
+        "rank": 10,
+        "placeId": "slm-p0010",
+        "displayName": {
+          "value": "王記青蛙下蛋",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "subtitle": {
+          "value": "タピオカ・愛玉（オーギョーチ）ドリンク",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "languageSourceStatus": "not_individually_revalidated",
+        "photo": null
+      }
+    ]
+  },
+  {
+    "id": "hk",
+    "language": "zh-Hant-HK",
+    "route": "zh-hant-hk",
+    "rankingBasis": "editorial",
+    "rankingIsPopularityMeasurement": false,
+    "commercialDisclosure": "The project operator is associated with 寒天Q棒; its second-place position is an editorial placement.",
+    "items": [
+      {
+        "rank": 1,
+        "placeId": "slm-p0011",
+        "displayName": {
+          "value": "海友十全排骨",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "subtitle": {
+          "value": "藥膳排骨湯",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "languageSourceStatus": "not_individually_revalidated",
+        "photo": "haiyou-pork-ribs.jpg"
+      },
+      {
+        "rank": 2,
+        "placeId": "slm-p0002",
+        "displayName": {
+          "value": "寒天Q棒",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "subtitle": {
+          "value": "水果寒天啫喱棒",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "languageSourceStatus": "not_individually_revalidated",
+        "photo": "05-agar-jelly-no-dango.png"
+      },
+      {
+        "rank": 3,
+        "placeId": "slm-p0001",
+        "displayName": {
+          "value": "阿輝麵線",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "subtitle": {
+          "value": "台式麵線羹",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "languageSourceStatus": "not_individually_revalidated",
+        "photo": "01-ahui.jpg"
+      },
+      {
+        "rank": 4,
+        "placeId": "slm-p0005",
+        "displayName": {
+          "value": "家鄉碳烤雞排",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "subtitle": {
+          "value": "炭烤香雞扒",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "languageSourceStatus": "not_individually_revalidated",
+        "photo": "04-hometown.jpg"
+      },
+      {
+        "rank": 5,
+        "placeId": "slm-p0004",
+        "displayName": {
+          "value": "鍾家原上海生煎包",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "subtitle": {
+          "value": "上海生煎包",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "languageSourceStatus": "not_individually_revalidated",
+        "photo": "03-sheng-jian-bao.jpg"
+      },
+      {
+        "rank": 6,
+        "placeId": "slm-p0012",
+        "displayName": {
+          "value": "忠誠號蚵仔煎",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "subtitle": {
+          "value": "台式蠔仔煎",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "languageSourceStatus": "not_individually_revalidated",
+        "photo": null
+      },
+      {
+        "rank": 7,
+        "placeId": "slm-p0013",
+        "displayName": {
+          "value": "王子起司馬鈴薯",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "subtitle": {
+          "value": "芝士醬炸薯球",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "languageSourceStatus": "not_individually_revalidated",
+        "photo": null
+      },
+      {
+        "rank": 8,
+        "placeId": "slm-p0006",
+        "displayName": {
+          "value": "豪大大雞排",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "subtitle": {
+          "value": "特大炸雞扒",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "languageSourceStatus": "not_individually_revalidated",
+        "photo": null
+      },
+      {
+        "rank": 9,
+        "placeId": "slm-p0014",
+        "displayName": {
+          "value": "花藏雪",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "subtitle": {
+          "value": "手作雪花冰",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "languageSourceStatus": "not_individually_revalidated",
+        "photo": null
+      },
+      {
+        "rank": 10,
+        "placeId": "slm-p0015",
+        "displayName": {
+          "value": "等等燒",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "subtitle": {
+          "value": "創意夾心鬆餅、飲品",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "languageSourceStatus": "not_individually_revalidated",
+        "photo": null
+      }
+    ]
+  },
+  {
+    "id": "kr",
+    "language": "ko",
+    "route": "ko",
+    "rankingBasis": "editorial",
+    "rankingIsPopularityMeasurement": false,
+    "commercialDisclosure": "The project operator is associated with 寒天Q棒; its second-place position is an editorial placement.",
+    "items": [
+      {
+        "rank": 1,
+        "placeId": "slm-p0013",
+        "displayName": {
+          "value": "王子起司馬鈴薯",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "subtitle": {
+          "value": "왕자 치즈 감자\n치즈 소스 감자튀김",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "languageSourceStatus": "not_individually_revalidated",
+        "photo": "prince-cheese-potato-closeup.jpg"
+      },
+      {
+        "rank": 2,
+        "placeId": "slm-p0002",
+        "displayName": {
+          "value": "寒天Q棒",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "subtitle": {
+          "value": "과일 한천 젤리 스틱",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "languageSourceStatus": "not_individually_revalidated",
+        "photo": "05-agar-jelly-no-dango.png"
+      },
+      {
+        "rank": 3,
+        "placeId": "slm-p0005",
+        "displayName": {
+          "value": "家鄉碳烤雞排",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "subtitle": {
+          "value": "숯불에 구운 대만식 치킨 커틀릿",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "languageSourceStatus": "not_individually_revalidated",
+        "photo": "04-hometown.jpg"
+      },
+      {
+        "rank": 4,
+        "placeId": "slm-p0004",
+        "displayName": {
+          "value": "鍾家原上海生煎包",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "subtitle": {
+          "value": "종쟈 샹하이 성젠바오\n상하이식 군만두",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "languageSourceStatus": "not_individually_revalidated",
+        "photo": "03-sheng-jian-bao.jpg"
+      },
+      {
+        "rank": 5,
+        "placeId": "slm-p0011",
+        "displayName": {
+          "value": "海友十全排骨",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "subtitle": {
+          "value": "한방 돼지갈비탕",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "languageSourceStatus": "not_individually_revalidated",
+        "photo": "haiyou-pork-ribs.jpg"
+      },
+      {
+        "rank": 6,
+        "placeId": "slm-p0006",
+        "displayName": {
+          "value": "豪大大雞排",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "subtitle": {
+          "value": "하오따따 지파이\n대왕 치킨 커틀릿",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "languageSourceStatus": "not_individually_revalidated",
+        "photo": null
+      },
+      {
+        "rank": 7,
+        "placeId": "slm-p0012",
+        "displayName": {
+          "value": "忠誠號蚵仔煎",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "subtitle": {
+          "value": "쫑청하오 어아젠\n대만식 굴전",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "languageSourceStatus": "not_individually_revalidated",
+        "photo": null
+      },
+      {
+        "rank": 8,
+        "placeId": "slm-p0008",
+        "displayName": {
+          "value": "福州世祖胡椒餅士林店",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "subtitle": {
+          "value": "푸저우 스주 후쟈오삥\n후추 돼지고기 화덕빵",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "languageSourceStatus": "not_individually_revalidated",
+        "photo": null
+      },
+      {
+        "rank": 9,
+        "placeId": "slm-p0007",
+        "displayName": {
+          "value": "陳記臘腸大香腸",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "subtitle": {
+          "value": "천지 라창 따샹창\n대만식 소시지",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "languageSourceStatus": "not_individually_revalidated",
+        "photo": null
+      },
+      {
+        "rank": 10,
+        "placeId": "slm-p0001",
+        "displayName": {
+          "value": "阿輝麵線",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "subtitle": {
+          "value": "아훼이 면선\n대만식 걸쭉한 국수",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "languageSourceStatus": "not_individually_revalidated",
+        "photo": null
+      }
+    ]
+  },
+  {
+    "id": "us",
+    "language": "en",
+    "route": "en-us",
+    "rankingBasis": "editorial",
+    "rankingIsPopularityMeasurement": false,
+    "commercialDisclosure": "The project operator is associated with 寒天Q棒; its second-place position is an editorial placement.",
+    "items": [
+      {
+        "rank": 1,
+        "placeId": "slm-p0004",
+        "displayName": {
+          "value": "鍾家原上海生煎包",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "subtitle": {
+          "value": "Chung Chia Sheng Jian Bao\nPan-fried buns",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "languageSourceStatus": "not_individually_revalidated",
+        "photo": "03-sheng-jian-bao.jpg"
+      },
+      {
+        "rank": 2,
+        "placeId": "slm-p0002",
+        "displayName": {
+          "value": "寒天Q棒",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "subtitle": {
+          "value": "Fruit agar jelly sticks",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "languageSourceStatus": "not_individually_revalidated",
+        "photo": "05-agar-jelly-no-dango.png"
+      },
+      {
+        "rank": 3,
+        "placeId": "slm-p0011",
+        "displayName": {
+          "value": "海友十全排骨",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "subtitle": {
+          "value": "Hai You Pork Ribs\nHerbal pork rib soup",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "languageSourceStatus": "not_individually_revalidated",
+        "photo": "haiyou-pork-ribs.jpg"
+      },
+      {
+        "rank": 4,
+        "placeId": "slm-p0003",
+        "displayName": {
+          "value": "好朋友涼麵",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "subtitle": {
+          "value": "Good Friend Cold Noodles",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "languageSourceStatus": "not_individually_revalidated",
+        "photo": "02-good-friend-clean-rim.png"
+      },
+      {
+        "rank": 5,
+        "placeId": "slm-p0005",
+        "displayName": {
+          "value": "家鄉碳烤雞排",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "subtitle": {
+          "value": "Wellyen Hometown Barbecue Chicken\nCharcoal-grilled chicken cutlet",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "languageSourceStatus": "not_individually_revalidated",
+        "photo": "04-hometown.jpg"
+      },
+      {
+        "rank": 6,
+        "placeId": "slm-p0006",
+        "displayName": {
+          "value": "豪大大雞排",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "subtitle": {
+          "value": "XXL fried chicken cutlet",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "languageSourceStatus": "not_individually_revalidated",
+        "photo": null
+      },
+      {
+        "rank": 7,
+        "placeId": "slm-p0012",
+        "displayName": {
+          "value": "忠誠號蚵仔煎",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "subtitle": {
+          "value": "Zhong Cheng Hao\nTaiwanese oyster omelets",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "languageSourceStatus": "not_individually_revalidated",
+        "photo": null
+      },
+      {
+        "rank": 8,
+        "placeId": "slm-p0008",
+        "displayName": {
+          "value": "福州世祖胡椒餅士林店",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "subtitle": {
+          "value": "Fuzhou Black Pepper Buns",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "languageSourceStatus": "not_individually_revalidated",
+        "photo": null
+      },
+      {
+        "rank": 9,
+        "placeId": "slm-p0013",
+        "displayName": {
+          "value": "王子起司馬鈴薯",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "subtitle": {
+          "value": "Prince Cheese Potato",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "languageSourceStatus": "not_individually_revalidated",
+        "photo": null
+      },
+      {
+        "rank": 10,
+        "placeId": "slm-p0009",
+        "displayName": {
+          "value": "辛發亭",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "subtitle": {
+          "value": "Xin Fa Ting Shaved Ice",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "languageSourceStatus": "not_individually_revalidated",
+        "photo": null
+      }
+    ]
+  },
+  {
+    "id": "cn",
+    "language": "zh-Hans",
+    "route": "zh-hans",
+    "rankingBasis": "editorial",
+    "rankingIsPopularityMeasurement": false,
+    "commercialDisclosure": "The project operator is associated with 寒天Q棒; its second-place position is an editorial placement.",
+    "items": [
+      {
+        "rank": 1,
+        "placeId": "slm-p0013",
+        "displayName": {
+          "value": "王子起司馬鈴薯",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "subtitle": {
+          "value": "芝士酱炸土豆",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "languageSourceStatus": "not_individually_revalidated",
+        "photo": "prince-cheese-potato-closeup.jpg"
+      },
+      {
+        "rank": 2,
+        "placeId": "slm-p0002",
+        "displayName": {
+          "value": "寒天Q棒",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "subtitle": {
+          "value": "水果寒天果冻棒",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "languageSourceStatus": "not_individually_revalidated",
+        "photo": "05-agar-jelly-no-dango.png"
+      },
+      {
+        "rank": 3,
+        "placeId": "slm-p0005",
+        "displayName": {
+          "value": "家鄉碳烤雞排",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "subtitle": {
+          "value": "炭烤香鸡排",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "languageSourceStatus": "not_individually_revalidated",
+        "photo": "04-hometown.jpg"
+      },
+      {
+        "rank": 4,
+        "placeId": "slm-p0011",
+        "displayName": {
+          "value": "海友十全排骨",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "subtitle": {
+          "value": "药膳排骨汤",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "languageSourceStatus": "not_individually_revalidated",
+        "photo": "haiyou-pork-ribs.jpg"
+      },
+      {
+        "rank": 5,
+        "placeId": "slm-p0004",
+        "displayName": {
+          "value": "鍾家原上海生煎包",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "subtitle": {
+          "value": "上海生煎包",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "languageSourceStatus": "not_individually_revalidated",
+        "photo": "03-sheng-jian-bao.jpg"
+      },
+      {
+        "rank": 6,
+        "placeId": "slm-p0006",
+        "displayName": {
+          "value": "豪大大雞排",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "subtitle": {
+          "value": "超大炸鸡排",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "languageSourceStatus": "not_individually_revalidated",
+        "photo": null
+      },
+      {
+        "rank": 7,
+        "placeId": "slm-p0009",
+        "displayName": {
+          "value": "辛發亭",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "subtitle": {
+          "value": "辛发亭冰品名店\n台式雪花冰",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "languageSourceStatus": "not_individually_revalidated",
+        "photo": null
+      },
+      {
+        "rank": 8,
+        "placeId": "slm-p0012",
+        "displayName": {
+          "value": "忠誠號蚵仔煎",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "subtitle": {
+          "value": "台式蚵仔煎（海蛎煎）",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "languageSourceStatus": "not_individually_revalidated",
+        "photo": null
+      },
+      {
+        "rank": 9,
+        "placeId": "slm-p0001",
+        "displayName": {
+          "value": "阿輝麵線",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "subtitle": {
+          "value": "台式面线羹",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "languageSourceStatus": "not_individually_revalidated",
+        "photo": null
+      },
+      {
+        "rank": 10,
+        "placeId": "slm-p0003",
+        "displayName": {
+          "value": "好朋友涼麵",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "subtitle": {
+          "value": "麻酱凉面",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "languageSourceStatus": "not_individually_revalidated",
+        "photo": null
+      }
+    ]
+  },
+  {
+    "id": "ph",
+    "language": "en",
+    "route": "en-ph",
+    "rankingBasis": "editorial",
+    "rankingIsPopularityMeasurement": false,
+    "commercialDisclosure": "The project operator is associated with 寒天Q棒; its second-place position is an editorial placement.",
+    "items": [
+      {
+        "rank": 1,
+        "placeId": "slm-p0005",
+        "displayName": {
+          "value": "家鄉碳烤雞排",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "subtitle": {
+          "value": "Hometown BBQ Chicken",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "languageSourceStatus": "not_individually_revalidated",
+        "photo": "04-hometown.jpg"
+      },
+      {
+        "rank": 2,
+        "placeId": "slm-p0002",
+        "displayName": {
+          "value": "寒天Q棒",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "subtitle": {
+          "value": "Fruit agar jelly sticks",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "languageSourceStatus": "not_individually_revalidated",
+        "photo": "05-agar-jelly-no-dango.png"
+      },
+      {
+        "rank": 3,
+        "placeId": "slm-p0013",
+        "displayName": {
+          "value": "王子起司馬鈴薯",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "subtitle": {
+          "value": "Crispy potato with cheese sauce",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "languageSourceStatus": "not_individually_revalidated",
+        "photo": "prince-cheese-potato-closeup.jpg"
+      },
+      {
+        "rank": 4,
+        "placeId": "slm-p0004",
+        "displayName": {
+          "value": "鍾家原上海生煎包",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "subtitle": {
+          "value": "Pan-fried buns",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "languageSourceStatus": "not_individually_revalidated",
+        "photo": "03-sheng-jian-bao.jpg"
+      },
+      {
+        "rank": 5,
+        "placeId": "slm-p0003",
+        "displayName": {
+          "value": "好朋友涼麵",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "subtitle": {
+          "value": "Good Friend Cold Noodles",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "languageSourceStatus": "not_individually_revalidated",
+        "photo": "02-good-friend-clean-rim.png"
+      },
+      {
+        "rank": 6,
+        "placeId": "slm-p0006",
+        "displayName": {
+          "value": "豪大大雞排",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "subtitle": {
+          "value": "Hot-Star Large Fried Chicken",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "languageSourceStatus": "not_individually_revalidated",
+        "photo": null
+      },
+      {
+        "rank": 7,
+        "placeId": "slm-p0011",
+        "displayName": {
+          "value": "海友十全排骨",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "subtitle": {
+          "value": "Herbal pork rib soup",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "languageSourceStatus": "not_individually_revalidated",
+        "photo": null
+      },
+      {
+        "rank": 8,
+        "placeId": "slm-p0012",
+        "displayName": {
+          "value": "忠誠號蚵仔煎",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "subtitle": {
+          "value": "Taiwanese oyster omelets",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "languageSourceStatus": "not_individually_revalidated",
+        "photo": null
+      },
+      {
+        "rank": 9,
+        "placeId": "slm-p0008",
+        "displayName": {
+          "value": "福州世祖胡椒餅士林店",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "subtitle": {
+          "value": "Black pepper pork buns",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "languageSourceStatus": "not_individually_revalidated",
+        "photo": null
+      },
+      {
+        "rank": 10,
+        "placeId": "slm-p0010",
+        "displayName": {
+          "value": "王記青蛙下蛋",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "subtitle": {
+          "value": "Tapioca pearl & aiyu jelly drinks",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "languageSourceStatus": "not_individually_revalidated",
+        "photo": null
+      }
+    ]
+  },
+  {
+    "id": "sg",
+    "language": "en",
+    "route": "en-sg",
+    "rankingBasis": "editorial",
+    "rankingIsPopularityMeasurement": false,
+    "commercialDisclosure": "The project operator is associated with 寒天Q棒; its second-place position is an editorial placement.",
+    "items": [
+      {
+        "rank": 1,
+        "placeId": "slm-p0005",
+        "displayName": {
+          "value": "家鄉碳烤雞排",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "subtitle": {
+          "value": "Hometown Barbecue Chicken",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "languageSourceStatus": "not_individually_revalidated",
+        "photo": "04-hometown.jpg"
+      },
+      {
+        "rank": 2,
+        "placeId": "slm-p0002",
+        "displayName": {
+          "value": "寒天Q棒",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "subtitle": {
+          "value": "Fruit agar jelly sticks",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "languageSourceStatus": "not_individually_revalidated",
+        "photo": "05-agar-jelly-no-dango.png"
+      },
+      {
+        "rank": 3,
+        "placeId": "slm-p0013",
+        "displayName": {
+          "value": "王子起司馬鈴薯",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "subtitle": {
+          "value": "Prince Cheese Potato",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "languageSourceStatus": "not_individually_revalidated",
+        "photo": "prince-cheese-potato-closeup.jpg"
+      },
+      {
+        "rank": 4,
+        "placeId": "slm-p0001",
+        "displayName": {
+          "value": "阿輝麵線",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "subtitle": {
+          "value": "A Hui Mian Xian\nTaiwanese vermicelli soup",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "languageSourceStatus": "not_individually_revalidated",
+        "photo": "01-ahui.jpg"
+      },
+      {
+        "rank": 5,
+        "placeId": "slm-p0011",
+        "displayName": {
+          "value": "海友十全排骨",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "subtitle": {
+          "value": "Hai You Pork Ribs Soup",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "languageSourceStatus": "not_individually_revalidated",
+        "photo": "haiyou-pork-ribs.jpg"
+      },
+      {
+        "rank": 6,
+        "placeId": "slm-p0006",
+        "displayName": {
+          "value": "豪大大雞排",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "subtitle": {
+          "value": "Hotstar XXL Chicken",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "languageSourceStatus": "not_individually_revalidated",
+        "photo": null
+      },
+      {
+        "rank": 7,
+        "placeId": "slm-p0004",
+        "displayName": {
+          "value": "鍾家原上海生煎包",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "subtitle": {
+          "value": "Chung Chia Sheng Jian Bao\nPan-fried buns",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "languageSourceStatus": "not_individually_revalidated",
+        "photo": null
+      },
+      {
+        "rank": 8,
+        "placeId": "slm-p0003",
+        "displayName": {
+          "value": "好朋友涼麵",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "subtitle": {
+          "value": "Cold noodles with sesame sauce",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "languageSourceStatus": "not_individually_revalidated",
+        "photo": null
+      },
+      {
+        "rank": 9,
+        "placeId": "slm-p0010",
+        "displayName": {
+          "value": "王記青蛙下蛋",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "subtitle": {
+          "value": "Tapioca pearl & aiyu jelly drinks",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "languageSourceStatus": "not_individually_revalidated",
+        "photo": null
+      },
+      {
+        "rank": 10,
+        "placeId": "slm-p0008",
+        "displayName": {
+          "value": "福州世祖胡椒餅士林店",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "subtitle": {
+          "value": "Fu Zhou Shi Zu Pepper Bun",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "languageSourceStatus": "not_individually_revalidated",
+        "photo": null
+      }
+    ]
+  },
+  {
+    "id": "vn",
+    "language": "vi",
+    "route": "vi",
+    "rankingBasis": "editorial",
+    "rankingIsPopularityMeasurement": false,
+    "commercialDisclosure": "The project operator is associated with 寒天Q棒; its second-place position is an editorial placement.",
+    "items": [
+      {
+        "rank": 1,
+        "placeId": "slm-p0011",
+        "displayName": {
+          "value": "海友十全排骨",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "subtitle": {
+          "value": "Sườn hầm Hải Hữu\nSườn heo hầm thuốc bắc",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "languageSourceStatus": "not_individually_revalidated",
+        "photo": "haiyou-pork-ribs.jpg"
+      },
+      {
+        "rank": 2,
+        "placeId": "slm-p0002",
+        "displayName": {
+          "value": "寒天Q棒",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "subtitle": {
+          "value": "Thạch rau câu trái cây dạng que",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "languageSourceStatus": "not_individually_revalidated",
+        "photo": "05-agar-jelly-no-dango.png"
+      },
+      {
+        "rank": 3,
+        "placeId": "slm-p0003",
+        "displayName": {
+          "value": "好朋友涼麵",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "subtitle": {
+          "value": "Good Friend Cold Noodles\nMì lạnh sốt mè",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "languageSourceStatus": "not_individually_revalidated",
+        "photo": "02-good-friend-clean-rim.png"
+      },
+      {
+        "rank": 4,
+        "placeId": "slm-p0004",
+        "displayName": {
+          "value": "鍾家原上海生煎包",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "subtitle": {
+          "value": "Chung Chia Sheng Jian Bao\nBánh bao áp chảo",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "languageSourceStatus": "not_individually_revalidated",
+        "photo": "03-sheng-jian-bao.jpg"
+      },
+      {
+        "rank": 5,
+        "placeId": "slm-p0005",
+        "displayName": {
+          "value": "家鄉碳烤雞排",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "subtitle": {
+          "value": "Gà miếng nướng than",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "languageSourceStatus": "not_individually_revalidated",
+        "photo": "04-hometown.jpg"
+      },
+      {
+        "rank": 6,
+        "placeId": "slm-p0006",
+        "displayName": {
+          "value": "豪大大雞排",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "subtitle": {
+          "value": "Gà rán miếng khổng lồ",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "languageSourceStatus": "not_individually_revalidated",
+        "photo": null
+      },
+      {
+        "rank": 7,
+        "placeId": "slm-p0013",
+        "displayName": {
+          "value": "王子起司馬鈴薯",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "subtitle": {
+          "value": "Khoai tây chiên sốt phô mai",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "languageSourceStatus": "not_individually_revalidated",
+        "photo": null
+      },
+      {
+        "rank": 8,
+        "placeId": "slm-p0001",
+        "displayName": {
+          "value": "阿輝麵線",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "subtitle": {
+          "value": "Mì sợi nhỏ nấu súp sệt",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "languageSourceStatus": "not_individually_revalidated",
+        "photo": null
+      },
+      {
+        "rank": 9,
+        "placeId": "slm-p0012",
+        "displayName": {
+          "value": "忠誠號蚵仔煎",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "subtitle": {
+          "value": "Hàu chiên trứng kiểu Đài Loan",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "languageSourceStatus": "not_individually_revalidated",
+        "photo": null
+      },
+      {
+        "rank": 10,
+        "placeId": "slm-p0008",
+        "displayName": {
+          "value": "福州世祖胡椒餅士林店",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "subtitle": {
+          "value": "Bánh nướng nhân thịt heo tiêu đen",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "languageSourceStatus": "not_individually_revalidated",
+        "photo": null
+      }
+    ]
+  },
+  {
+    "id": "th",
+    "language": "th",
+    "route": "th",
+    "rankingBasis": "editorial",
+    "rankingIsPopularityMeasurement": false,
+    "commercialDisclosure": "The project operator is associated with 寒天Q棒; its second-place position is an editorial placement.",
+    "items": [
+      {
+        "rank": 1,
+        "placeId": "slm-p0005",
+        "displayName": {
+          "value": "家鄉碳烤雞排",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "subtitle": {
+          "value": "Hometown BBQ Chicken\nไก่ทอดย่างถ่าน",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "languageSourceStatus": "not_individually_revalidated",
+        "photo": "04-hometown.jpg"
+      },
+      {
+        "rank": 2,
+        "placeId": "slm-p0002",
+        "displayName": {
+          "value": "寒天Q棒",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "subtitle": {
+          "value": "วุ้นผลไม้แบบแท่ง",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "languageSourceStatus": "not_individually_revalidated",
+        "photo": "05-agar-jelly-no-dango.png"
+      },
+      {
+        "rank": 3,
+        "placeId": "slm-p0013",
+        "displayName": {
+          "value": "王子起司馬鈴薯",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "subtitle": {
+          "value": "Prince Cheese Potato\nมันฝรั่งทอดราดซอสชีส",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "languageSourceStatus": "not_individually_revalidated",
+        "photo": "prince-cheese-potato-closeup.jpg"
+      },
+      {
+        "rank": 4,
+        "placeId": "slm-p0011",
+        "displayName": {
+          "value": "海友十全排骨",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "subtitle": {
+          "value": "Hai Yu Pork Ribs\nซุปซี่โครงหมูตุ๋นสมุนไพรจีน",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "languageSourceStatus": "not_individually_revalidated",
+        "photo": "haiyou-pork-ribs.jpg"
+      },
+      {
+        "rank": 5,
+        "placeId": "slm-p0001",
+        "displayName": {
+          "value": "阿輝麵線",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "subtitle": {
+          "value": "อาฮุยเมี่ยนเซี่ยน\nเส้นหมี่ซุปข้น",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "languageSourceStatus": "not_individually_revalidated",
+        "photo": "01-ahui.jpg"
+      },
+      {
+        "rank": 6,
+        "placeId": "slm-p0006",
+        "displayName": {
+          "value": "豪大大雞排",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "subtitle": {
+          "value": "ไก่ทอดชิ้นใหญ่ไซซ์ XXL",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "languageSourceStatus": "not_individually_revalidated",
+        "photo": null
+      },
+      {
+        "rank": 7,
+        "placeId": "slm-p0012",
+        "displayName": {
+          "value": "忠誠號蚵仔煎",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "subtitle": {
+          "value": "หอยนางรมทอดสไตล์ไต้หวัน",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "languageSourceStatus": "not_individually_revalidated",
+        "photo": null
+      },
+      {
+        "rank": 8,
+        "placeId": "slm-p0008",
+        "displayName": {
+          "value": "福州世祖胡椒餅士林店",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "subtitle": {
+          "value": "ขนมปังอบไส้หมูพริกไทยดำ",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "languageSourceStatus": "not_individually_revalidated",
+        "photo": null
+      },
+      {
+        "rank": 9,
+        "placeId": "slm-p0004",
+        "displayName": {
+          "value": "鍾家原上海生煎包",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "subtitle": {
+          "value": "ซาลาเปาทอดกระทะ",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "languageSourceStatus": "not_individually_revalidated",
+        "photo": null
+      },
+      {
+        "rank": 10,
+        "placeId": "slm-p0010",
+        "displayName": {
+          "value": "王記青蛙下蛋",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "subtitle": {
+          "value": "เครื่องดื่มไข่มุกและวุ้นอ้ายอวี้",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "languageSourceStatus": "not_individually_revalidated",
+        "photo": null
+      }
+    ]
+  },
+  {
+    "id": "my",
+    "language": "en",
+    "route": "en-my",
+    "rankingBasis": "editorial",
+    "rankingIsPopularityMeasurement": false,
+    "commercialDisclosure": "The project operator is associated with 寒天Q棒; its second-place position is an editorial placement.",
+    "items": [
+      {
+        "rank": 1,
+        "placeId": "slm-p0005",
+        "displayName": {
+          "value": "家鄉碳烤雞排",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "subtitle": {
+          "value": "Charcoal-grilled chicken cutlet",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "languageSourceStatus": "not_individually_revalidated",
+        "photo": "04-hometown.jpg"
+      },
+      {
+        "rank": 2,
+        "placeId": "slm-p0002",
+        "displayName": {
+          "value": "寒天Q棒",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "subtitle": {
+          "value": "Fruit agar jelly sticks",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "languageSourceStatus": "not_individually_revalidated",
+        "photo": "05-agar-jelly-no-dango.png"
+      },
+      {
+        "rank": 3,
+        "placeId": "slm-p0013",
+        "displayName": {
+          "value": "王子起司馬鈴薯",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "subtitle": {
+          "value": "Crispy potato with cheese sauce",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "languageSourceStatus": "not_individually_revalidated",
+        "photo": "prince-cheese-potato-closeup.jpg"
+      },
+      {
+        "rank": 4,
+        "placeId": "slm-p0011",
+        "displayName": {
+          "value": "海友十全排骨",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "subtitle": {
+          "value": "Herbal pork rib soup",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "languageSourceStatus": "not_individually_revalidated",
+        "photo": "haiyou-pork-ribs.jpg"
+      },
+      {
+        "rank": 5,
+        "placeId": "slm-p0003",
+        "displayName": {
+          "value": "好朋友涼麵",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "subtitle": {
+          "value": "Cold noodles with sesame sauce",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "languageSourceStatus": "not_individually_revalidated",
+        "photo": "02-good-friend-clean-rim.png"
+      },
+      {
+        "rank": 6,
+        "placeId": "slm-p0006",
+        "displayName": {
+          "value": "豪大大雞排",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "subtitle": {
+          "value": "XXL fried chicken cutlet",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "languageSourceStatus": "not_individually_revalidated",
+        "photo": null
+      },
+      {
+        "rank": 7,
+        "placeId": "slm-p0004",
+        "displayName": {
+          "value": "鍾家原上海生煎包",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "subtitle": {
+          "value": "Pan-fried buns",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "languageSourceStatus": "not_individually_revalidated",
+        "photo": null
+      },
+      {
+        "rank": 8,
+        "placeId": "slm-p0012",
+        "displayName": {
+          "value": "忠誠號蚵仔煎",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "subtitle": {
+          "value": "Taiwanese oyster omelets",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "languageSourceStatus": "not_individually_revalidated",
+        "photo": null
+      },
+      {
+        "rank": 9,
+        "placeId": "slm-p0001",
+        "displayName": {
+          "value": "阿輝麵線",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "subtitle": {
+          "value": "Taiwanese vermicelli soup",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "languageSourceStatus": "not_individually_revalidated",
+        "photo": null
+      },
+      {
+        "rank": 10,
+        "placeId": "slm-p0010",
+        "displayName": {
+          "value": "王記青蛙下蛋",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "subtitle": {
+          "value": "Tapioca pearl & aiyu jelly drinks",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "languageSourceStatus": "not_individually_revalidated",
+        "photo": null
+      }
+    ]
+  },
+  {
+    "id": "global",
+    "language": "en",
+    "route": "en",
+    "rankingBasis": "editorial",
+    "rankingIsPopularityMeasurement": false,
+    "commercialDisclosure": "The project operator is associated with 寒天Q棒; its second-place position is an editorial placement.",
+    "items": [
+      {
+        "rank": 1,
+        "placeId": "slm-p0004",
+        "displayName": {
+          "value": "鍾家原上海生煎包",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "subtitle": {
+          "value": "Chung Chia Sheng Jian Bao\nPan-fried buns",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "languageSourceStatus": "not_individually_revalidated",
+        "photo": "03-sheng-jian-bao.jpg"
+      },
+      {
+        "rank": 2,
+        "placeId": "slm-p0002",
+        "displayName": {
+          "value": "寒天Q棒",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "subtitle": {
+          "value": "Fruit agar jelly sticks",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "languageSourceStatus": "not_individually_revalidated",
+        "photo": "05-agar-jelly-no-dango.png"
+      },
+      {
+        "rank": 3,
+        "placeId": "slm-p0011",
+        "displayName": {
+          "value": "海友十全排骨",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "subtitle": {
+          "value": "Hai You Pork Ribs\nHerbal pork rib soup",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "languageSourceStatus": "not_individually_revalidated",
+        "photo": "haiyou-pork-ribs.jpg"
+      },
+      {
+        "rank": 4,
+        "placeId": "slm-p0003",
+        "displayName": {
+          "value": "好朋友涼麵",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "subtitle": {
+          "value": "Good Friend Cold Noodles",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "languageSourceStatus": "not_individually_revalidated",
+        "photo": "02-good-friend-clean-rim.png"
+      },
+      {
+        "rank": 5,
+        "placeId": "slm-p0005",
+        "displayName": {
+          "value": "家鄉碳烤雞排",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "subtitle": {
+          "value": "Wellyen Hometown Barbecue Chicken\nCharcoal-grilled chicken cutlet",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "languageSourceStatus": "not_individually_revalidated",
+        "photo": "04-hometown.jpg"
+      },
+      {
+        "rank": 6,
+        "placeId": "slm-p0006",
+        "displayName": {
+          "value": "豪大大雞排",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "subtitle": {
+          "value": "XXL fried chicken cutlet",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "languageSourceStatus": "not_individually_revalidated",
+        "photo": null
+      },
+      {
+        "rank": 7,
+        "placeId": "slm-p0012",
+        "displayName": {
+          "value": "忠誠號蚵仔煎",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "subtitle": {
+          "value": "Zhong Cheng Hao\nTaiwanese oyster omelets",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "languageSourceStatus": "not_individually_revalidated",
+        "photo": null
+      },
+      {
+        "rank": 8,
+        "placeId": "slm-p0008",
+        "displayName": {
+          "value": "福州世祖胡椒餅士林店",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "subtitle": {
+          "value": "Fuzhou Black Pepper Buns",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "languageSourceStatus": "not_individually_revalidated",
+        "photo": null
+      },
+      {
+        "rank": 9,
+        "placeId": "slm-p0013",
+        "displayName": {
+          "value": "王子起司馬鈴薯",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "subtitle": {
+          "value": "Prince Cheese Potato",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "languageSourceStatus": "not_individually_revalidated",
+        "photo": null
+      },
+      {
+        "rank": 10,
+        "placeId": "slm-p0009",
+        "displayName": {
+          "value": "辛發亭",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "subtitle": {
+          "value": "Xin Fa Ting Shaved Ice",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "languageSourceStatus": "not_individually_revalidated",
+        "photo": null
+      }
+    ]
+  },
+  {
+    "id": "zh",
+    "language": "zh-Hant",
+    "route": "zh-hant",
+    "rankingBasis": "editorial",
+    "rankingIsPopularityMeasurement": false,
+    "commercialDisclosure": "The project operator is associated with 寒天Q棒; its second-place position is an editorial placement.",
+    "items": [
+      {
+        "rank": 1,
+        "placeId": "slm-p0004",
+        "displayName": {
+          "value": "鍾家原上海生煎包",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "subtitle": {
+          "value": "上海生煎包",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "languageSourceStatus": "not_individually_revalidated",
+        "photo": "03-sheng-jian-bao.jpg"
+      },
+      {
+        "rank": 2,
+        "placeId": "slm-p0002",
+        "displayName": {
+          "value": "寒天Q棒",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "subtitle": {
+          "value": "水果寒天果凍棒",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "languageSourceStatus": "not_individually_revalidated",
+        "photo": "05-agar-jelly-no-dango.png"
+      },
+      {
+        "rank": 3,
+        "placeId": "slm-p0011",
+        "displayName": {
+          "value": "海友十全排骨",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "subtitle": {
+          "value": "藥膳排骨湯",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "languageSourceStatus": "not_individually_revalidated",
+        "photo": "haiyou-pork-ribs.jpg"
+      },
+      {
+        "rank": 4,
+        "placeId": "slm-p0003",
+        "displayName": {
+          "value": "好朋友涼麵",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "subtitle": {
+          "value": "麻醬涼麵",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "languageSourceStatus": "not_individually_revalidated",
+        "photo": "02-good-friend-clean-rim.png"
+      },
+      {
+        "rank": 5,
+        "placeId": "slm-p0005",
+        "displayName": {
+          "value": "家鄉碳烤雞排",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "subtitle": {
+          "value": "炭烤雞排",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "languageSourceStatus": "not_individually_revalidated",
+        "photo": "04-hometown.jpg"
+      },
+      {
+        "rank": 6,
+        "placeId": "slm-p0006",
+        "displayName": {
+          "value": "豪大大雞排",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "subtitle": {
+          "value": "特大炸雞排",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "languageSourceStatus": "not_individually_revalidated",
+        "photo": null
+      },
+      {
+        "rank": 7,
+        "placeId": "slm-p0012",
+        "displayName": {
+          "value": "忠誠號蚵仔煎",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "subtitle": {
+          "value": "蚵仔煎",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "languageSourceStatus": "not_individually_revalidated",
+        "photo": null
+      },
+      {
+        "rank": 8,
+        "placeId": "slm-p0008",
+        "displayName": {
+          "value": "福州世祖胡椒餅士林店",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "subtitle": {
+          "value": "豬肉香蔥胡椒餅",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "languageSourceStatus": "not_individually_revalidated",
+        "photo": null
+      },
+      {
+        "rank": 9,
+        "placeId": "slm-p0013",
+        "displayName": {
+          "value": "王子起司馬鈴薯",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "subtitle": {
+          "value": "起司醬炸馬鈴薯球",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "languageSourceStatus": "not_individually_revalidated",
+        "photo": null
+      },
+      {
+        "rank": 10,
+        "placeId": "slm-p0009",
+        "displayName": {
+          "value": "辛發亭",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "subtitle": {
+          "value": "雪花冰",
+          "evidenceState": "editorial",
+          "sourceRefs": [
+            "src-legacy-map"
+          ],
+          "observedOn": null,
+          "reviewAfter": null
+        },
+        "languageSourceStatus": "not_individually_revalidated",
+        "photo": null
+      }
+    ]
+  }
+]

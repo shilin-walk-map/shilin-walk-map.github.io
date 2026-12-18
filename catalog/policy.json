@@ -1,0 +1,44 @@
+{
+  "schemaVersion": "1.2.0",
+  "releaseDate": "2026-12-18",
+  "status": "published_reference",
+  "liveUpdates": false,
+  "evidencePolicy": {
+    "unknown": "No usable assertion. Return unknown, never false, closed, free, or cash-only.",
+    "imported": "Carried over from the existing map; not freshly verified.",
+    "historical_confirmation": "Maintainer previously confirmed the branch address; does not verify current trading status or Google listing.",
+    "editorial": "Display wording, translation, or ranking chosen by the editor; not an official shop name or popularity measurement.",
+    "maintainer_report": "Dated maintainer report; independent corroboration not implied.",
+    "merchant_confirmed": "Dated direct merchant confirmation with source reference; public third-party pages are never marked merchant_confirmed.",
+    "independently_verified": "Dated independently corroborated evidence, with verification process recorded; no current web-research assertions use this state.",
+    "disputed": "Conflicting evidence; do not resolve without review.",
+    "published_source": "Explicit information read in a public source. Not an on-site visit, merchant confirmation, or independently verified current availability. Publication dates, actual visit dates and retrieval dates are separate."
+  },
+  "reviewIntervalsDays": {
+    "address": 30,
+    "openingHours": 14,
+    "prices": 30,
+    "paymentMethods": 30,
+    "operationalStatus": 7,
+    "restroom": 30
+  },
+  "reviewPolicyNote": "Editorial review targets, not guarantees of accuracy. Missing observation dates remain undated. Expiry requires review; it does not establish that a business has changed.",
+  "idPolicy": "One permanent ID per branch/location entity. Never use ranking or a translated label as the key. Never reuse retired IDs. Brand affiliation does not merge branches. Relocation requires an explicit continuity decision and change event; no automatic address-based merge.",
+  "historyPolicy": "Every subsequent catalog record edit must have a change event linking previous and resulting SHA-256 hashes and recording affected fields, date, and sources. Initial import does not reconstruct earlier history. Withdrawn records stay as tombstones with their IDs.",
+  "translationPolicy": "Preserve Chinese identity. Edition-specific display labels and subtitles are editorial unless individual language evidence is recorded. Missing translations fall back to Chinese and expose the fallback; never claim complete multilingual coverage.",
+  "licensing": "No blanket reuse license is granted by this prototype. Third-party text, photos and logos are not relicensed. A public data license must be decided before promoting third-party reuse.",
+  "milestones": [
+    {
+      "targetDate": "2027-03-18",
+      "goal": "31 existing entities have stable IDs and typed fields; investigate hours, price examples, payment methods and geographic locations; every assertion has dated evidence or remains unknown; all 12 editorial editions reference shared IDs."
+    },
+    {
+      "targetDate": "2027-12-18",
+      "goal": "Merchant/report review workflow, append-only change history, stale-data handling, conflict resolution and versioned machine queries with source citations. Dynamic API or MCP is evaluated only after maintenance and update ownership work reliably."
+    }
+  ],
+  "webResearchPolicy": "Conflicts or weak/obsolete branch evidence stay unknown. Cash listed means known accepted cash, not cash-only unless the cited source explicitly says so. Price arrays are in-store examples, not full menus, and may be historical or seasonal. Missing weekly days are unknown, never inferred closed. Research and paper/website UI are separate.",
+  "fixedClosurePolicy": "Only a directly read official merchant announcement may establish regularClosures or a fixed closed weekly day. Maps closed labels, third-party blogs and mirrored posts alone are insufficient. No official fixed closure announcement was verified in this revision; all 15 regularClosures remain unknown. A seven-day reference schedule never proves there are no holidays.",
+  "mapsPolicy": "Direct public UI reads are published_source, never merchant_confirmed. Relative platform update labels are retained verbatim in sources, not converted into observation dates. Place listing prices-per-person are not menu item prices. Branch matching restrictions and old menu-photo dates remain explicit.",
+  "publicationNote": "Published with the website as public-source reference data. This status is not a claim of real-time merchant verification."
+}

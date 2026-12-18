@@ -15,3 +15,40 @@ Paper maps: 12 one-page A4 landscape PDFs are available through the download but
 Map locations are illustrations. Walking directions open in the selected map service. Transport schedules have a review date and official source links on the website.
 
 Font licenses are included under `assets/webfonts/`. Third-party names, logos, and photographs retain their respective rights; this repository does not grant a blanket asset license.
+
+## Business reference data, 2026-12-18
+
+`catalog/` contains a first import of 31 branches/locations and 12 editorial editions. It is the source of the published shop information. The map still reads `data.js` for navigation and ranking; `business-data.js` and the pre-rendered language guides are generated from the catalog. Paper maps and PDFs are unchanged.
+
+Each branch has a pinned ID in `catalog/id-registry.json`. Translation and ranking changes never change that ID. Edition labels live separately in `catalog/editions.json`, joined by `placeId`. They are editorial wording unless individually supported by language-specific evidence. The operator's connection to 寒天Q棒 and its editorial second-place placement are explicit.
+
+Public-source research reviewed all 15 food vendors on 2026-12-18. The first pass added 43 references and 15 change events; the subsequent direct Google Maps UI review added 19 sources and 15 more events. All 15 now have reference hours (five partial schedules), 11 have dated or undated price examples, and 14 have published payment information. These are source claims, not verified current availability. `catalog/research.json` preserves previous reviews, examined references and unknown reasons; `catalog/maps-review-20261218.json` retains the public listing excerpts and branch matching limits. No merchants were contacted and there were no on-site visits.
+
+Food records use schema 1.2.0 and separate `regularClosures` from `openingHours`. A Maps “closed” label is never promoted to a fixed holiday. Fixed closure assertions require a directly read official merchant announcement; none was verified in this revision, so all 15 remain unknown. The five Maps rest days are unknown schedule days, not confirmed holidays. A seven-day reference schedule does not establish that a shop never closes. Older third-party closure claims remain in history, not in current fixed closure assertions.
+
+Schema 1.1 adds `published_source` evidence, `checkedOn` (retrieval), `sourcePublishedOn` (publication), coverage notes, explicit unknown weekdays, and in-store versus delivery price channels. Publication and retrieval never become invented visit/observation dates. A cash entry marked `known_methods_only` is not a cash-only claim. `reported_cash_only` means the cited source says cash only, not that we reverified it today. Prices are examples, not full menus; dated, seasonal and undated caveats must accompany answers. A conflicting schedule is kept wholly or partly unknown. Historic early-2025 pepper-bun prices and old Q棒 prices were not promoted to current prices.
+
+Every factual field carries `value`, `evidenceState`, `sourceRefs`, `observedOn`, and `reviewAfter`. `recordUpdatedOn` means the record was edited/imported, not that its facts were reverified. Unknown hours, prices, payments, operating status and GPS remain `null`. Illustration x/y must never be used as latitude/longitude. Previously confirmed addresses are historical evidence. The 2026-11-10 no-restroom report concerns only 7-ELEVEN 文林門市 on Dabei Road.
+
+Build and inspect the reference data with Node (no runtime dependencies):
+
+```sh
+node scripts/build-catalog.mjs
+node scripts/build-business-web.mjs
+node --test scripts/test-catalog.mjs
+node scripts/query-catalog.mjs --q 寒天 --edition jp --as-of 2026-12-18
+node scripts/query-catalog.mjs --id slm-p0022
+```
+
+Validate all records against the JSON Schema 2020-12 contract:
+
+```sh
+python -m pip install -r scripts/requirements-data.txt
+python scripts/validate-catalog-schema.py
+```
+
+Generated files under `data/v1/` provide an aggregate, one JSON file per ID, edition lists, provenance index, import history, quality inventory and manifest. `data/client.mjs` filters static records by ID/text/edition/type. These files are **not** a real-time database or server-side API. The manifest explicitly excludes open-now, live prices and nearest-GPS queries. No public reuse license is granted yet.
+
+Edit the catalog, not generated exports. Preserve old IDs and source notes. Each subsequent record edit must append a dated event to `catalog/changes.json`, with `changedFields`, source IDs, previous record hash and resulting record hash (SHA-256 of compact `JSON.stringify(record)`). The builder rejects a record whose latest event hash does not match, or whose history chain is broken. Import history starts on 2026-12-18; earlier changes are not reconstructed. Git review protects the append-only convention; the local file is not a tamper-proof audit log.
+
+Serve the checkout with a static server that supports `.mjs` as JavaScript and open `/data/` for the reference inspector. The utility inspector has `noindex`; localized guide facts are rendered in crawlable HTML. Proposed three-month and one-year milestones and review intervals are in `catalog/policy.json`. Review windows are editorial maintenance targets, not guarantees of current accuracy. Store contact, evidence capture, change review and a sustainable maintenance owner are prerequisites for real-time claims and a later dynamic API/MCP service.
