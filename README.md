@@ -66,6 +66,8 @@ After editing catalog records, rebuild in this order:
 node scripts/build-catalog.mjs
 node scripts/build-business-web.mjs
 node scripts/build-discovery.mjs
+node scripts/build-visitor-answers.mjs
+node scripts/build-analytics.mjs
 node --test scripts/test-catalog.mjs
 ```
 
@@ -79,3 +81,15 @@ The discovery builder updates actual content-change dates in the sitemap, preser
 `ai_referral_landing` measures recognized AI click-through, not no-click citations. `ai_source` and `attribution_method` distinguish HTTP referrers, explicit UTM labels and a carried source label. A carried URL can be shared; it is not proof of a fresh AI answer. Generic Google/Bing referrals are never inferred to be AI. `navigation_click`, `pdf_download_click`, `map_open_click` and `shop_details_open` use permanent branch IDs where available; clicks do not prove arrival or completed downloading. No visitor coordinates, names, emails, full search queries or navigation destination strings are intentionally sent. Campaign parameters are restricted to slug-like values. Advertising storage, personalization and Google signals are disabled.
 
 Citations and impressions must be read separately in Bing Webmaster AI Performance and Google Search Console Generative AI Performance. Those reports only cover their supported products; they cannot reveal all ChatGPT/Claude/Gemini citations. Referrer suppression, analytics blocking and refusal of consent make site traffic incomplete.
+
+## Visitor answers, corrections and sharing
+
+`/help/` and seven localized equivalents contain four source-aware topics: transport from Taipei Main/Ximen and back, restroom access, payment methods, and hours/closing days. The eight FAQ editions use reciprocal language links and ordinary crawlable HTML. FAQ structured data matches the visible answer; it does not imply rich-result eligibility or AI citation guarantees. English regional editions share the English answers.
+
+Edit editorial translations in `scripts/visitor-answer-copy.mjs`. The visitor-answer builder runs **after** the discovery builder and **before** analytics instrumentation; rebuilding discovery alone would replace the additional footer links. The literal source-read date in the builder must only be changed when the corresponding sources are actually read. The transport and station-facility links were checked on 2026-12-18. A content rebuild is not new merchant verification.
+
+`/data/review/queue.json` is a follow-up list derived from the catalog, not a claim that merchants were contacted. Missing values remain unknown. Direct merchant confirmation requires dated evidence and the existing catalog change-event process. `.github/ISSUE_TEMPLATE/data-correction.yml` collects proposed corrections; issues do not automatically alter published facts. Do not publish private contact details or unauthorized media.
+
+`/reuse/` provides stable map, answer, shop and PDF links with citation examples. It grants no new redistribution license for photos, logos, third-party text or the dataset. The operator connection to 寒天Q棒 and editorial nature of Top10 placement remain disclosed. Outreach drafts and private measurement observations are not included in this public repository.
+
+New answer visits use the consent-based `page_type=visitor_answer`; the sharing page uses `page_type=reuse`. Existing AI referral, navigation and PDF events remain available. Compare equal complete reporting periods and keep platform citations, search impressions and click-through events separate; unavailable results are unknown, not zero. There is no new automated recurring reporting task.
