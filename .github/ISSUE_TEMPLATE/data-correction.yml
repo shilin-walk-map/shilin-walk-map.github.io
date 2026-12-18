@@ -1,0 +1,42 @@
+name: Shop or visitor-information correction / 資料更正
+description: Submit dated evidence for review. This does not automatically change the website.
+title: "[Data correction] "
+body:
+  - type: markdown
+    attributes:
+      value: "Please do not post private contact details, personal visitor information, or photos you do not have permission to share. 提交後須經審核；請勿上傳私人聯絡資料或無權分享的照片。"
+  - type: input
+    id: branch
+    attributes:
+      label: Branch ID or page URL / 分店ID或頁面網址
+      placeholder: slm-p0001 or https://shilin-walk-map.github.io/...
+    validations:
+      required: true
+  - type: dropdown
+    id: field
+    attributes:
+      label: Field / 欄位
+      options:
+        - Hours / 營業時間
+        - Official fixed closing day / 官方固定公休
+        - Menu price / 菜單價格
+        - Payment method / 付款方式
+        - Address or closure / 地址或停業
+        - Restroom access / 廁所條件
+        - Transport / 交通
+        - Translation / 翻譯
+        - Other / 其他
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Proposed correction and evidence / 更正內容與證據
+      description: Include a public source URL or an authorized photo. Regular closure days require an official shop announcement. 公休請附店家官方公告。
+    validations:
+      required: true
+  - type: input
+    id: dates
+    attributes:
+      label: Observation and effective dates, if known / 觀察與生效日期（若已知）
+      description: Keep the date you read a source separate from the date the information took effect.

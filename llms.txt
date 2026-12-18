@@ -40,3 +40,15 @@ Unknown values remain unknown; they do not mean closed, unavailable or free. A M
 - [Tiếng Việt](https://shilin-walk-map.github.io/vi/shops/)
 - [ไทย](https://shilin-walk-map.github.io/th/shops/)
 - [简体中文](https://shilin-walk-map.github.io/zh-hans/shops/)
+
+## Visitor questions
+- [English · visitor questions](https://shilin-walk-map.github.io/help/)
+- [繁體中文 · visitor questions](https://shilin-walk-map.github.io/zh-hant/help/)
+- [繁體中文（香港） · visitor questions](https://shilin-walk-map.github.io/zh-hant-hk/help/)
+- [日本語 · visitor questions](https://shilin-walk-map.github.io/ja/help/)
+- [한국어 · visitor questions](https://shilin-walk-map.github.io/ko/help/)
+- [Tiếng Việt · visitor questions](https://shilin-walk-map.github.io/vi/help/)
+- [ไทย · visitor questions](https://shilin-walk-map.github.io/th/help/)
+- [简体中文 · visitor questions](https://shilin-walk-map.github.io/zh-hans/help/)
+- [Citation and sharing help](https://shilin-walk-map.github.io/reuse/)
+- [Evidence follow-up status](https://shilin-walk-map.github.io/data/review/)

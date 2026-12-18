@@ -3,7 +3,7 @@
   const routes={ja:'jp',ko:'kr','zh-hant-hk':'hk','zh-hans':'cn','zh-hant':'zh','en-us':'us','en-ph':'ph','en-my':'my','en-sg':'sg',en:'global',vi:'vn',th:'th'};
   const parts=location.pathname.split('/').filter(Boolean),market=routes[parts[0]]||((parts.length===0)?'chooser':'global');
   const content=routes[parts[0]]?parts.slice(1):parts;
-  const pageType=content[0]==='shops'?(content[1]?'shop':'directory'):content[0]==='guide'?'guide':content[0]==='data'?'dataset':content[0]==='about'?'methodology':content[0]==='privacy'?'privacy':market==='chooser'?'chooser':'map';
+  const pageType=content[0]==='help'?'visitor_answer':content[0]==='reuse'?'reuse':content[0]==='shops'?(content[1]?'shop':'directory'):content[0]==='guide'?'guide':content[0]==='data'?'dataset':content[0]==='about'?'methodology':content[0]==='privacy'?'privacy':market==='chooser'?'chooser':'map';
   const policyLocale=pageType==='privacy'?new URLSearchParams(location.search).get('lang'):null;
   const lang=({ja:'ja',ko:'ko',cn:'zh-Hans',zh:'zh-Hant',vi:'vi',th:'th',en:'en'}[policyLocale])||document.documentElement.lang||'en';
   const locale=lang.startsWith('ja')?'ja':lang.startsWith('ko')?'ko':lang.startsWith('zh-Hans')?'cn':lang.startsWith('zh')?'zh':lang.startsWith('vi')?'vi':lang.startsWith('th')?'th':'en';

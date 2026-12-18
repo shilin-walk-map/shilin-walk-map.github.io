@@ -1,0 +1,767 @@
+{
+  "generatedOn": "2026-12-18",
+  "liveMerchantVerification": false,
+  "merchantContactsConducted": 0,
+  "fieldValuesChanged": false,
+  "description": "Editorial follow-up queue, not evidence of contacting a merchant. Existing dates and unknowns are retained.",
+  "records": [
+    {
+      "id": "slm-p0001",
+      "name": "阿輝麵線",
+      "canonicalPage": "https://shilin-walk-map.github.io/shops/slm-p0001/",
+      "address": "臺北市士林區大南路52號",
+      "followUpState": "not_contacted",
+      "fields": {
+        "openingHours": {
+          "evidenceState": "published_source",
+          "valueKnown": true,
+          "sourceRefs": [
+            "src-maps-20261218-slm-p0001"
+          ],
+          "sourceCheckedOn": "2026-12-18",
+          "sourceObservedOn": null,
+          "needsDirectConfirmation": true,
+          "followUpPriority": "confirm_current_value"
+        },
+        "regularClosures": {
+          "evidenceState": "unknown",
+          "valueKnown": false,
+          "sourceRefs": [],
+          "sourceCheckedOn": null,
+          "sourceObservedOn": null,
+          "needsDirectConfirmation": true,
+          "followUpPriority": "missing_value"
+        },
+        "prices": {
+          "evidenceState": "published_source",
+          "valueKnown": true,
+          "sourceRefs": [
+            "src-maps-20261218-ahui-menu-photo"
+          ],
+          "sourceCheckedOn": "2026-12-18",
+          "sourceObservedOn": null,
+          "needsDirectConfirmation": true,
+          "followUpPriority": "confirm_current_value"
+        },
+        "paymentMethods": {
+          "evidenceState": "published_source",
+          "valueKnown": true,
+          "sourceRefs": [
+            "src-maps-20261218-slm-p0001"
+          ],
+          "sourceCheckedOn": "2026-12-18",
+          "sourceObservedOn": null,
+          "needsDirectConfirmation": true,
+          "followUpPriority": "confirm_current_value"
+        }
+      }
+    },
+    {
+      "id": "slm-p0002",
+      "name": "寒天Q棒",
+      "canonicalPage": "https://shilin-walk-map.github.io/shops/slm-p0002/",
+      "address": "臺北市士林區大南路126號",
+      "followUpState": "not_contacted",
+      "fields": {
+        "openingHours": {
+          "evidenceState": "published_source",
+          "valueKnown": true,
+          "sourceRefs": [
+            "src-maps-20261218-slm-p0002"
+          ],
+          "sourceCheckedOn": "2026-12-18",
+          "sourceObservedOn": null,
+          "needsDirectConfirmation": true,
+          "followUpPriority": "confirm_current_value"
+        },
+        "regularClosures": {
+          "evidenceState": "unknown",
+          "valueKnown": false,
+          "sourceRefs": [],
+          "sourceCheckedOn": null,
+          "sourceObservedOn": null,
+          "needsDirectConfirmation": true,
+          "followUpPriority": "missing_value"
+        },
+        "prices": {
+          "evidenceState": "published_source",
+          "valueKnown": true,
+          "sourceRefs": [
+            "src-maps-20261218-agar-official-menu"
+          ],
+          "sourceCheckedOn": "2026-12-18",
+          "sourceObservedOn": null,
+          "needsDirectConfirmation": true,
+          "followUpPriority": "confirm_current_value"
+        },
+        "paymentMethods": {
+          "evidenceState": "published_source",
+          "valueKnown": true,
+          "sourceRefs": [
+            "src-maps-20261218-slm-p0002"
+          ],
+          "sourceCheckedOn": "2026-12-18",
+          "sourceObservedOn": null,
+          "needsDirectConfirmation": true,
+          "followUpPriority": "confirm_exclusive_claim"
+        }
+      }
+    },
+    {
+      "id": "slm-p0003",
+      "name": "好朋友涼麵",
+      "canonicalPage": "https://shilin-walk-map.github.io/shops/slm-p0003/",
+      "address": "臺北市士林區大南路31號",
+      "followUpState": "not_contacted",
+      "fields": {
+        "openingHours": {
+          "evidenceState": "published_source",
+          "valueKnown": true,
+          "sourceRefs": [
+            "src-maps-20261218-slm-p0003"
+          ],
+          "sourceCheckedOn": "2026-12-18",
+          "sourceObservedOn": null,
+          "needsDirectConfirmation": true,
+          "followUpPriority": "confirm_current_value"
+        },
+        "regularClosures": {
+          "evidenceState": "unknown",
+          "valueKnown": false,
+          "sourceRefs": [],
+          "sourceCheckedOn": null,
+          "sourceObservedOn": null,
+          "needsDirectConfirmation": true,
+          "followUpPriority": "missing_value"
+        },
+        "prices": {
+          "evidenceState": "published_source",
+          "valueKnown": true,
+          "sourceRefs": [
+            "src-web-20261218-good-whitney",
+            "src-web-20261218-good-tvbs"
+          ],
+          "sourceCheckedOn": "2026-12-18",
+          "sourceObservedOn": "2026-03-27",
+          "needsDirectConfirmation": true,
+          "followUpPriority": "confirm_current_value"
+        },
+        "paymentMethods": {
+          "evidenceState": "published_source",
+          "valueKnown": true,
+          "sourceRefs": [
+            "src-maps-20261218-slm-p0003"
+          ],
+          "sourceCheckedOn": "2026-12-18",
+          "sourceObservedOn": null,
+          "needsDirectConfirmation": true,
+          "followUpPriority": "confirm_exclusive_claim"
+        }
+      }
+    },
+    {
+      "id": "slm-p0004",
+      "name": "鍾家原上海生煎包",
+      "canonicalPage": "https://shilin-walk-map.github.io/shops/slm-p0004/",
+      "address": "臺北市士林區小東街38號",
+      "followUpState": "not_contacted",
+      "fields": {
+        "openingHours": {
+          "evidenceState": "published_source",
+          "valueKnown": true,
+          "sourceRefs": [
+            "src-maps-20261218-slm-p0004"
+          ],
+          "sourceCheckedOn": "2026-12-18",
+          "sourceObservedOn": null,
+          "needsDirectConfirmation": true,
+          "followUpPriority": "confirm_current_value"
+        },
+        "regularClosures": {
+          "evidenceState": "unknown",
+          "valueKnown": false,
+          "sourceRefs": [],
+          "sourceCheckedOn": null,
+          "sourceObservedOn": null,
+          "needsDirectConfirmation": true,
+          "followUpPriority": "missing_value"
+        },
+        "prices": {
+          "evidenceState": "published_source",
+          "valueKnown": true,
+          "sourceRefs": [
+            "src-web-20261218-zhong-girls",
+            "src-web-20261218-zhong-k"
+          ],
+          "sourceCheckedOn": "2026-12-18",
+          "sourceObservedOn": null,
+          "needsDirectConfirmation": true,
+          "followUpPriority": "confirm_current_value"
+        },
+        "paymentMethods": {
+          "evidenceState": "published_source",
+          "valueKnown": true,
+          "sourceRefs": [
+            "src-maps-20261218-slm-p0004"
+          ],
+          "sourceCheckedOn": "2026-12-18",
+          "sourceObservedOn": null,
+          "needsDirectConfirmation": true,
+          "followUpPriority": "confirm_exclusive_claim"
+        }
+      }
+    },
+    {
+      "id": "slm-p0005",
+      "name": "家鄉碳烤雞排",
+      "canonicalPage": "https://shilin-walk-map.github.io/shops/slm-p0005/",
+      "address": "臺北市士林區基河路1號",
+      "followUpState": "not_contacted",
+      "fields": {
+        "openingHours": {
+          "evidenceState": "published_source",
+          "valueKnown": true,
+          "sourceRefs": [
+            "src-maps-20261218-slm-p0005"
+          ],
+          "sourceCheckedOn": "2026-12-18",
+          "sourceObservedOn": null,
+          "needsDirectConfirmation": true,
+          "followUpPriority": "confirm_current_value"
+        },
+        "regularClosures": {
+          "evidenceState": "unknown",
+          "valueKnown": false,
+          "sourceRefs": [],
+          "sourceCheckedOn": null,
+          "sourceObservedOn": null,
+          "needsDirectConfirmation": true,
+          "followUpPriority": "missing_value"
+        },
+        "prices": {
+          "evidenceState": "published_source",
+          "valueKnown": true,
+          "sourceRefs": [
+            "src-web-20261218-home-andy",
+            "src-web-20261218-home-lupanda"
+          ],
+          "sourceCheckedOn": "2026-12-18",
+          "sourceObservedOn": null,
+          "needsDirectConfirmation": true,
+          "followUpPriority": "confirm_current_value"
+        },
+        "paymentMethods": {
+          "evidenceState": "published_source",
+          "valueKnown": true,
+          "sourceRefs": [
+            "src-maps-20261218-slm-p0005"
+          ],
+          "sourceCheckedOn": "2026-12-18",
+          "sourceObservedOn": null,
+          "needsDirectConfirmation": true,
+          "followUpPriority": "confirm_exclusive_claim"
+        }
+      }
+    },
+    {
+      "id": "slm-p0006",
+      "name": "豪大大雞排",
+      "canonicalPage": "https://shilin-walk-map.github.io/shops/slm-p0006/",
+      "address": "臺北市士林區基河路115號",
+      "followUpState": "not_contacted",
+      "fields": {
+        "openingHours": {
+          "evidenceState": "published_source",
+          "valueKnown": true,
+          "sourceRefs": [
+            "src-maps-20261218-slm-p0006"
+          ],
+          "sourceCheckedOn": "2026-12-18",
+          "sourceObservedOn": null,
+          "needsDirectConfirmation": true,
+          "followUpPriority": "confirm_current_value"
+        },
+        "regularClosures": {
+          "evidenceState": "unknown",
+          "valueKnown": false,
+          "sourceRefs": [],
+          "sourceCheckedOn": null,
+          "sourceObservedOn": null,
+          "needsDirectConfirmation": true,
+          "followUpPriority": "missing_value"
+        },
+        "prices": {
+          "evidenceState": "published_source",
+          "valueKnown": true,
+          "sourceRefs": [
+            "src-web-20261218-hot-baliman"
+          ],
+          "sourceCheckedOn": "2026-12-18",
+          "sourceObservedOn": null,
+          "needsDirectConfirmation": true,
+          "followUpPriority": "confirm_current_value"
+        },
+        "paymentMethods": {
+          "evidenceState": "published_source",
+          "valueKnown": true,
+          "sourceRefs": [
+            "src-maps-20261218-slm-p0006"
+          ],
+          "sourceCheckedOn": "2026-12-18",
+          "sourceObservedOn": null,
+          "needsDirectConfirmation": true,
+          "followUpPriority": "confirm_exclusive_claim"
+        }
+      }
+    },
+    {
+      "id": "slm-p0007",
+      "name": "陳記臘腸大香腸",
+      "canonicalPage": "https://shilin-walk-map.github.io/shops/slm-p0007/",
+      "address": "臺北市士林區大南路89之15號",
+      "followUpState": "not_contacted",
+      "fields": {
+        "openingHours": {
+          "evidenceState": "published_source",
+          "valueKnown": true,
+          "sourceRefs": [
+            "src-maps-20261218-slm-p0007"
+          ],
+          "sourceCheckedOn": "2026-12-18",
+          "sourceObservedOn": null,
+          "needsDirectConfirmation": true,
+          "followUpPriority": "confirm_current_value"
+        },
+        "regularClosures": {
+          "evidenceState": "unknown",
+          "valueKnown": false,
+          "sourceRefs": [],
+          "sourceCheckedOn": null,
+          "sourceObservedOn": null,
+          "needsDirectConfirmation": true,
+          "followUpPriority": "missing_value"
+        },
+        "prices": {
+          "evidenceState": "unknown",
+          "valueKnown": false,
+          "sourceRefs": [],
+          "sourceCheckedOn": null,
+          "sourceObservedOn": null,
+          "needsDirectConfirmation": true,
+          "followUpPriority": "missing_value"
+        },
+        "paymentMethods": {
+          "evidenceState": "published_source",
+          "valueKnown": true,
+          "sourceRefs": [
+            "src-maps-20261218-slm-p0007"
+          ],
+          "sourceCheckedOn": "2026-12-18",
+          "sourceObservedOn": null,
+          "needsDirectConfirmation": true,
+          "followUpPriority": "confirm_exclusive_claim"
+        }
+      }
+    },
+    {
+      "id": "slm-p0008",
+      "name": "福州世祖胡椒餅士林店",
+      "canonicalPage": "https://shilin-walk-map.github.io/shops/slm-p0008/",
+      "address": "臺北市士林區大南路45號",
+      "followUpState": "not_contacted",
+      "fields": {
+        "openingHours": {
+          "evidenceState": "published_source",
+          "valueKnown": true,
+          "sourceRefs": [
+            "src-maps-20261218-slm-p0008"
+          ],
+          "sourceCheckedOn": "2026-12-18",
+          "sourceObservedOn": null,
+          "needsDirectConfirmation": true,
+          "followUpPriority": "confirm_current_value"
+        },
+        "regularClosures": {
+          "evidenceState": "unknown",
+          "valueKnown": false,
+          "sourceRefs": [],
+          "sourceCheckedOn": null,
+          "sourceObservedOn": null,
+          "needsDirectConfirmation": true,
+          "followUpPriority": "missing_value"
+        },
+        "prices": {
+          "evidenceState": "unknown",
+          "valueKnown": false,
+          "sourceRefs": [],
+          "sourceCheckedOn": null,
+          "sourceObservedOn": null,
+          "needsDirectConfirmation": true,
+          "followUpPriority": "missing_value"
+        },
+        "paymentMethods": {
+          "evidenceState": "published_source",
+          "valueKnown": true,
+          "sourceRefs": [
+            "src-maps-20261218-slm-p0008"
+          ],
+          "sourceCheckedOn": "2026-12-18",
+          "sourceObservedOn": null,
+          "needsDirectConfirmation": true,
+          "followUpPriority": "confirm_exclusive_claim"
+        }
+      }
+    },
+    {
+      "id": "slm-p0009",
+      "name": "辛發亭",
+      "canonicalPage": "https://shilin-walk-map.github.io/shops/slm-p0009/",
+      "address": "臺北市士林區安平街1號",
+      "followUpState": "not_contacted",
+      "fields": {
+        "openingHours": {
+          "evidenceState": "published_source",
+          "valueKnown": true,
+          "sourceRefs": [
+            "src-maps-20261218-slm-p0009"
+          ],
+          "sourceCheckedOn": "2026-12-18",
+          "sourceObservedOn": null,
+          "needsDirectConfirmation": true,
+          "followUpPriority": "confirm_current_value"
+        },
+        "regularClosures": {
+          "evidenceState": "unknown",
+          "valueKnown": false,
+          "sourceRefs": [],
+          "sourceCheckedOn": null,
+          "sourceObservedOn": null,
+          "needsDirectConfirmation": true,
+          "followUpPriority": "missing_value"
+        },
+        "prices": {
+          "evidenceState": "published_source",
+          "valueKnown": true,
+          "sourceRefs": [
+            "src-web-20261218-home-andy"
+          ],
+          "sourceCheckedOn": "2026-12-18",
+          "sourceObservedOn": null,
+          "needsDirectConfirmation": true,
+          "followUpPriority": "confirm_current_value"
+        },
+        "paymentMethods": {
+          "evidenceState": "published_source",
+          "valueKnown": true,
+          "sourceRefs": [
+            "src-maps-20261218-slm-p0009"
+          ],
+          "sourceCheckedOn": "2026-12-18",
+          "sourceObservedOn": null,
+          "needsDirectConfirmation": true,
+          "followUpPriority": "confirm_exclusive_claim"
+        }
+      }
+    },
+    {
+      "id": "slm-p0010",
+      "name": "王記青蛙下蛋",
+      "canonicalPage": "https://shilin-walk-map.github.io/shops/slm-p0010/",
+      "address": "臺北市士林區大南路136號",
+      "followUpState": "not_contacted",
+      "fields": {
+        "openingHours": {
+          "evidenceState": "published_source",
+          "valueKnown": true,
+          "sourceRefs": [
+            "src-maps-20261218-slm-p0010"
+          ],
+          "sourceCheckedOn": "2026-12-18",
+          "sourceObservedOn": null,
+          "needsDirectConfirmation": true,
+          "followUpPriority": "confirm_current_value"
+        },
+        "regularClosures": {
+          "evidenceState": "unknown",
+          "valueKnown": false,
+          "sourceRefs": [],
+          "sourceCheckedOn": null,
+          "sourceObservedOn": null,
+          "needsDirectConfirmation": true,
+          "followUpPriority": "missing_value"
+        },
+        "prices": {
+          "evidenceState": "unknown",
+          "valueKnown": false,
+          "sourceRefs": [],
+          "sourceCheckedOn": null,
+          "sourceObservedOn": null,
+          "needsDirectConfirmation": true,
+          "followUpPriority": "missing_value"
+        },
+        "paymentMethods": {
+          "evidenceState": "unknown",
+          "valueKnown": false,
+          "sourceRefs": [],
+          "sourceCheckedOn": null,
+          "sourceObservedOn": null,
+          "needsDirectConfirmation": true,
+          "followUpPriority": "missing_value"
+        }
+      }
+    },
+    {
+      "id": "slm-p0011",
+      "name": "海友十全排骨",
+      "canonicalPage": "https://shilin-walk-map.github.io/shops/slm-p0011/",
+      "address": "臺北市士林區大東路49號",
+      "followUpState": "not_contacted",
+      "fields": {
+        "openingHours": {
+          "evidenceState": "published_source",
+          "valueKnown": true,
+          "sourceRefs": [
+            "src-maps-20261218-slm-p0011"
+          ],
+          "sourceCheckedOn": "2026-12-18",
+          "sourceObservedOn": null,
+          "needsDirectConfirmation": true,
+          "followUpPriority": "confirm_current_value"
+        },
+        "regularClosures": {
+          "evidenceState": "unknown",
+          "valueKnown": false,
+          "sourceRefs": [],
+          "sourceCheckedOn": null,
+          "sourceObservedOn": null,
+          "needsDirectConfirmation": true,
+          "followUpPriority": "missing_value"
+        },
+        "prices": {
+          "evidenceState": "published_source",
+          "valueKnown": true,
+          "sourceRefs": [
+            "src-web-20261218-hai-claire"
+          ],
+          "sourceCheckedOn": "2026-12-18",
+          "sourceObservedOn": null,
+          "needsDirectConfirmation": true,
+          "followUpPriority": "confirm_current_value"
+        },
+        "paymentMethods": {
+          "evidenceState": "published_source",
+          "valueKnown": true,
+          "sourceRefs": [
+            "src-maps-20261218-slm-p0011"
+          ],
+          "sourceCheckedOn": "2026-12-18",
+          "sourceObservedOn": null,
+          "needsDirectConfirmation": true,
+          "followUpPriority": "confirm_exclusive_claim"
+        }
+      }
+    },
+    {
+      "id": "slm-p0012",
+      "name": "忠誠號蚵仔煎",
+      "canonicalPage": "https://shilin-walk-map.github.io/shops/slm-p0012/",
+      "address": "臺北市士林區大東路15之32號",
+      "followUpState": "not_contacted",
+      "fields": {
+        "openingHours": {
+          "evidenceState": "published_source",
+          "valueKnown": true,
+          "sourceRefs": [
+            "src-maps-20261218-slm-p0012"
+          ],
+          "sourceCheckedOn": "2026-12-18",
+          "sourceObservedOn": null,
+          "needsDirectConfirmation": true,
+          "followUpPriority": "confirm_current_value"
+        },
+        "regularClosures": {
+          "evidenceState": "unknown",
+          "valueKnown": false,
+          "sourceRefs": [],
+          "sourceCheckedOn": null,
+          "sourceObservedOn": null,
+          "needsDirectConfirmation": true,
+          "followUpPriority": "missing_value"
+        },
+        "prices": {
+          "evidenceState": "published_source",
+          "valueKnown": true,
+          "sourceRefs": [
+            "src-web-20261218-loyal-afu"
+          ],
+          "sourceCheckedOn": "2026-12-18",
+          "sourceObservedOn": null,
+          "needsDirectConfirmation": true,
+          "followUpPriority": "confirm_current_value"
+        },
+        "paymentMethods": {
+          "evidenceState": "published_source",
+          "valueKnown": true,
+          "sourceRefs": [
+            "src-maps-20261218-slm-p0012"
+          ],
+          "sourceCheckedOn": "2026-12-18",
+          "sourceObservedOn": null,
+          "needsDirectConfirmation": true,
+          "followUpPriority": "confirm_exclusive_claim"
+        }
+      }
+    },
+    {
+      "id": "slm-p0013",
+      "name": "王子起司馬鈴薯",
+      "canonicalPage": "https://shilin-walk-map.github.io/shops/slm-p0013/",
+      "address": "臺北市士林區基河路1號",
+      "followUpState": "not_contacted",
+      "fields": {
+        "openingHours": {
+          "evidenceState": "published_source",
+          "valueKnown": true,
+          "sourceRefs": [
+            "src-maps-20261218-slm-p0013"
+          ],
+          "sourceCheckedOn": "2026-12-18",
+          "sourceObservedOn": null,
+          "needsDirectConfirmation": true,
+          "followUpPriority": "confirm_current_value"
+        },
+        "regularClosures": {
+          "evidenceState": "unknown",
+          "valueKnown": false,
+          "sourceRefs": [],
+          "sourceCheckedOn": null,
+          "sourceObservedOn": null,
+          "needsDirectConfirmation": true,
+          "followUpPriority": "missing_value"
+        },
+        "prices": {
+          "evidenceState": "published_source",
+          "valueKnown": true,
+          "sourceRefs": [
+            "src-web-20261218-prince-tenjo"
+          ],
+          "sourceCheckedOn": "2026-12-18",
+          "sourceObservedOn": null,
+          "needsDirectConfirmation": true,
+          "followUpPriority": "confirm_current_value"
+        },
+        "paymentMethods": {
+          "evidenceState": "published_source",
+          "valueKnown": true,
+          "sourceRefs": [
+            "src-maps-20261218-slm-p0013"
+          ],
+          "sourceCheckedOn": "2026-12-18",
+          "sourceObservedOn": null,
+          "needsDirectConfirmation": true,
+          "followUpPriority": "confirm_exclusive_claim"
+        }
+      }
+    },
+    {
+      "id": "slm-p0014",
+      "name": "花藏雪",
+      "canonicalPage": "https://shilin-walk-map.github.io/shops/slm-p0014/",
+      "address": "臺北市士林區大北路27號",
+      "followUpState": "not_contacted",
+      "fields": {
+        "openingHours": {
+          "evidenceState": "published_source",
+          "valueKnown": true,
+          "sourceRefs": [
+            "src-maps-20261218-slm-p0014"
+          ],
+          "sourceCheckedOn": "2026-12-18",
+          "sourceObservedOn": null,
+          "needsDirectConfirmation": true,
+          "followUpPriority": "confirm_current_value"
+        },
+        "regularClosures": {
+          "evidenceState": "unknown",
+          "valueKnown": false,
+          "sourceRefs": [],
+          "sourceCheckedOn": null,
+          "sourceObservedOn": null,
+          "needsDirectConfirmation": true,
+          "followUpPriority": "missing_value"
+        },
+        "prices": {
+          "evidenceState": "published_source",
+          "valueKnown": true,
+          "sourceRefs": [
+            "src-web-20261218-flower-mirror"
+          ],
+          "sourceCheckedOn": "2026-12-18",
+          "sourceObservedOn": null,
+          "needsDirectConfirmation": true,
+          "followUpPriority": "confirm_current_value"
+        },
+        "paymentMethods": {
+          "evidenceState": "published_source",
+          "valueKnown": true,
+          "sourceRefs": [
+            "src-maps-20261218-slm-p0014"
+          ],
+          "sourceCheckedOn": "2026-12-18",
+          "sourceObservedOn": null,
+          "needsDirectConfirmation": true,
+          "followUpPriority": "confirm_exclusive_claim"
+        }
+      }
+    },
+    {
+      "id": "slm-p0015",
+      "name": "等等燒",
+      "canonicalPage": "https://shilin-walk-map.github.io/shops/slm-p0015/",
+      "address": "臺北市士林區大南路84號廟口商圈15號",
+      "followUpState": "not_contacted",
+      "fields": {
+        "openingHours": {
+          "evidenceState": "published_source",
+          "valueKnown": true,
+          "sourceRefs": [
+            "src-maps-20261218-slm-p0015"
+          ],
+          "sourceCheckedOn": "2026-12-18",
+          "sourceObservedOn": null,
+          "needsDirectConfirmation": true,
+          "followUpPriority": "confirm_current_value"
+        },
+        "regularClosures": {
+          "evidenceState": "unknown",
+          "valueKnown": false,
+          "sourceRefs": [],
+          "sourceCheckedOn": null,
+          "sourceObservedOn": null,
+          "needsDirectConfirmation": true,
+          "followUpPriority": "missing_value"
+        },
+        "prices": {
+          "evidenceState": "unknown",
+          "valueKnown": false,
+          "sourceRefs": [],
+          "sourceCheckedOn": null,
+          "sourceObservedOn": null,
+          "needsDirectConfirmation": true,
+          "followUpPriority": "missing_value"
+        },
+        "paymentMethods": {
+          "evidenceState": "published_source",
+          "valueKnown": true,
+          "sourceRefs": [
+            "src-maps-20261218-slm-p0015"
+          ],
+          "sourceCheckedOn": "2026-12-18",
+          "sourceObservedOn": null,
+          "needsDirectConfirmation": true,
+          "followUpPriority": "confirm_exclusive_claim"
+        }
+      }
+    }
+  ]
+}
