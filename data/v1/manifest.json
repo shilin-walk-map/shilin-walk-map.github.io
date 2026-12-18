@@ -18,7 +18,14 @@
     "research": "./research.json",
     "policy": "./policy.json",
     "schema": "../schemas/place.schema.json",
-    "client": "../client.mjs"
+    "client": "../client.mjs",
+    "discovery": "./discovery.json",
+    "foodVendorsMarkdown": "./food-vendors.md",
+    "foodVendorsCsv": "./food-vendors.csv",
+    "placeMarkdown": "./places/{id}.md",
+    "humanDirectory": "../../shops/",
+    "datasetPage": "../",
+    "methodology": "../../about/data/"
   },
   "supportedQueries": [
     "id",
@@ -188,6 +195,78 @@
     "quality.json": {
       "sha256": "ae67fbc56e040936ff228b573d578bbffad2deb2be4b98dee4263bb97fb74989",
       "bytes": 1169
+    },
+    "discovery.json": {
+      "sha256": "cec8564ff34040f0ce04a550137dae010b0de7e032fd8864bcc498eedbe4c02d",
+      "bytes": 14641
+    },
+    "food-vendors.md": {
+      "sha256": "3eab899188e364eaf7e0ac7248e4cf96fb247e764c9ceb0eff9dab3ff74571dd",
+      "bytes": 35597
+    },
+    "food-vendors.csv": {
+      "sha256": "cb968806b80cb1af6d53ded0b10cd3312c3206407aad70e562074cc24af29bf9",
+      "bytes": 13334
+    },
+    "places/slm-p0001.md": {
+      "sha256": "ed956f5b9efe50c8ff52795bf52cd4a882f8bf9c9e7c4f09b3b5a8a6d79fccb5",
+      "bytes": 2543
+    },
+    "places/slm-p0002.md": {
+      "sha256": "d5ddc9d07d4e264d966f8cfe8b5ca1f9dc5b1093d954b595530da7d565d192f3",
+      "bytes": 2425
+    },
+    "places/slm-p0003.md": {
+      "sha256": "0efdbdd62dace4060ce53f6577b693697db9b57d8fcc1f3ccc86bbdca93632b6",
+      "bytes": 2544
+    },
+    "places/slm-p0004.md": {
+      "sha256": "69d3d4f36d4886b52ecc61c71658dc54cd4da0f87c6dd276490c8aca1bc8c43b",
+      "bytes": 2592
+    },
+    "places/slm-p0005.md": {
+      "sha256": "47349888fc0127ed784d189e671e9229f56dd3b9b687ccc400789eb777d63395",
+      "bytes": 2431
+    },
+    "places/slm-p0006.md": {
+      "sha256": "09cc820544bfdfbfea99fe3808a9f8058624c00761d58899904c307033641472",
+      "bytes": 2321
+    },
+    "places/slm-p0007.md": {
+      "sha256": "e0ab3ca41a7013544c620d49bcbda72341dad52077f263111c550b3ea0d00f9b",
+      "bytes": 2294
+    },
+    "places/slm-p0008.md": {
+      "sha256": "d8e9940722b0cc262fb17461f5aaf2a29e9d288cd33bb648f1f3ff43f8978c0f",
+      "bytes": 2231
+    },
+    "places/slm-p0009.md": {
+      "sha256": "9e9625802184e8cb04c1226d0ca2fc81eccd79704490ee3bb7d6b71f8e4c8718",
+      "bytes": 2245
+    },
+    "places/slm-p0010.md": {
+      "sha256": "0a522bcb90803c084297505722a03771bdbb23623cf34d016ebb766185243f61",
+      "bytes": 1731
+    },
+    "places/slm-p0011.md": {
+      "sha256": "5af0899037c50a357abb0c50f6496cb95741efb1d19660ffdcb161a9a4e52437",
+      "bytes": 2449
+    },
+    "places/slm-p0012.md": {
+      "sha256": "215e8912f335f934dd1cf83615b2f117c1858379de11f01bf44e490e51a0497c",
+      "bytes": 2365
+    },
+    "places/slm-p0013.md": {
+      "sha256": "8f392afc249255f4183a7efc0b1d67706e8bacdc97a19dcdd7c224ee78981d14",
+      "bytes": 2292
+    },
+    "places/slm-p0014.md": {
+      "sha256": "b2c2a8180e946b369cb48ecea76500b847500474dfbbe7aa39ea6fbd5bd11035",
+      "bytes": 2529
+    },
+    "places/slm-p0015.md": {
+      "sha256": "05f35800e2f2711ffe3eb25efa7ae42244816884c06592a73e5a14195854a5fa",
+      "bytes": 2137
     }
   }
 }

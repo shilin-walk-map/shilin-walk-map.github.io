@@ -2,7 +2,7 @@ import fs from 'node:fs/promises';
 import vm from 'node:vm';
 const root=new URL('../',import.meta.url),read=async f=>fs.readFile(new URL(f,root),'utf8');
 const [places,sources,policy,editions]=await Promise.all(['places','sources','policy','editions'].map(async n=>JSON.parse(await read('catalog/'+n+'.json'))));
-const date=policy.releaseDate,version='business-'+date.replaceAll('-',''),foods=places.filter(p=>p.entityType==='food_vendor');
+const date=policy.releaseDate,version='discovery-'+date.replaceAll('-',''),foods=places.filter(p=>p.entityType==='food_vendor');
 const used=new Set(foods.flatMap(p=>['openingHours','regularClosures','prices','paymentMethods'].flatMap(k=>p[k].sourceRefs)));
 const payload={checkedOn:date,places:Object.fromEntries(foods.map(p=>[p.legacy.key,{id:p.id,researchCheckedOn:p.researchCheckedOn,...Object.fromEntries(['openingHours','regularClosures','prices','paymentMethods'].map(k=>[k,p[k]]))}])),sources:Object.fromEntries(sources.filter(s=>used.has(s.id)).map(s=>[s.id,s]))};
 const serial=v=>JSON.stringify(v).replaceAll('<','\\u003c');

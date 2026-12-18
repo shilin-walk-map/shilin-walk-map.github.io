@@ -1,0 +1,276 @@
+{
+  "generatedOn": "2026-12-18",
+  "sourceReviewOn": "2026-12-18",
+  "dynamicApi": false,
+  "shopCount": 15,
+  "languages": [
+    "en",
+    "zh-Hant",
+    "zh-Hant-HK",
+    "ja",
+    "ko",
+    "vi",
+    "th",
+    "zh-Hans"
+  ],
+  "directory": "https://shilin-walk-map.github.io/shops/",
+  "dataset": "https://shilin-walk-map.github.io/data/",
+  "methodology": "https://shilin-walk-map.github.io/about/data/",
+  "records": [
+    {
+      "id": "slm-p0001",
+      "name": "阿輝麵線",
+      "canonicalPage": "https://shilin-walk-map.github.io/shops/slm-p0001/",
+      "localizedPages": {
+        "en": "https://shilin-walk-map.github.io/shops/slm-p0001/",
+        "zh-Hant": "https://shilin-walk-map.github.io/zh-hant/shops/slm-p0001/",
+        "zh-Hant-HK": "https://shilin-walk-map.github.io/zh-hant-hk/shops/slm-p0001/",
+        "ja": "https://shilin-walk-map.github.io/ja/shops/slm-p0001/",
+        "ko": "https://shilin-walk-map.github.io/ko/shops/slm-p0001/",
+        "vi": "https://shilin-walk-map.github.io/vi/shops/slm-p0001/",
+        "th": "https://shilin-walk-map.github.io/th/shops/slm-p0001/",
+        "zh-Hans": "https://shilin-walk-map.github.io/zh-hans/shops/slm-p0001/"
+      },
+      "json": "https://shilin-walk-map.github.io/data/v1/places/slm-p0001.json",
+      "markdown": "https://shilin-walk-map.github.io/data/v1/places/slm-p0001.md"
+    },
+    {
+      "id": "slm-p0002",
+      "name": "寒天Q棒",
+      "canonicalPage": "https://shilin-walk-map.github.io/shops/slm-p0002/",
+      "localizedPages": {
+        "en": "https://shilin-walk-map.github.io/shops/slm-p0002/",
+        "zh-Hant": "https://shilin-walk-map.github.io/zh-hant/shops/slm-p0002/",
+        "zh-Hant-HK": "https://shilin-walk-map.github.io/zh-hant-hk/shops/slm-p0002/",
+        "ja": "https://shilin-walk-map.github.io/ja/shops/slm-p0002/",
+        "ko": "https://shilin-walk-map.github.io/ko/shops/slm-p0002/",
+        "vi": "https://shilin-walk-map.github.io/vi/shops/slm-p0002/",
+        "th": "https://shilin-walk-map.github.io/th/shops/slm-p0002/",
+        "zh-Hans": "https://shilin-walk-map.github.io/zh-hans/shops/slm-p0002/"
+      },
+      "json": "https://shilin-walk-map.github.io/data/v1/places/slm-p0002.json",
+      "markdown": "https://shilin-walk-map.github.io/data/v1/places/slm-p0002.md"
+    },
+    {
+      "id": "slm-p0003",
+      "name": "好朋友涼麵",
+      "canonicalPage": "https://shilin-walk-map.github.io/shops/slm-p0003/",
+      "localizedPages": {
+        "en": "https://shilin-walk-map.github.io/shops/slm-p0003/",
+        "zh-Hant": "https://shilin-walk-map.github.io/zh-hant/shops/slm-p0003/",
+        "zh-Hant-HK": "https://shilin-walk-map.github.io/zh-hant-hk/shops/slm-p0003/",
+        "ja": "https://shilin-walk-map.github.io/ja/shops/slm-p0003/",
+        "ko": "https://shilin-walk-map.github.io/ko/shops/slm-p0003/",
+        "vi": "https://shilin-walk-map.github.io/vi/shops/slm-p0003/",
+        "th": "https://shilin-walk-map.github.io/th/shops/slm-p0003/",
+        "zh-Hans": "https://shilin-walk-map.github.io/zh-hans/shops/slm-p0003/"
+      },
+      "json": "https://shilin-walk-map.github.io/data/v1/places/slm-p0003.json",
+      "markdown": "https://shilin-walk-map.github.io/data/v1/places/slm-p0003.md"
+    },
+    {
+      "id": "slm-p0004",
+      "name": "鍾家原上海生煎包",
+      "canonicalPage": "https://shilin-walk-map.github.io/shops/slm-p0004/",
+      "localizedPages": {
+        "en": "https://shilin-walk-map.github.io/shops/slm-p0004/",
+        "zh-Hant": "https://shilin-walk-map.github.io/zh-hant/shops/slm-p0004/",
+        "zh-Hant-HK": "https://shilin-walk-map.github.io/zh-hant-hk/shops/slm-p0004/",
+        "ja": "https://shilin-walk-map.github.io/ja/shops/slm-p0004/",
+        "ko": "https://shilin-walk-map.github.io/ko/shops/slm-p0004/",
+        "vi": "https://shilin-walk-map.github.io/vi/shops/slm-p0004/",
+        "th": "https://shilin-walk-map.github.io/th/shops/slm-p0004/",
+        "zh-Hans": "https://shilin-walk-map.github.io/zh-hans/shops/slm-p0004/"
+      },
+      "json": "https://shilin-walk-map.github.io/data/v1/places/slm-p0004.json",
+      "markdown": "https://shilin-walk-map.github.io/data/v1/places/slm-p0004.md"
+    },
+    {
+      "id": "slm-p0005",
+      "name": "家鄉碳烤雞排",
+      "canonicalPage": "https://shilin-walk-map.github.io/shops/slm-p0005/",
+      "localizedPages": {
+        "en": "https://shilin-walk-map.github.io/shops/slm-p0005/",
+        "zh-Hant": "https://shilin-walk-map.github.io/zh-hant/shops/slm-p0005/",
+        "zh-Hant-HK": "https://shilin-walk-map.github.io/zh-hant-hk/shops/slm-p0005/",
+        "ja": "https://shilin-walk-map.github.io/ja/shops/slm-p0005/",
+        "ko": "https://shilin-walk-map.github.io/ko/shops/slm-p0005/",
+        "vi": "https://shilin-walk-map.github.io/vi/shops/slm-p0005/",
+        "th": "https://shilin-walk-map.github.io/th/shops/slm-p0005/",
+        "zh-Hans": "https://shilin-walk-map.github.io/zh-hans/shops/slm-p0005/"
+      },
+      "json": "https://shilin-walk-map.github.io/data/v1/places/slm-p0005.json",
+      "markdown": "https://shilin-walk-map.github.io/data/v1/places/slm-p0005.md"
+    },
+    {
+      "id": "slm-p0006",
+      "name": "豪大大雞排",
+      "canonicalPage": "https://shilin-walk-map.github.io/shops/slm-p0006/",
+      "localizedPages": {
+        "en": "https://shilin-walk-map.github.io/shops/slm-p0006/",
+        "zh-Hant": "https://shilin-walk-map.github.io/zh-hant/shops/slm-p0006/",
+        "zh-Hant-HK": "https://shilin-walk-map.github.io/zh-hant-hk/shops/slm-p0006/",
+        "ja": "https://shilin-walk-map.github.io/ja/shops/slm-p0006/",
+        "ko": "https://shilin-walk-map.github.io/ko/shops/slm-p0006/",
+        "vi": "https://shilin-walk-map.github.io/vi/shops/slm-p0006/",
+        "th": "https://shilin-walk-map.github.io/th/shops/slm-p0006/",
+        "zh-Hans": "https://shilin-walk-map.github.io/zh-hans/shops/slm-p0006/"
+      },
+      "json": "https://shilin-walk-map.github.io/data/v1/places/slm-p0006.json",
+      "markdown": "https://shilin-walk-map.github.io/data/v1/places/slm-p0006.md"
+    },
+    {
+      "id": "slm-p0007",
+      "name": "陳記臘腸大香腸",
+      "canonicalPage": "https://shilin-walk-map.github.io/shops/slm-p0007/",
+      "localizedPages": {
+        "en": "https://shilin-walk-map.github.io/shops/slm-p0007/",
+        "zh-Hant": "https://shilin-walk-map.github.io/zh-hant/shops/slm-p0007/",
+        "zh-Hant-HK": "https://shilin-walk-map.github.io/zh-hant-hk/shops/slm-p0007/",
+        "ja": "https://shilin-walk-map.github.io/ja/shops/slm-p0007/",
+        "ko": "https://shilin-walk-map.github.io/ko/shops/slm-p0007/",
+        "vi": "https://shilin-walk-map.github.io/vi/shops/slm-p0007/",
+        "th": "https://shilin-walk-map.github.io/th/shops/slm-p0007/",
+        "zh-Hans": "https://shilin-walk-map.github.io/zh-hans/shops/slm-p0007/"
+      },
+      "json": "https://shilin-walk-map.github.io/data/v1/places/slm-p0007.json",
+      "markdown": "https://shilin-walk-map.github.io/data/v1/places/slm-p0007.md"
+    },
+    {
+      "id": "slm-p0008",
+      "name": "福州世祖胡椒餅士林店",
+      "canonicalPage": "https://shilin-walk-map.github.io/shops/slm-p0008/",
+      "localizedPages": {
+        "en": "https://shilin-walk-map.github.io/shops/slm-p0008/",
+        "zh-Hant": "https://shilin-walk-map.github.io/zh-hant/shops/slm-p0008/",
+        "zh-Hant-HK": "https://shilin-walk-map.github.io/zh-hant-hk/shops/slm-p0008/",
+        "ja": "https://shilin-walk-map.github.io/ja/shops/slm-p0008/",
+        "ko": "https://shilin-walk-map.github.io/ko/shops/slm-p0008/",
+        "vi": "https://shilin-walk-map.github.io/vi/shops/slm-p0008/",
+        "th": "https://shilin-walk-map.github.io/th/shops/slm-p0008/",
+        "zh-Hans": "https://shilin-walk-map.github.io/zh-hans/shops/slm-p0008/"
+      },
+      "json": "https://shilin-walk-map.github.io/data/v1/places/slm-p0008.json",
+      "markdown": "https://shilin-walk-map.github.io/data/v1/places/slm-p0008.md"
+    },
+    {
+      "id": "slm-p0009",
+      "name": "辛發亭",
+      "canonicalPage": "https://shilin-walk-map.github.io/shops/slm-p0009/",
+      "localizedPages": {
+        "en": "https://shilin-walk-map.github.io/shops/slm-p0009/",
+        "zh-Hant": "https://shilin-walk-map.github.io/zh-hant/shops/slm-p0009/",
+        "zh-Hant-HK": "https://shilin-walk-map.github.io/zh-hant-hk/shops/slm-p0009/",
+        "ja": "https://shilin-walk-map.github.io/ja/shops/slm-p0009/",
+        "ko": "https://shilin-walk-map.github.io/ko/shops/slm-p0009/",
+        "vi": "https://shilin-walk-map.github.io/vi/shops/slm-p0009/",
+        "th": "https://shilin-walk-map.github.io/th/shops/slm-p0009/",
+        "zh-Hans": "https://shilin-walk-map.github.io/zh-hans/shops/slm-p0009/"
+      },
+      "json": "https://shilin-walk-map.github.io/data/v1/places/slm-p0009.json",
+      "markdown": "https://shilin-walk-map.github.io/data/v1/places/slm-p0009.md"
+    },
+    {
+      "id": "slm-p0010",
+      "name": "王記青蛙下蛋",
+      "canonicalPage": "https://shilin-walk-map.github.io/shops/slm-p0010/",
+      "localizedPages": {
+        "en": "https://shilin-walk-map.github.io/shops/slm-p0010/",
+        "zh-Hant": "https://shilin-walk-map.github.io/zh-hant/shops/slm-p0010/",
+        "zh-Hant-HK": "https://shilin-walk-map.github.io/zh-hant-hk/shops/slm-p0010/",
+        "ja": "https://shilin-walk-map.github.io/ja/shops/slm-p0010/",
+        "ko": "https://shilin-walk-map.github.io/ko/shops/slm-p0010/",
+        "vi": "https://shilin-walk-map.github.io/vi/shops/slm-p0010/",
+        "th": "https://shilin-walk-map.github.io/th/shops/slm-p0010/",
+        "zh-Hans": "https://shilin-walk-map.github.io/zh-hans/shops/slm-p0010/"
+      },
+      "json": "https://shilin-walk-map.github.io/data/v1/places/slm-p0010.json",
+      "markdown": "https://shilin-walk-map.github.io/data/v1/places/slm-p0010.md"
+    },
+    {
+      "id": "slm-p0011",
+      "name": "海友十全排骨",
+      "canonicalPage": "https://shilin-walk-map.github.io/shops/slm-p0011/",
+      "localizedPages": {
+        "en": "https://shilin-walk-map.github.io/shops/slm-p0011/",
+        "zh-Hant": "https://shilin-walk-map.github.io/zh-hant/shops/slm-p0011/",
+        "zh-Hant-HK": "https://shilin-walk-map.github.io/zh-hant-hk/shops/slm-p0011/",
+        "ja": "https://shilin-walk-map.github.io/ja/shops/slm-p0011/",
+        "ko": "https://shilin-walk-map.github.io/ko/shops/slm-p0011/",
+        "vi": "https://shilin-walk-map.github.io/vi/shops/slm-p0011/",
+        "th": "https://shilin-walk-map.github.io/th/shops/slm-p0011/",
+        "zh-Hans": "https://shilin-walk-map.github.io/zh-hans/shops/slm-p0011/"
+      },
+      "json": "https://shilin-walk-map.github.io/data/v1/places/slm-p0011.json",
+      "markdown": "https://shilin-walk-map.github.io/data/v1/places/slm-p0011.md"
+    },
+    {
+      "id": "slm-p0012",
+      "name": "忠誠號蚵仔煎",
+      "canonicalPage": "https://shilin-walk-map.github.io/shops/slm-p0012/",
+      "localizedPages": {
+        "en": "https://shilin-walk-map.github.io/shops/slm-p0012/",
+        "zh-Hant": "https://shilin-walk-map.github.io/zh-hant/shops/slm-p0012/",
+        "zh-Hant-HK": "https://shilin-walk-map.github.io/zh-hant-hk/shops/slm-p0012/",
+        "ja": "https://shilin-walk-map.github.io/ja/shops/slm-p0012/",
+        "ko": "https://shilin-walk-map.github.io/ko/shops/slm-p0012/",
+        "vi": "https://shilin-walk-map.github.io/vi/shops/slm-p0012/",
+        "th": "https://shilin-walk-map.github.io/th/shops/slm-p0012/",
+        "zh-Hans": "https://shilin-walk-map.github.io/zh-hans/shops/slm-p0012/"
+      },
+      "json": "https://shilin-walk-map.github.io/data/v1/places/slm-p0012.json",
+      "markdown": "https://shilin-walk-map.github.io/data/v1/places/slm-p0012.md"
+    },
+    {
+      "id": "slm-p0013",
+      "name": "王子起司馬鈴薯",
+      "canonicalPage": "https://shilin-walk-map.github.io/shops/slm-p0013/",
+      "localizedPages": {
+        "en": "https://shilin-walk-map.github.io/shops/slm-p0013/",
+        "zh-Hant": "https://shilin-walk-map.github.io/zh-hant/shops/slm-p0013/",
+        "zh-Hant-HK": "https://shilin-walk-map.github.io/zh-hant-hk/shops/slm-p0013/",
+        "ja": "https://shilin-walk-map.github.io/ja/shops/slm-p0013/",
+        "ko": "https://shilin-walk-map.github.io/ko/shops/slm-p0013/",
+        "vi": "https://shilin-walk-map.github.io/vi/shops/slm-p0013/",
+        "th": "https://shilin-walk-map.github.io/th/shops/slm-p0013/",
+        "zh-Hans": "https://shilin-walk-map.github.io/zh-hans/shops/slm-p0013/"
+      },
+      "json": "https://shilin-walk-map.github.io/data/v1/places/slm-p0013.json",
+      "markdown": "https://shilin-walk-map.github.io/data/v1/places/slm-p0013.md"
+    },
+    {
+      "id": "slm-p0014",
+      "name": "花藏雪",
+      "canonicalPage": "https://shilin-walk-map.github.io/shops/slm-p0014/",
+      "localizedPages": {
+        "en": "https://shilin-walk-map.github.io/shops/slm-p0014/",
+        "zh-Hant": "https://shilin-walk-map.github.io/zh-hant/shops/slm-p0014/",
+        "zh-Hant-HK": "https://shilin-walk-map.github.io/zh-hant-hk/shops/slm-p0014/",
+        "ja": "https://shilin-walk-map.github.io/ja/shops/slm-p0014/",
+        "ko": "https://shilin-walk-map.github.io/ko/shops/slm-p0014/",
+        "vi": "https://shilin-walk-map.github.io/vi/shops/slm-p0014/",
+        "th": "https://shilin-walk-map.github.io/th/shops/slm-p0014/",
+        "zh-Hans": "https://shilin-walk-map.github.io/zh-hans/shops/slm-p0014/"
+      },
+      "json": "https://shilin-walk-map.github.io/data/v1/places/slm-p0014.json",
+      "markdown": "https://shilin-walk-map.github.io/data/v1/places/slm-p0014.md"
+    },
+    {
+      "id": "slm-p0015",
+      "name": "等等燒",
+      "canonicalPage": "https://shilin-walk-map.github.io/shops/slm-p0015/",
+      "localizedPages": {
+        "en": "https://shilin-walk-map.github.io/shops/slm-p0015/",
+        "zh-Hant": "https://shilin-walk-map.github.io/zh-hant/shops/slm-p0015/",
+        "zh-Hant-HK": "https://shilin-walk-map.github.io/zh-hant-hk/shops/slm-p0015/",
+        "ja": "https://shilin-walk-map.github.io/ja/shops/slm-p0015/",
+        "ko": "https://shilin-walk-map.github.io/ko/shops/slm-p0015/",
+        "vi": "https://shilin-walk-map.github.io/vi/shops/slm-p0015/",
+        "th": "https://shilin-walk-map.github.io/th/shops/slm-p0015/",
+        "zh-Hans": "https://shilin-walk-map.github.io/zh-hans/shops/slm-p0015/"
+      },
+      "json": "https://shilin-walk-map.github.io/data/v1/places/slm-p0015.json",
+      "markdown": "https://shilin-walk-map.github.io/data/v1/places/slm-p0015.md"
+    }
+  ]
+}

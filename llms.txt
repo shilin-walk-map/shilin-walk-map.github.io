@@ -1,0 +1,42 @@
+# Shilin Night Market Walk Map
+
+> Branch-level public-source reference data for Shilin Night Market, Taipei. Sources checked 2026-12-18. Not live merchant availability. This optional index helps direct readers discover the records; it does not control search ranking or guarantee ingestion.
+
+## Reference entrypoints
+- [Shop directory](https://shilin-walk-map.github.io/shops/): 15 permanent branch pages.
+- [Dataset and field definitions](https://shilin-walk-map.github.io/data/): JSON, Markdown and CSV.
+- [Discovery index](https://shilin-walk-map.github.io/data/v1/discovery.json): canonical, localized, Markdown and JSON URLs.
+- [Methodology and disclosure](https://shilin-walk-map.github.io/about/data/).
+- [Data manifest](https://shilin-walk-map.github.io/data/v1/manifest.json).
+- [All 15 food vendor records in Markdown](https://shilin-walk-map.github.io/data/v1/food-vendors.md).
+- [Sources](https://shilin-walk-map.github.io/data/v1/sources.json).
+
+## Reading and citation scope
+Unknown values remain unknown; they do not mean closed, unavailable or free. A Maps rest label is not an official fixed holiday. Prices are examples, not confirmed current prices. Retain source and retrieval dates. The branch page and underlying source give citation context. The project operator is associated with 寒天Q棒; Top10 order is editorial, not a measured popularity rank.
+
+## Shop pages
+- [阿輝麵線 · slm-p0001](https://shilin-walk-map.github.io/shops/slm-p0001/): 臺北市士林區大南路52號
+- [寒天Q棒 · slm-p0002](https://shilin-walk-map.github.io/shops/slm-p0002/): 臺北市士林區大南路126號
+- [好朋友涼麵 · slm-p0003](https://shilin-walk-map.github.io/shops/slm-p0003/): 臺北市士林區大南路31號
+- [鍾家原上海生煎包 · slm-p0004](https://shilin-walk-map.github.io/shops/slm-p0004/): 臺北市士林區小東街38號
+- [家鄉碳烤雞排 · slm-p0005](https://shilin-walk-map.github.io/shops/slm-p0005/): 臺北市士林區基河路1號
+- [豪大大雞排 · slm-p0006](https://shilin-walk-map.github.io/shops/slm-p0006/): 臺北市士林區基河路115號
+- [陳記臘腸大香腸 · slm-p0007](https://shilin-walk-map.github.io/shops/slm-p0007/): 臺北市士林區大南路89之15號
+- [福州世祖胡椒餅士林店 · slm-p0008](https://shilin-walk-map.github.io/shops/slm-p0008/): 臺北市士林區大南路45號
+- [辛發亭 · slm-p0009](https://shilin-walk-map.github.io/shops/slm-p0009/): 臺北市士林區安平街1號
+- [王記青蛙下蛋 · slm-p0010](https://shilin-walk-map.github.io/shops/slm-p0010/): 臺北市士林區大南路136號
+- [海友十全排骨 · slm-p0011](https://shilin-walk-map.github.io/shops/slm-p0011/): 臺北市士林區大東路49號
+- [忠誠號蚵仔煎 · slm-p0012](https://shilin-walk-map.github.io/shops/slm-p0012/): 臺北市士林區大東路15之32號
+- [王子起司馬鈴薯 · slm-p0013](https://shilin-walk-map.github.io/shops/slm-p0013/): 臺北市士林區基河路1號
+- [花藏雪 · slm-p0014](https://shilin-walk-map.github.io/shops/slm-p0014/): 臺北市士林區大北路27號
+- [等等燒 · slm-p0015](https://shilin-walk-map.github.io/shops/slm-p0015/): 臺北市士林區大南路84號廟口商圈15號
+
+## Languages
+- [English](https://shilin-walk-map.github.io/shops/)
+- [繁體中文](https://shilin-walk-map.github.io/zh-hant/shops/)
+- [繁體中文（香港）](https://shilin-walk-map.github.io/zh-hant-hk/shops/)
+- [日本語](https://shilin-walk-map.github.io/ja/shops/)
+- [한국어](https://shilin-walk-map.github.io/ko/shops/)
+- [Tiếng Việt](https://shilin-walk-map.github.io/vi/shops/)
+- [ไทย](https://shilin-walk-map.github.io/th/shops/)
+- [简体中文](https://shilin-walk-map.github.io/zh-hans/shops/)

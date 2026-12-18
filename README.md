@@ -52,3 +52,21 @@ Generated files under `data/v1/` provide an aggregate, one JSON file per ID, edi
 Edit the catalog, not generated exports. Preserve old IDs and source notes. Each subsequent record edit must append a dated event to `catalog/changes.json`, with `changedFields`, source IDs, previous record hash and resulting record hash (SHA-256 of compact `JSON.stringify(record)`). The builder rejects a record whose latest event hash does not match, or whose history chain is broken. Import history starts on 2026-12-18; earlier changes are not reconstructed. Git review protects the append-only convention; the local file is not a tamper-proof audit log.
 
 Serve the checkout with a static server that supports `.mjs` as JavaScript and open `/data/` for the reference inspector. The utility inspector has `noindex`; localized guide facts are rendered in crawlable HTML. Proposed three-month and one-year milestones and review intervals are in `catalog/policy.json`. Review windows are editorial maintenance targets, not guarantees of current accuracy. Store contact, evidence capture, change review and a sustainable maintenance owner are prerequisites for real-time claims and a later dynamic API/MCP service.
+
+
+## Branch discovery and citation pages
+
+`/shops/` and seven localized directories link to 15 stable branch pages each. English regional map editions share the English branch pages. Canonical URLs and reciprocal hreflang links distinguish language versions; stable branch IDs, not ranks, identify shops. Individual pages contain source-linked reference values with explicit unknowns. Unknown fixed closures and unverified prices are not promoted to structured opening hours or offers.
+
+`/data/` is an indexable Dataset/DataCatalog landing page. The utility inspector is at `/data/explorer/` with noindex. Public JSON, per-branch Markdown, a combined Markdown reference and provenance CSV are linked from the data manifest. `/about/data/` explains methods, dates, corrections and the operator connection to 寒天Q棒. `llms.txt` is an optional link index, not a guaranteed ranking or ingestion mechanism.
+
+After editing catalog records, rebuild in this order:
+
+```sh
+node scripts/build-catalog.mjs
+node scripts/build-business-web.mjs
+node scripts/build-discovery.mjs
+node --test scripts/test-catalog.mjs
+```
+
+The discovery builder updates actual content-change dates in the sitemap, preserves map-image sitemap entries, adds crawlable links from existing pages, and writes manifest hashes for the additional text exports. It never treats a build date as a new fact verification. Source factual values and the PDFs are unchanged by discovery generation.
