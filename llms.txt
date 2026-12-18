@@ -52,3 +52,5 @@ Unknown values remain unknown; they do not mean closed, unavailable or free. A M
 - [简体中文 · visitor questions](https://shilin-walk-map.github.io/zh-hans/help/)
 - [Citation and sharing help](https://shilin-walk-map.github.io/reuse/)
 - [Evidence follow-up status](https://shilin-walk-map.github.io/data/review/)
+
+- [Visitor answer index](https://shilin-walk-map.github.io/data/answers/index.json): 40 editorial questions in eight languages, source context on each page.

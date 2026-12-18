@@ -67,6 +67,7 @@ node scripts/build-catalog.mjs
 node scripts/build-business-web.mjs
 node scripts/build-discovery.mjs
 node scripts/build-visitor-answers.mjs
+node scripts/build-self-service.mjs
 node scripts/build-analytics.mjs
 node --test scripts/test-catalog.mjs
 ```
@@ -93,3 +94,11 @@ Edit editorial translations in `scripts/visitor-answer-copy.mjs`. The visitor-an
 `/reuse/` provides stable map, answer, shop and PDF links with citation examples. It grants no new redistribution license for photos, logos, third-party text or the dataset. The operator connection to 寒天Q棒 and editorial nature of Top10 placement remain disclosed. Outreach drafts and private measurement observations are not included in this public repository.
 
 New answer visits use the consent-based `page_type=visitor_answer`; the sharing page uses `page_type=reuse`. Existing AI referral, navigation and PDF events remain available. Compare equal complete reporting periods and keep platform citations, search impressions and click-through events separate; unavailable results are unknown, not zero. There is no new automated recurring reporting task.
+
+## Self-service improvements (2026-12-19)
+
+The visitor questions now include source-listed price examples in eight languages. Hours and price tables are generated from the existing catalog with original source-read, observation and effective dates. Nothing is promoted to current verified pricing or open-now information. `scripts/self-service-copy.mjs` contains editorial labels; Chinese shop and menu identities are retained.
+
+Run `node scripts/audit-public-sources.mjs` when you want an anonymous HTTP availability check of currently cited food-vendor sources. It updates `data/review/source-health.json` only, not any merchant fact. HTTP success does not validate content; 404/403 does not establish a business closure. No login or private credentials are used. The most recent completed check should exist before running the self-service builder; do not relabel an old check as new by rebuilding pages.
+
+Run `scripts/build-self-service.mjs` after the visitor-answer builder and before analytics instrumentation. This adds responsive reference tables, public canonical-link copying, user-initiated native sharing, social image metadata, the machine-readable `/data/answers/index.json`, and source-health presentation. Source read dates are not changed. Social preview images reuse the existing corresponding map images; no PDF contents or third-party media license changes are made. Native sharing requires the visitor's own click and destination choice; no outreach messages are automatically sent.

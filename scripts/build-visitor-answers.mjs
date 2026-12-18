@@ -2,6 +2,8 @@ import fs from 'node:fs/promises';
 import {createHash} from 'node:crypto';
 import {languages,copy,directoryPath,shopPath,languageForMarket} from './discovery-copy.mjs';
 import {answers} from './visitor-answer-copy.mjs';
+import {extendAnswers} from './self-service-copy.mjs';
+extendAnswers(answers);
 const root=new URL('../',import.meta.url),base='https://shilin-walk-map.github.io/',date='2026-12-18';
 const read=p=>fs.readFile(new URL(p,root),'utf8'),json=async p=>JSON.parse(await read(p));
 const write=async(p,s)=>{const u=new URL(p,root);await fs.mkdir(new URL('./',u),{recursive:true});await fs.writeFile(u,s);};

@@ -1,0 +1,427 @@
+{
+  "generatedAt": "2026-12-18T17:07:26.509Z",
+  "availabilityOnly": true,
+  "factualAssertionsReverified": false,
+  "merchantContactsConducted": 0,
+  "scope": "Anonymous HTTP availability checks of sources used by the food-vendor facts and official visitor references. A successful HTTP response does not validate the contents or establish current shop information. Errors do not establish that a shop is closed.",
+  "summary": {
+    "http_success": 28,
+    "not_found": 1,
+    "restricted": 1
+  },
+  "results": [
+    {
+      "url": "https://andyventure.com/taiwan-shilin-night-market/",
+      "sourceIds": [
+        "src-web-20261218-home-andy"
+      ],
+      "placeIds": [
+        "slm-p0005",
+        "slm-p0009"
+      ],
+      "checkedAt": "2026-12-18T17:07:24.137Z",
+      "httpStatus": 200,
+      "accessState": "http_success",
+      "finalHost": "andyventure.com",
+      "contentVerified": false
+    },
+    {
+      "url": "https://baliman.tw/blog/post/hot-star-menu",
+      "sourceIds": [
+        "src-web-20261218-hot-baliman"
+      ],
+      "placeIds": [
+        "slm-p0006"
+      ],
+      "checkedAt": "2026-12-18T17:07:24.868Z",
+      "httpStatus": 200,
+      "accessState": "http_success",
+      "finalHost": "baliman.tw",
+      "contentVerified": false
+    },
+    {
+      "url": "https://clairetila.com/haiyou/",
+      "sourceIds": [
+        "src-web-20261218-hai-claire"
+      ],
+      "placeIds": [
+        "slm-p0011"
+      ],
+      "checkedAt": "2026-12-18T17:07:25.307Z",
+      "httpStatus": 200,
+      "accessState": "http_success",
+      "finalHost": "clairetila.com",
+      "contentVerified": false
+    },
+    {
+      "url": "https://girlsplan.com/zoushiba/",
+      "sourceIds": [
+        "src-web-20261218-zhong-girls"
+      ],
+      "placeIds": [
+        "slm-p0004"
+      ],
+      "checkedAt": "2026-12-18T17:07:23.973Z",
+      "httpStatus": 200,
+      "accessState": "http_success",
+      "finalHost": "girlsplan.com",
+      "contentVerified": false
+    },
+    {
+      "url": "https://github.com/QQbar2013/web/blob/main/menu/SL.jpg?raw=true",
+      "sourceIds": [
+        "src-maps-20261218-agar-official-menu"
+      ],
+      "placeIds": [
+        "slm-p0002"
+      ],
+      "checkedAt": "2026-12-18T17:07:23.523Z",
+      "httpStatus": 200,
+      "accessState": "http_success",
+      "finalHost": "raw.githubusercontent.com",
+      "contentVerified": false
+    },
+    {
+      "url": "https://kkmurmur.com/zhong-jia-yuan-sheng-jian-bao/",
+      "sourceIds": [
+        "src-web-20261218-zhong-k"
+      ],
+      "placeIds": [
+        "slm-p0004"
+      ],
+      "checkedAt": "2026-12-18T17:07:23.989Z",
+      "httpStatus": 200,
+      "accessState": "http_success",
+      "finalHost": "kkmurmur.com",
+      "contentVerified": false
+    },
+    {
+      "url": "https://lupanda.tw/najambajoaper/",
+      "sourceIds": [
+        "src-web-20261218-home-lupanda"
+      ],
+      "placeIds": [
+        "slm-p0005"
+      ],
+      "checkedAt": "2026-12-18T17:07:24.555Z",
+      "httpStatus": 404,
+      "accessState": "not_found",
+      "finalHost": "lupanda.tw",
+      "contentVerified": false
+    },
+    {
+      "url": "https://supertaste.tvbs.com.tw/hot/337547",
+      "sourceIds": [
+        "src-web-20261218-good-tvbs"
+      ],
+      "placeIds": [
+        "slm-p0003"
+      ],
+      "checkedAt": "2026-12-18T17:07:23.623Z",
+      "httpStatus": 200,
+      "accessState": "http_success",
+      "finalHost": "supertaste.tvbs.com.tw",
+      "contentVerified": false
+    },
+    {
+      "url": "https://tenjo.tw/prince-cheese/",
+      "sourceIds": [
+        "src-web-20261218-prince-tenjo"
+      ],
+      "placeIds": [
+        "slm-p0013"
+      ],
+      "checkedAt": "2026-12-18T17:07:25.790Z",
+      "httpStatus": 200,
+      "accessState": "http_success",
+      "finalHost": "tenjo.tw",
+      "contentVerified": false
+    },
+    {
+      "url": "https://wanteatfood.com/16728",
+      "sourceIds": [
+        "src-web-20261218-loyal-afu"
+      ],
+      "placeIds": [
+        "slm-p0012"
+      ],
+      "checkedAt": "2026-12-18T17:07:25.472Z",
+      "httpStatus": 200,
+      "accessState": "http_success",
+      "finalHost": "wanteatfood.com",
+      "contentVerified": false
+    },
+    {
+      "url": "https://web.metro.taipei/pages2026/WebRouteMap",
+      "sourceIds": [],
+      "placeIds": [],
+      "checkedAt": "2026-12-18T17:07:25.941Z",
+      "httpStatus": 200,
+      "accessState": "http_success",
+      "finalHost": "web.metro.taipei",
+      "contentVerified": false
+    },
+    {
+      "url": "https://web.metro.taipei/pages2026/WebStation/057/1",
+      "sourceIds": [],
+      "placeIds": [],
+      "checkedAt": "2026-12-18T17:07:25.876Z",
+      "httpStatus": 200,
+      "accessState": "http_success",
+      "finalHost": "web.metro.taipei",
+      "contentVerified": false
+    },
+    {
+      "url": "https://whitneyblog.com/good-friend-cold-noodles/",
+      "sourceIds": [
+        "src-web-20261218-good-whitney"
+      ],
+      "placeIds": [
+        "slm-p0003"
+      ],
+      "checkedAt": "2026-12-18T17:07:23.542Z",
+      "httpStatus": 200,
+      "accessState": "http_success",
+      "finalHost": "whitneyblog.com",
+      "contentVerified": false
+    },
+    {
+      "url": "https://www.findglocal.com/TW/Taipei/1791655061151065/花藏雪-手作雪氷-甘味处",
+      "sourceIds": [
+        "src-web-20261218-flower-mirror"
+      ],
+      "placeIds": [
+        "slm-p0014"
+      ],
+      "checkedAt": "2026-12-18T17:07:25.831Z",
+      "httpStatus": 403,
+      "accessState": "restricted",
+      "finalHost": "www.findglocal.com",
+      "contentVerified": false
+    },
+    {
+      "url": "https://www.google.com/maps/place/?q=place_id:ChIJ7eHIpLquQjQRA7-Zdc5fy7w",
+      "sourceIds": [
+        "src-maps-20261218-slm-p0001"
+      ],
+      "placeIds": [
+        "slm-p0001"
+      ],
+      "checkedAt": "2026-12-18T17:07:23.379Z",
+      "httpStatus": 200,
+      "accessState": "http_success",
+      "finalHost": "www.google.com",
+      "contentVerified": false
+    },
+    {
+      "url": "https://www.google.com/maps/place/?q=place_id:ChIJRWVo-K-uQjQR7BzO1JBMPKI",
+      "sourceIds": [
+        "src-maps-20261218-slm-p0013"
+      ],
+      "placeIds": [
+        "slm-p0013"
+      ],
+      "checkedAt": "2026-12-18T17:07:25.686Z",
+      "httpStatus": 200,
+      "accessState": "http_success",
+      "finalHost": "www.google.com",
+      "contentVerified": false
+    },
+    {
+      "url": "https://www.google.com/maps/place/?q=place_id:ChIJt7Z7iLquQjQRNTa4Q9T43IE",
+      "sourceIds": [
+        "src-maps-20261218-slm-p0010"
+      ],
+      "placeIds": [
+        "slm-p0010"
+      ],
+      "checkedAt": "2026-12-18T17:07:25.217Z",
+      "httpStatus": 200,
+      "accessState": "http_success",
+      "finalHost": "www.google.com",
+      "contentVerified": false
+    },
+    {
+      "url": "https://www.google.com/maps/place/士林廟口老店阿輝麵線/@25.0894006,121.5248216,3a,75y,90t/data=!3m8!1e2!3m6!1sCIABIhDfusn4jToMuslTcSmvuZ8u!2e10!3e12!4m6!3m5!1s0x3442aebaa4c8e1ed:0xbccb5fce7599bf03!8m2!3d25.0894006!4d121.5248216!16s%2Fg%2F1tplm_zf",
+      "sourceIds": [
+        "src-maps-20261218-ahui-menu-photo"
+      ],
+      "placeIds": [
+        "slm-p0001"
+      ],
+      "checkedAt": "2026-12-18T17:07:23.420Z",
+      "httpStatus": 200,
+      "accessState": "http_success",
+      "finalHost": "www.google.com",
+      "contentVerified": false
+    },
+    {
+      "url": "https://www.google.com/maps/place/陳記臘腸大香腸/@25.0882579,121.5240562,17z/data=!4m6!3m5!1s0x3442aeb072bd76a3:0xfa2ce9bfe10d4bc2!8m2!3d25.0882579!4d121.5240562!16s%2Fg%2F11dfv58t1w",
+      "sourceIds": [
+        "src-maps-20261218-slm-p0007"
+      ],
+      "placeIds": [
+        "slm-p0007"
+      ],
+      "checkedAt": "2026-12-18T17:07:25.020Z",
+      "httpStatus": 200,
+      "accessState": "http_success",
+      "finalHost": "www.google.com",
+      "contentVerified": false
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=%E5%A5%BD%E6%9C%8B%E5%8F%8B%E6%B6%BC%E9%BA%B5%20%E5%A4%A7%E5%8D%97%E8%B7%AF31%E8%99%9F",
+      "sourceIds": [
+        "src-maps-20261218-slm-p0003"
+      ],
+      "placeIds": [
+        "slm-p0003"
+      ],
+      "checkedAt": "2026-12-18T17:07:23.528Z",
+      "httpStatus": 200,
+      "accessState": "http_success",
+      "finalHost": "www.google.com",
+      "contentVerified": false
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=%E5%AE%B6%E9%84%89%E7%A2%B3%E7%83%A4%E9%9B%9E%E6%8E%92%20%E5%9F%BA%E6%B2%B3%E8%B7%AF1%E8%99%9F",
+      "sourceIds": [
+        "src-maps-20261218-slm-p0005"
+      ],
+      "placeIds": [
+        "slm-p0005"
+      ],
+      "checkedAt": "2026-12-18T17:07:24.045Z",
+      "httpStatus": 200,
+      "accessState": "http_success",
+      "finalHost": "www.google.com",
+      "contentVerified": false
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=%E5%AF%92%E5%A4%A9Q%E6%A3%92%20%E5%A4%A7%E5%8D%97%E8%B7%AF126%E8%99%9F",
+      "sourceIds": [
+        "src-maps-20261218-slm-p0002"
+      ],
+      "placeIds": [
+        "slm-p0002"
+      ],
+      "checkedAt": "2026-12-18T17:07:23.421Z",
+      "httpStatus": 200,
+      "accessState": "http_success",
+      "finalHost": "www.google.com",
+      "contentVerified": false
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=%E5%BF%A0%E8%AA%A0%E8%99%9F%E8%9A%B5%E4%BB%94%E7%85%8E%20%E5%A4%A7%E6%9D%B1%E8%B7%AF15%E4%B9%8B32%E8%99%9F",
+      "sourceIds": [
+        "src-maps-20261218-slm-p0012"
+      ],
+      "placeIds": [
+        "slm-p0012"
+      ],
+      "checkedAt": "2026-12-18T17:07:25.387Z",
+      "httpStatus": 200,
+      "accessState": "http_success",
+      "finalHost": "www.google.com",
+      "contentVerified": false
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=%E6%B5%B7%E5%8F%8B%E5%8D%81%E5%85%A8%E6%8E%92%E9%AA%A8%20%E5%A4%A7%E6%9D%B1%E8%B7%AF49%E8%99%9F",
+      "sourceIds": [
+        "src-maps-20261218-slm-p0011"
+      ],
+      "placeIds": [
+        "slm-p0011"
+      ],
+      "checkedAt": "2026-12-18T17:07:25.306Z",
+      "httpStatus": 200,
+      "accessState": "http_success",
+      "finalHost": "www.google.com",
+      "contentVerified": false
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=%E7%A6%8F%E5%B7%9E%E4%B8%96%E7%A5%96%E8%83%A1%E6%A4%92%E9%A4%85%E5%A3%AB%E6%9E%97%E5%BA%97%20%E5%A4%A7%E5%8D%97%E8%B7%AF45%E8%99%9F",
+      "sourceIds": [
+        "src-maps-20261218-slm-p0008"
+      ],
+      "placeIds": [
+        "slm-p0008"
+      ],
+      "checkedAt": "2026-12-18T17:07:25.110Z",
+      "httpStatus": 200,
+      "accessState": "http_success",
+      "finalHost": "www.google.com",
+      "contentVerified": false
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=%E7%AD%89%E7%AD%89%E7%87%92%20%E5%A4%A7%E5%8D%97%E8%B7%AF84%E8%99%9F",
+      "sourceIds": [
+        "src-maps-20261218-slm-p0015"
+      ],
+      "placeIds": [
+        "slm-p0015"
+      ],
+      "checkedAt": "2026-12-18T17:07:25.875Z",
+      "httpStatus": 200,
+      "accessState": "http_success",
+      "finalHost": "www.google.com",
+      "contentVerified": false
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=%E8%8A%B1%E8%97%8F%E9%9B%AA%20%E5%A4%A7%E5%8C%97%E8%B7%AF27%E8%99%9F",
+      "sourceIds": [
+        "src-maps-20261218-slm-p0014"
+      ],
+      "placeIds": [
+        "slm-p0014"
+      ],
+      "checkedAt": "2026-12-18T17:07:25.792Z",
+      "httpStatus": 200,
+      "accessState": "http_success",
+      "finalHost": "www.google.com",
+      "contentVerified": false
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=%E8%B1%AA%E5%A4%A7%E5%A4%A7%E9%9B%9E%E6%8E%92%20%E5%9F%BA%E6%B2%B3%E8%B7%AF115%E8%99%9F",
+      "sourceIds": [
+        "src-maps-20261218-slm-p0006"
+      ],
+      "placeIds": [
+        "slm-p0006"
+      ],
+      "checkedAt": "2026-12-18T17:07:24.777Z",
+      "httpStatus": 200,
+      "accessState": "http_success",
+      "finalHost": "www.google.com",
+      "contentVerified": false
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=%E8%BE%9B%E7%99%BC%E4%BA%AD%20%E5%AE%89%E5%B9%B3%E8%A1%971%E8%99%9F",
+      "sourceIds": [
+        "src-maps-20261218-slm-p0009"
+      ],
+      "placeIds": [
+        "slm-p0009"
+      ],
+      "checkedAt": "2026-12-18T17:07:25.202Z",
+      "httpStatus": 200,
+      "accessState": "http_success",
+      "finalHost": "www.google.com",
+      "contentVerified": false
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=%E9%8D%BE%E5%AE%B6%E5%8E%9F%E4%B8%8A%E6%B5%B7%E7%94%9F%E7%85%8E%E5%8C%85%20%E5%B0%8F%E6%9D%B1%E8%A1%9738%E8%99%9F",
+      "sourceIds": [
+        "src-maps-20261218-slm-p0004"
+      ],
+      "placeIds": [
+        "slm-p0004"
+      ],
+      "checkedAt": "2026-12-18T17:07:23.887Z",
+      "httpStatus": 200,
+      "accessState": "http_success",
+      "finalHost": "www.google.com",
+      "contentVerified": false
+    }
+  ]
+}
