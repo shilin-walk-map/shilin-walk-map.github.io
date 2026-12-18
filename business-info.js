@@ -26,5 +26,5 @@ function html(id,market,heading=3){
  const fields=[['openingHours','hours'],['regularClosures','closures'],['prices','prices'],['paymentMethods','payment']];
  return '<section class="business-facts" data-business-id="'+p.id+'" lang="'+locale+'"><header><h'+heading+'>'+esc(t.title)+'</h'+heading+'><p>'+esc(t.checked)+' <time datetime="'+p.researchCheckedOn+'">'+p.researchCheckedOn+'</time></p></header><a class="discovery-permalink" href="'+shopPage(p.id,market)+'">'+esc(t.page)+' →</a><p class="business-notice">'+esc(t.notice)+'</p>'+note+'<dl>'+fields.map(([k,label])=>'<div data-business-field="'+k+'"><dt>'+esc(t[label])+'</dt><dd>'+value(k,p[k])+refs(p[k])+'</dd></div>').join('')+'</dl></section>';
 }
-window.SHILIN_BUSINESS={html,render(id,market){const node=document.getElementById('business-info');if(!node)return;const text=html(id,market);node.innerHTML=text;node.hidden=!text;}};
+window.SHILIN_BUSINESS={html,render(id,market){const node=document.getElementById('business-info');if(!node)return;const text=html(id,market);node.innerHTML=text;node.hidden=!text;if(id&&text)window.SHILIN_ANALYTICS?.shopOpen(id);}};
 })();

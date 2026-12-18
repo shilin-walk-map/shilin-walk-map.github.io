@@ -70,3 +70,12 @@ node --test scripts/test-catalog.mjs
 ```
 
 The discovery builder updates actual content-change dates in the sitemap, preserves map-image sitemap entries, adds crawlable links from existing pages, and writes manifest hashes for the additional text exports. It never treats a build date as a new fact verification. Source factual values and the PDFs are unchanged by discovery generation.
+
+
+## AI referral measurement
+
+`analytics.js` loads GA4 only after opt-in, on the production hostname, with a valid public measurement ID in `analytics-config.js`. `scripts/build-analytics.mjs` instruments generated maps, guides and source-based branch pages. The discovery builder reapplies it automatically. No merchant factual values, PDF content or entry routing are changed.
+
+`ai_referral_landing` measures recognized AI click-through, not no-click citations. `ai_source` and `attribution_method` distinguish HTTP referrers, explicit UTM labels and a carried source label. A carried URL can be shared; it is not proof of a fresh AI answer. Generic Google/Bing referrals are never inferred to be AI. `navigation_click`, `pdf_download_click`, `map_open_click` and `shop_details_open` use permanent branch IDs where available; clicks do not prove arrival or completed downloading. No visitor coordinates, names, emails, full search queries or navigation destination strings are intentionally sent. Campaign parameters are restricted to slug-like values. Advertising storage, personalization and Google signals are disabled.
+
+Citations and impressions must be read separately in Bing Webmaster AI Performance and Google Search Console Generative AI Performance. Those reports only cover their supported products; they cannot reveal all ChatGPT/Claude/Gemini citations. Referrer suppression, analytics blocking and refusal of consent make site traffic incomplete.
