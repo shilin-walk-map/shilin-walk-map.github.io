@@ -59,41 +59,72 @@ function update(){stage.style.transform='translate('+tx+'px,'+ty+'px) scale('+s+
 function fit(){const r=vp.getBoundingClientRect();fitScale=Math.min((r.width-16)/W,(r.height-16)/H);s=fitScale;tx=(r.width-W*s)/2;ty=(r.height-H*s)/2;update()}
 function zoom(factor,x=vp.clientWidth/2,y=vp.clientHeight/2){const n=Math.max(fitScale,Math.min(fitScale*8,s*factor));tx=x-(x-tx)*n/s;ty=y-(y-ty)*n/s;s=n;update()}
 function centerOn(id){const p=storeById.get(id)||placeById.get(id);if(!p)return;s=Math.min(fitScale*8,Math.max(s,fitScale*2.8));tx=vp.clientWidth/2-p.x*s;ty=vp.clientHeight/2-p.y*s;update();vp.scrollIntoView({block:'center',behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'});vp.focus({preventScroll:true})}
-const pointReportCopy={"en":["Report an issue at this point","Closed or missing","Moved or wrong location","Hours, restroom access or other","Continue to GitHub (public)","A GitHub account is required. Do not include personal information. Reports are checked before updates.","Restroom near Cixian Temple"],"zh":["回報此處問題","停業／已不存在","搬遷／位置有誤","營業時間、廁所使用或其他","前往 GitHub 公開回報","需登入 GitHub。請勿填寫個資；核對後才會更新地圖。","慈諴宮附近的廁所"],"hk":["回報此處問題","結業／已不存在","搬遷／位置有誤","營業時間、洗手間使用或其他","前往 GitHub 公開回報","須登入 GitHub。請勿填寫個人資料；核對後才會更新地圖。","慈諴宮附近的洗手間"],"cn":["报告此处问题","停业／已不存在","搬迁／位置有误","营业时间、厕所使用或其他","前往 GitHub 公开报告","需要登录 GitHub。请勿填写个人信息；核实后才会更新地图。","慈諴宫附近的厕所"],"jp":["この場所の問題を報告","閉店・撤去","移転・位置の誤り","営業時間・トイレの利用・その他","GitHub で公開報告","GitHub のアカウントが必要です。個人情報は記載しないでください。確認後に地図を更新します。","慈諴宮付近のトイレ"],"kr":["이 장소의 문제 신고","폐업 또는 철거","이전 또는 위치 오류","영업시간, 화장실 이용 또는 기타","GitHub에서 공개 신고","GitHub 계정이 필요합니다. 개인정보를 적지 마세요. 확인 후 지도를 업데이트합니다.","츠셴궁 근처 화장실"],"vn":["Báo lỗi tại điểm này","Đã đóng cửa hoặc không còn","Đã chuyển đi hoặc sai vị trí","Giờ mở cửa, nhà vệ sinh hoặc lỗi khác","Báo cáo công khai trên GitHub","Cần tài khoản GitHub. Không điền thông tin cá nhân. Bản đồ chỉ cập nhật sau khi xác minh.","Nhà vệ sinh gần đền Từ Thành"],"th":["รายงานปัญหาของจุดนี้","ปิดหรือไม่มีแล้ว","ย้ายหรือระบุตำแหน่งผิด","เวลาเปิด การใช้ห้องน้ำ หรืออื่น ๆ","รายงานสาธารณะบน GitHub","ต้องมีบัญชี GitHub ห้ามระบุข้อมูลส่วนบุคคล แผนที่จะอัปเดตหลังตรวจสอบ","ห้องน้ำใกล้วัดฉือเสียน"]};
+const pointReportCopy={"en":["Report an issue at this point","Closed or missing","Moved or wrong location","Hours, restroom access or other","Restroom near Cixian Temple"],"zh":["回報此處問題","停業／已不存在","搬遷／位置有誤","營業時間、廁所使用或其他","慈諴宮附近的廁所"],"hk":["回報此處問題","結業／已不存在","搬遷／位置有誤","營業時間、洗手間使用或其他","慈諴宮附近的洗手間"],"cn":["报告此处问题","停业／已不存在","搬迁／位置有误","营业时间、厕所使用或其他","慈諴宫附近的厕所"],"jp":["この場所の問題を報告","閉店・撤去","移転・位置の誤り","営業時間・トイレの利用・その他","慈諴宮付近のトイレ"],"kr":["이 장소의 문제 신고","폐업 또는 철거","이전 또는 위치 오류","영업시간, 화장실 이용 또는 기타","츠셴궁 근처 화장실"],"vn":["Báo lỗi tại điểm này","Đã đóng cửa hoặc không còn","Đã chuyển đi hoặc sai vị trí","Giờ mở cửa, nhà vệ sinh hoặc lỗi khác","Nhà vệ sinh gần đền Từ Thành"],"th":["รายงานปัญหาของจุดนี้","ปิดหรือไม่มีแล้ว","ย้ายหรือระบุตำแหน่งผิด","เวลาเปิด การใช้ห้องน้ำ หรืออื่น ๆ","ห้องน้ำใกล้วัดฉือเสียน"]};
 const pointReportReasons=['CLOSED_OR_MISSING','MOVED_OR_WRONG_LOCATION','HOURS_ACCESS_OTHER'];
 const reportText=()=>pointReportCopy[market?.id]||pointReportCopy.en;
 const cixianRestroom={id:'wc-cixian-marked',kind:'restroom',x:695,y:343,w:38,h:38};
-function renderPointReport(p,title){
- const host=$('#shop-dialog .shop-body'),old=$('#point-feedback'); if(old)old.remove();
- const [label,closed,moved,other,send,privacy]=reportText();
+const pointFormCopy={"en":["Send report","Optional details (up to 500 characters)","Choose an issue","Reports are reviewed before the map changes. Do not include personal information.","Reporting is not available yet.","Sending…","Report received. Thank you.","Could not confirm receipt. Your text is still here; please try again later."],"zh":["送出回報","補充說明（選填，最多 500 字）","選擇問題","回報經查證後才更新地圖。請勿填寫個資。","回報功能尚未啟用。","送出中…","已收到回報，謝謝。","未能確認是否收到。內容已保留，請稍後再試。"],"hk":["送出回報","補充說明（選填，最多 500 字）","選擇問題","回報經核對後才更新地圖。請勿填寫個人資料。","回報功能尚未啟用。","送出中…","已收到回報，多謝。","未能確認是否收到。內容已保留，請稍後再試。"],"cn":["提交报告","补充说明（选填，最多 500 字）","选择问题","报告核实后才会更新地图。请勿填写个人信息。","报告功能尚未启用。","正在提交…","已收到报告，谢谢。","未能确认是否收到。内容已保留，请稍后再试。"],"jp":["報告を送信","補足（任意、500文字まで）","問題を選択","確認後に地図を更新します。個人情報は入力しないでください。","報告の受付はまだ始まっていません。","送信中…","報告を受け付けました。ありがとうございます。","受信を確認できません。入力内容はそのままです。時間をおいてお試しください。"],"kr":["신고 보내기","추가 설명(선택, 최대 500자)","문제 선택","확인 후 지도에 반영합니다. 개인정보를 입력하지 마세요.","아직 신고할 수 없습니다.","전송 중…","신고가 접수되었습니다. 감사합니다.","접수를 확인할 수 없습니다. 내용은 그대로이니 나중에 다시 시도해 주세요."],"vn":["Gửi báo cáo","Chi tiết bổ sung (không bắt buộc, tối đa 500 ký tự)","Chọn vấn đề","Bản đồ được cập nhật sau khi xác minh. Không nhập thông tin cá nhân.","Chưa mở chức năng báo cáo.","Đang gửi…","Đã nhận được báo cáo. Xin cảm ơn.","Chưa xác nhận đã nhận. Nội dung vẫn ở đây; vui lòng thử lại sau."],"th":["ส่งรายงาน","รายละเอียดเพิ่มเติม (ไม่บังคับ สูงสุด 500 ตัวอักษร)","เลือกปัญหา","จะอัปเดตแผนที่หลังตรวจสอบ โปรดอย่ากรอกข้อมูลส่วนบุคคล","ยังไม่เปิดรับรายงาน","กำลังส่ง…","ได้รับรายงานแล้ว ขอบคุณ","ยังยืนยันไม่ได้ว่าได้รับรายงาน ข้อความยังอยู่ โปรดลองใหม่ภายหลัง."]};
+// The reviewed receiver supplies this fixed configuration separately. No endpoint means no submission.
+function pointFeedbackEndpoint(){
+ const configured=window.SHILIN_FEEDBACK_ENDPOINT;
+ if(typeof configured!=='string'||!configured)return null;
+ try{
+  const url=new URL(configured);
+  return url.protocol==='https:'&&!url.username&&!url.password&&!url.search&&!url.hash?url.href:null;
+ }catch{return null}
+}
+function renderPointReport(p){
+ const host=$('#shop-dialog .shop-body'),old=$('#point-feedback');if(old)old.remove();
+ const [title,closed,moved,other]=reportText();
+ const [send,noteLabel,choose,privacy,unavailable,sending,received,failed]=pointFormCopy[market.id]||pointFormCopy.en;
  const panel=document.createElement('details');panel.id='point-feedback';
- const summary=document.createElement('summary');summary.textContent=label;
+ const summary=document.createElement('summary');summary.textContent=title;
  const notice=document.createElement('p');notice.id='point-feedback-privacy';notice.textContent=privacy;
- panel.append(summary,notice);
- const canonicalPage=new URL(pageConfig.root+pageConfig.routes[market.id]+'/',location.origin).href;
- for(const [idx,reasonLabel] of [closed,moved,other].entries()){
-  const reason=pointReportReasons[idx], line=document.createElement('p'), link=document.createElement('a');
-  const url=new URL('https://github.com/shilin-walk-map/shilin-walk-map.github.io/issues/new');
-  url.searchParams.set('title','[Map point] '+p.id+' '+reason);
-  url.searchParams.set('body',['Map point ID: '+p.id,'Map point: '+title,'Shown address: '+(p.address||'not verified'),'Map edition/page: '+canonicalPage,'Issue: '+reason,'','Observation date:','What changed?','Public source or first-hand observation:','','Please do not include personal information. Reports are reviewed before publication.'].join('\n'));
-  link.href=url.href;link.target='_blank';link.rel='noopener noreferrer';link.setAttribute('aria-describedby',notice.id);link.textContent=reasonLabel+' · '+send+' ↗';line.append(link);panel.append(line);
+ panel.append(summary,notice);host.append(panel);
+ const status=document.createElement('p');status.setAttribute('role','status');status.textContent='';
+ const endpoint=pointFeedbackEndpoint();
+ if(!endpoint){status.textContent=unavailable;panel.append(status);return}
+ const form=document.createElement('form');form.setAttribute('aria-describedby',notice.id);
+ const numbered=(name,content,id)=>{const row=document.createElement('p'),label=document.createElement('label');label.htmlFor=id;label.textContent=name;content.id=id;row.append(label,document.createElement('br'),content);return row};
+ const select=document.createElement('select');select.required=true;
+ for(const [i,label] of [choose,closed,moved,other].entries()){
+  const o=document.createElement('option');o.textContent=label;o.value=i?pointReportReasons[i-1]:'';select.append(o);
  }
- host.append(panel);
+ const note=document.createElement('textarea');note.rows=3;note.maxLength=500;note.style.width='100%';note.style.boxSizing='border-box';
+ const button=document.createElement('button');button.type='submit';button.className='text-button';button.textContent=send;
+ form.append(numbered(choose,select,'point-feedback-reason'),numbered(noteLabel,note,'point-feedback-note'),button);
+ panel.append(form,status);
+ const edition=market.id;
+ let pending=false;
+ form.addEventListener('submit',async e=>{
+  e.preventDefault();if(pending||!pointReportReasons.includes(select.value))return;
+  const message=note.value.trim();if(message.length>500){status.textContent=failed;return}
+  pending=true;button.disabled=true;select.disabled=true;note.disabled=true;status.textContent=sending;
+  const ctl=new AbortController(),timer=setTimeout(()=>ctl.abort(),12000);
+  try{
+   const res=await fetch(endpoint,{method:'POST',credentials:'omit',redirect:'error',cache:'no-store',
+    headers:{'Content-Type':'application/json'},signal:ctl.signal,
+    body:JSON.stringify({pointId:p.id,edition,reason:select.value,note:message,website:''})});
+   if(!res.ok)throw new Error('feedback request failed');
+   select.value='';note.value='';status.textContent=received;
+  }catch{status.textContent=failed}
+  finally{clearTimeout(timer);pending=false;button.disabled=false;select.disabled=false;note.disabled=false}
+ });
 }
 function showMarkedRestroom(){
  if(!market||performance.now()<suppressUntil)return;
- const title=reportText()[6], wc=cixianRestroom;
+ const title=reportText()[4], wc=cixianRestroom;
  selected=wc.id;all('.pin,.poi-hotspot').forEach(el=>el.classList.toggle('selected',el.dataset.place===wc.id));
  $('#shop-name').textContent=title;$('#shop-rank').textContent=t.toilet;$('#shop-subtitle').textContent='';$('#shop-branch').textContent=title;$('#shop-address').textContent='';
  $('#place-note').hidden=true;$('#place-source').hidden=true;$('#shop-image-wrap').hidden=true;
  $('#google-link').parentElement.style.display='none';$('#show-on-map').hidden=true;
- window.SHILIN_BUSINESS?.render(null,market.id);renderPointReport(wc,title);$('#shop-dialog').showModal();
+ window.SHILIN_BUSINESS?.render(null,market.id);renderPointReport(wc);$('#shop-dialog').showModal();
 }
 function restorePointNavigation(){
  $('#google-link').parentElement.style.display='';$('#show-on-map').hidden=false;
 }
 
-function showShop(id){if(!market||performance.now()<suppressUntil)return;const f=market.foods.find(f=>f.id===id),p=storeById.get(id);if(!f||!p)return;restorePointNavigation();$('#place-note').hidden=true;$('#place-source').hidden=true;$('#shop-image-wrap').classList.remove('place-image');selected=id;all('.pin').forEach(el=>el.classList.toggle('selected',el.dataset.store===id));all('.poi-hotspot').forEach(el=>el.classList.remove('selected'));$('#shop-name').textContent=f.name;$('#shop-rank').textContent=market.edition+' · TOP '+f.rank;$('#shop-subtitle').textContent=f.subtitle;$('#shop-branch').textContent=p.targetName;$('#shop-address').textContent=p.address;$('#google-link').href=p.google;$('#apple-link').href=p.apple;for(const el of [$('#google-link'),$('#apple-link')]){el.dataset.trackPlace=p.id;el.dataset.trackKind=p.kind||'food'};$('#shop-image-wrap').hidden=!f.photo;if(f.photo){$('#shop-image').src='/assets/'+f.photo;$('#shop-image').classList.toggle('jelly',id==='寒天Q棒');$('#shop-image').alt=f.name}window.SHILIN_BUSINESS?.render(id,market.id);renderPointReport(p,f.name);$('#shop-dialog').showModal()}
+function showShop(id){if(!market||performance.now()<suppressUntil)return;const f=market.foods.find(f=>f.id===id),p=storeById.get(id);if(!f||!p)return;restorePointNavigation();$('#place-note').hidden=true;$('#place-source').hidden=true;$('#shop-image-wrap').classList.remove('place-image');selected=id;all('.pin').forEach(el=>el.classList.toggle('selected',el.dataset.store===id));all('.poi-hotspot').forEach(el=>el.classList.remove('selected'));$('#shop-name').textContent=f.name;$('#shop-rank').textContent=market.edition+' · TOP '+f.rank;$('#shop-subtitle').textContent=f.subtitle;$('#shop-branch').textContent=p.targetName;$('#shop-address').textContent=p.address;$('#google-link').href=p.google;$('#apple-link').href=p.apple;for(const el of [$('#google-link'),$('#apple-link')]){el.dataset.trackPlace=p.id;el.dataset.trackKind=p.kind||'food'};$('#shop-image-wrap').hidden=!f.photo;if(f.photo){$('#shop-image').src='/assets/'+f.photo;$('#shop-image').classList.toggle('jelly',id==='寒天Q棒');$('#shop-image').alt=f.name}window.SHILIN_BUSINESS?.render(id,market.id);renderPointReport(p);$('#shop-dialog').showModal()}
 
 function placeName(p){return p.sightIndex===undefined?p.name:market.sights[p.sightIndex]}
 function placeSubtitle(p){return p.sightIndex===undefined?p.branchLatin:(placeName(p)===p.name?'':p.name)}
@@ -106,7 +137,7 @@ function showPlace(id){
  all('.pin').forEach(el=>el.classList.remove('selected'));all('.poi-hotspot').forEach(el=>el.classList.toggle('selected',el.dataset.place===id));
  $('#shop-name').textContent=placeName(p);$('#shop-rank').textContent=p.kind==='landmark'?t.landmarks:t.shops;$('#shop-subtitle').textContent=placeSubtitle(p);$('#shop-branch').textContent=p.targetName;$('#shop-address').textContent=p.address;$('#google-link').href=p.google;$('#apple-link').href=p.apple;for(const el of [$('#google-link'),$('#apple-link')]){el.dataset.trackPlace=p.id;el.dataset.trackKind=p.kind||'food'};
  $('#shop-image-wrap').hidden=false;$('#shop-image-wrap').classList.add('place-image');$('#shop-image').classList.remove('jelly');$('#shop-image').src='/assets/icons/'+p.icon;$('#shop-image').alt=placeName(p);
- $('#place-note').hidden=!p.noteKey;$('#place-note').textContent=p.noteKey?t[p.noteKey]:'';$('#place-source').hidden=false;$('#place-source').href=p.source;window.SHILIN_BUSINESS?.render(null,market.id);renderPointReport(p,placeName(p));$('#shop-dialog').showModal();
+ $('#place-note').hidden=!p.noteKey;$('#place-note').textContent=p.noteKey?t[p.noteKey]:'';$('#place-source').hidden=false;$('#place-source').href=p.source;window.SHILIN_BUSINESS?.render(null,market.id);renderPointReport(p);$('#shop-dialog').showModal();
 }
 
 
