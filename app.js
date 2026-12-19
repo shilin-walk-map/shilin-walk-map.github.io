@@ -87,6 +87,9 @@ function pointFeedbackEndpoint(){
   return url.protocol==='https:'&&!url.username&&!url.password&&!url.search&&!url.hash?url.href:null;
  }catch{return null}
 }
+// Memory only: one unsent draft per map point until this page is unloaded.
+const pointReportDrafts=new Map(),pointReportViews=new WeakMap();
+const pointDiscardCopy={en:'Discard draft',zh:'清除草稿',hk:'清除草稿',cn:'清除草稿',jp:'下書きを破棄',kr:'초안 지우기',vn:'Bỏ bản nháp',th:'ล้างฉบับร่าง'};
 function renderPointReport(p){
  const host=$('#shop-dialog .shop-body'),old=$('#point-feedback');if(old)old.remove();
  const [title,closed,moved,other]=reportText();
@@ -106,26 +109,42 @@ function renderPointReport(p){
  }
  const note=document.createElement('textarea');note.rows=3;note.maxLength=500;note.style.width='100%';note.style.boxSizing='border-box';
  const button=document.createElement('button');button.type='submit';button.className='text-button';button.textContent=send;
- form.append(numbered(choose,select,'point-feedback-reason'),numbered(noteLabel,note,'point-feedback-note'),button);
+ const discard=document.createElement('button');discard.type='button';discard.className='text-button';discard.textContent=pointDiscardCopy[market.id]||pointDiscardCopy.en;
+ form.append(numbered(choose,select,'point-feedback-reason'),numbered(noteLabel,note,'point-feedback-note'),button,discard);
  panel.append(form,status);
- const edition=market.id;
- let pending=false;
+ const edition=market.id,key=p.id;
+ const blank=()=>({reason:'',note:'',pending:false,result:''});
+ const draft=()=>pointReportDrafts.get(key)||blank();
+ const refresh=()=>{
+  const value=draft();select.value=value.reason;note.value=value.note;
+  button.disabled=select.disabled=note.disabled=value.pending;
+  discard.disabled=value.pending||(!value.reason&&!value.note);
+  status.textContent=value.pending?sending:value.result==='received'?received:value.result==='failed'?failed:'';
+ };
+ pointReportViews.set(panel,{key,refresh});
+ const refreshCurrent=()=>{const view=pointReportViews.get($('#point-feedback'));if(view?.key===key)view.refresh()};
+ const save=()=>{if(draft().pending)return;const next={...blank(),reason:select.value,note:note.value};pointReportDrafts.set(key,next);discard.disabled=!next.reason&&!next.note;status.textContent=''};
+ select.addEventListener('change',save);note.addEventListener('input',save);
+ discard.addEventListener('click',()=>{if(!draft().pending){pointReportDrafts.delete(key);refresh()}});
+ refresh();
  form.addEventListener('submit',async e=>{
-  e.preventDefault();if(pending||!pointReportReasons.includes(select.value))return;
+  e.preventDefault();if(draft().pending||!pointReportReasons.includes(select.value))return;
   const message=note.value.trim();if(message.length>500){status.textContent=failed;return}
-  pending=true;button.disabled=true;select.disabled=true;note.disabled=true;status.textContent=sending;
+  const snapshot={...blank(),reason:select.value,note:note.value,pending:true};
+  pointReportDrafts.set(key,snapshot);refresh();
   const ctl=new AbortController(),timer=setTimeout(()=>ctl.abort(),12000);
   try{
    const res=await fetch(endpoint,{method:'POST',credentials:'omit',redirect:'error',cache:'no-store',
     headers:{'Content-Type':'application/json'},signal:ctl.signal,
-    body:JSON.stringify({pointId:p.id,edition,reason:select.value,note:message,website:''})});
+    body:JSON.stringify({pointId:key,edition,reason:snapshot.reason,note:message,website:''})});
    const mediaType=(res.headers.get('content-type')||'').split(';',1)[0].trim().toLowerCase();
    if((res.status!==200&&res.status!==201)||mediaType!=='application/json')throw new Error('invalid feedback receipt');
    const receipt=await res.json();
    if(receipt?.ok!==true)throw new Error('feedback receipt did not confirm');
-   select.value='';note.value='';status.textContent=received;
-  }catch{status.textContent=failed}
-  finally{clearTimeout(timer);pending=false;button.disabled=false;select.disabled=false;note.disabled=false}
+   if(pointReportDrafts.get(key)===snapshot)pointReportDrafts.set(key,{...blank(),result:'received'});
+  }catch{
+   if(pointReportDrafts.get(key)===snapshot)pointReportDrafts.set(key,{...snapshot,pending:false,result:'failed'});
+  }finally{clearTimeout(timer);refreshCurrent()}
  });
 }
 function showMarkedRestroom(){
