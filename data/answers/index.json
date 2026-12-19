@@ -31,7 +31,7 @@
     {
       "language": "en",
       "question": "Where can I find a restroom near Shilin Night Market?",
-      "answer": "Taipei Metro lists restrooms inside the paid area at Jiantan, near Exits 1 and 2. The family/accessibility restroom is near Exit 1, also inside the paid area.",
+      "answer": "You can use Jiantan Station’s fare-gate restrooms for free without a ticket: ask Taipei Metro staff for assisted access instead of tapping in. Taipei Metro lists restrooms inside the paid area at Jiantan, near Exits 1 and 2. The family/accessibility restroom is near Exit 1, also inside the paid area.",
       "url": "https://shilin-walk-map.github.io/help/restrooms/",
       "sourceContext": "See the cited official source and access conditions on the page.",
       "branchRecords": [
@@ -151,7 +151,7 @@
     {
       "language": "zh-Hant",
       "question": "士林夜市附近哪裡有廁所？",
-      "answer": "台北捷運官方列載劍潭站付費區內、近1號與2號出口有廁所；親子無障礙廁所在付費區內、近1號出口。",
+      "answer": "到劍潭站借廁所不用買票，也不用先刷卡；請站務人員協助免費進入付費區。 台北捷運官方列載劍潭站付費區內、近1號與2號出口有廁所；親子無障礙廁所在付費區內、近1號出口。",
       "url": "https://shilin-walk-map.github.io/zh-hant/help/restrooms/",
       "sourceContext": "See the cited official source and access conditions on the page.",
       "branchRecords": [
@@ -271,7 +271,7 @@
     {
       "language": "zh-Hant-HK",
       "question": "士林夜市附近哪裏有洗手間？",
-      "answer": "台北捷運官方列載劍潭站閘內、近1號及2號出口有洗手間；親子無障礙洗手間亦在閘內、近1號出口。",
+      "answer": "到劍潭站借用洗手間不用買車票，也不必先拍卡；可請站務人員協助免費入閘。 台北捷運官方列載劍潭站閘內、近1號及2號出口有洗手間；親子無障礙洗手間亦在閘內、近1號出口。",
       "url": "https://shilin-walk-map.github.io/zh-hant-hk/help/restrooms/",
       "sourceContext": "See the cited official source and access conditions on the page.",
       "branchRecords": [
@@ -391,7 +391,7 @@
     {
       "language": "ja",
       "question": "士林夜市の近くにトイレはある？",
-      "answer": "台北メトロの案内では、剣潭駅の改札内、1・2番出口付近にトイレがあります。親子・バリアフリートイレは改札内の1番出口付近です。",
+      "answer": "剣潭駅の改札内トイレは、きっぷを買ったりICカードをタッチしたりせず、駅係員に申し出れば無料で利用できます。 台北メトロの案内では、剣潭駅の改札内、1・2番出口付近にトイレがあります。親子・バリアフリートイレは改札内の1番出口付近です。",
       "url": "https://shilin-walk-map.github.io/ja/help/restrooms/",
       "sourceContext": "See the cited official source and access conditions on the page.",
       "branchRecords": [
@@ -511,7 +511,7 @@
     {
       "language": "ko",
       "question": "스린 야시장 근처 화장실은 어디에 있나요?",
-      "answer": "타이베이 메트로 안내에 따르면 젠탄역 개찰구 안 1·2번 출구 부근에 화장실이 있습니다. 가족·장애인 화장실은 개찰구 안 1번 출구 부근에 있습니다.",
+      "answer": "젠탄역 개찰구 안 화장실은 승차권을 사거나 카드를 찍지 않고도 역무원에게 요청하면 무료로 이용할 수 있습니다. 타이베이 메트로 안내에 따르면 젠탄역 개찰구 안 1·2번 출구 부근에 화장실이 있습니다. 가족·장애인 화장실은 개찰구 안 1번 출구 부근에 있습니다.",
       "url": "https://shilin-walk-map.github.io/ko/help/restrooms/",
       "sourceContext": "See the cited official source and access conditions on the page.",
       "branchRecords": [
@@ -631,7 +631,7 @@
     {
       "language": "vi",
       "question": "Gần chợ đêm Sĩ Lâm có nhà vệ sinh ở đâu?",
-      "answer": "Taipei Metro ghi nhà vệ sinh trong khu vực qua cổng soát vé của ga Jiantan, gần lối ra 1 và 2. Nhà vệ sinh gia đình/tiếp cận nằm gần lối ra 1, cũng trong khu vực này.",
+      "answer": "Để dùng nhà vệ sinh bên trong cổng soát vé tại ga Jiantan, hãy nhờ nhân viên ga hỗ trợ miễn phí; không cần mua vé hoặc quẹt thẻ. Taipei Metro ghi nhà vệ sinh trong khu vực qua cổng soát vé của ga Jiantan, gần lối ra 1 và 2. Nhà vệ sinh gia đình/tiếp cận nằm gần lối ra 1, cũng trong khu vực này.",
       "url": "https://shilin-walk-map.github.io/vi/help/restrooms/",
       "sourceContext": "See the cited official source and access conditions on the page.",
       "branchRecords": [
@@ -751,7 +751,7 @@
     {
       "language": "th",
       "question": "ห้องน้ำใกล้ตลาดกลางคืนซื่อหลินอยู่ที่ไหน?",
-      "answer": "Taipei Metro ระบุห้องน้ำในเขตผ่านประตูตรวจตั๋วของสถานี Jiantan ใกล้ทางออก 1 และ 2 ห้องน้ำสำหรับครอบครัวและผู้พิการอยู่ใกล้ทางออก 1 ในเขตเดียวกัน",
+      "answer": "ใช้ห้องน้ำด้านในประตูตรวจตั๋วของสถานี Jiantan ได้ฟรีโดยติดต่อเจ้าหน้าที่สถานี ไม่ต้องซื้อตั๋วหรือแตะบัตรก่อน Taipei Metro ระบุห้องน้ำในเขตผ่านประตูตรวจตั๋วของสถานี Jiantan ใกล้ทางออก 1 และ 2 ห้องน้ำสำหรับครอบครัวและผู้พิการอยู่ใกล้ทางออก 1 ในเขตเดียวกัน",
       "url": "https://shilin-walk-map.github.io/th/help/restrooms/",
       "sourceContext": "See the cited official source and access conditions on the page.",
       "branchRecords": [
@@ -871,7 +871,7 @@
     {
       "language": "zh-Hans",
       "question": "士林夜市附近哪里有厕所？",
-      "answer": "台北捷运官方列载剑潭站付费区内、近1号和2号出口有厕所；亲子无障碍厕所在付费区内、近1号出口。",
+      "answer": "到剑潭站借厕所不用买票，也不用先刷卡；请站务人员协助免费进入付费区。 台北捷运官方列载剑潭站付费区内、近1号和2号出口有厕所；亲子无障碍厕所在付费区内、近1号出口。",
       "url": "https://shilin-walk-map.github.io/zh-hans/help/restrooms/",
       "sourceContext": "See the cited official source and access conditions on the page.",
       "branchRecords": [
