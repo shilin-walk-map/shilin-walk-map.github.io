@@ -119,7 +119,10 @@ function renderPointReport(p){
    const res=await fetch(endpoint,{method:'POST',credentials:'omit',redirect:'error',cache:'no-store',
     headers:{'Content-Type':'application/json'},signal:ctl.signal,
     body:JSON.stringify({pointId:p.id,edition,reason:select.value,note:message,website:''})});
-   if(!res.ok)throw new Error('feedback request failed');
+   const mediaType=(res.headers.get('content-type')||'').split(';',1)[0].trim().toLowerCase();
+   if((res.status!==200&&res.status!==201)||mediaType!=='application/json')throw new Error('invalid feedback receipt');
+   const receipt=await res.json();
+   if(receipt?.ok!==true)throw new Error('feedback receipt did not confirm');
    select.value='';note.value='';status.textContent=received;
   }catch{status.textContent=failed}
   finally{clearTimeout(timer);pending=false;button.disabled=false;select.disabled=false;note.disabled=false}
