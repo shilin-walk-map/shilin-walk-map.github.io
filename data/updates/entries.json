@@ -1,0 +1,819 @@
+{
+  "generatedOn": "2026-12-21",
+  "editDatesAreNotEffectiveDates": true,
+  "events": [
+    {
+      "eventId": "evt-web-20261218-slm-p0001",
+      "placeId": "slm-p0001",
+      "recordedOn": "2026-12-18",
+      "effectiveOn": null,
+      "type": "public_source_research",
+      "fields": [
+        "schemaVersion",
+        "researchCheckedOn",
+        "openingHours",
+        "paymentMethods"
+      ],
+      "before": null,
+      "after": null,
+      "historicalValuesNotReconstructed": false,
+      "sourceRefs": [
+        "src-web-20261218-ahui-carol",
+        "src-web-20261218-ahui-darren",
+        "src-web-20261218-ahui-city",
+        "src-web-20261218-ahui-jun",
+        "src-web-20261218-ahui-shark"
+      ],
+      "beforeSnapshotRecovered": false,
+      "afterSnapshotRecovered": true,
+      "valuesRecord": "/data/updates/values.json"
+    },
+    {
+      "eventId": "evt-web-20261218-slm-p0002",
+      "placeId": "slm-p0002",
+      "recordedOn": "2026-12-18",
+      "effectiveOn": null,
+      "type": "public_source_research",
+      "fields": [
+        "schemaVersion",
+        "researchCheckedOn"
+      ],
+      "before": null,
+      "after": null,
+      "historicalValuesNotReconstructed": false,
+      "sourceRefs": [
+        "src-web-20261218-agar-auto",
+        "src-web-20261218-agar-index",
+        "src-web-20261218-agar-old"
+      ],
+      "beforeSnapshotRecovered": false,
+      "afterSnapshotRecovered": true,
+      "valuesRecord": "/data/updates/values.json"
+    },
+    {
+      "eventId": "evt-web-20261218-slm-p0003",
+      "placeId": "slm-p0003",
+      "recordedOn": "2026-12-18",
+      "effectiveOn": null,
+      "type": "public_source_research",
+      "fields": [
+        "schemaVersion",
+        "researchCheckedOn",
+        "openingHours",
+        "prices",
+        "paymentMethods"
+      ],
+      "before": null,
+      "after": null,
+      "historicalValuesNotReconstructed": false,
+      "sourceRefs": [
+        "src-web-20261218-good-city",
+        "src-web-20261218-good-michelin",
+        "src-web-20261218-good-tvbs",
+        "src-web-20261218-good-whitney"
+      ],
+      "beforeSnapshotRecovered": false,
+      "afterSnapshotRecovered": true,
+      "valuesRecord": "/data/updates/values.json"
+    },
+    {
+      "eventId": "evt-web-20261218-slm-p0004",
+      "placeId": "slm-p0004",
+      "recordedOn": "2026-12-18",
+      "effectiveOn": null,
+      "type": "public_source_research",
+      "fields": [
+        "schemaVersion",
+        "researchCheckedOn",
+        "openingHours",
+        "prices",
+        "paymentMethods"
+      ],
+      "before": null,
+      "after": null,
+      "historicalValuesNotReconstructed": false,
+      "sourceRefs": [
+        "src-web-20261218-zhong-michelin",
+        "src-web-20261218-zhong-girls",
+        "src-web-20261218-zhong-k"
+      ],
+      "beforeSnapshotRecovered": false,
+      "afterSnapshotRecovered": true,
+      "valuesRecord": "/data/updates/values.json"
+    },
+    {
+      "eventId": "evt-web-20261218-slm-p0005",
+      "placeId": "slm-p0005",
+      "recordedOn": "2026-12-18",
+      "effectiveOn": null,
+      "type": "public_source_research",
+      "fields": [
+        "schemaVersion",
+        "researchCheckedOn",
+        "openingHours",
+        "prices"
+      ],
+      "before": null,
+      "after": null,
+      "historicalValuesNotReconstructed": false,
+      "sourceRefs": [
+        "src-web-20261218-home-andy",
+        "src-web-20261218-home-lupanda",
+        "src-web-20261218-home-nownews"
+      ],
+      "beforeSnapshotRecovered": false,
+      "afterSnapshotRecovered": true,
+      "valuesRecord": "/data/updates/values.json"
+    },
+    {
+      "eventId": "evt-web-20261218-slm-p0006",
+      "placeId": "slm-p0006",
+      "recordedOn": "2026-12-18",
+      "effectiveOn": null,
+      "type": "public_source_research",
+      "fields": [
+        "schemaVersion",
+        "researchCheckedOn",
+        "openingHours",
+        "prices",
+        "paymentMethods"
+      ],
+      "before": null,
+      "after": null,
+      "historicalValuesNotReconstructed": false,
+      "sourceRefs": [
+        "src-web-20261218-home-andy",
+        "src-web-20261218-hot-baliman"
+      ],
+      "beforeSnapshotRecovered": false,
+      "afterSnapshotRecovered": true,
+      "valuesRecord": "/data/updates/values.json"
+    },
+    {
+      "eventId": "evt-web-20261218-slm-p0007",
+      "placeId": "slm-p0007",
+      "recordedOn": "2026-12-18",
+      "effectiveOn": null,
+      "type": "public_source_research",
+      "fields": [
+        "schemaVersion",
+        "researchCheckedOn"
+      ],
+      "before": null,
+      "after": null,
+      "historicalValuesNotReconstructed": false,
+      "sourceRefs": [
+        "src-web-20261218-chen-tabelog",
+        "src-web-20261218-chen-tripool"
+      ],
+      "beforeSnapshotRecovered": false,
+      "afterSnapshotRecovered": true,
+      "valuesRecord": "/data/updates/values.json"
+    },
+    {
+      "eventId": "evt-web-20261218-slm-p0008",
+      "placeId": "slm-p0008",
+      "recordedOn": "2026-12-18",
+      "effectiveOn": null,
+      "type": "public_source_research",
+      "fields": [
+        "schemaVersion",
+        "researchCheckedOn",
+        "openingHours",
+        "paymentMethods"
+      ],
+      "before": null,
+      "after": null,
+      "historicalValuesNotReconstructed": false,
+      "sourceRefs": [
+        "src-web-20261218-fuzhou-openrice",
+        "src-web-20261218-fuzhou-tabelog",
+        "src-web-20261218-fuzhou-taiwanderers"
+      ],
+      "beforeSnapshotRecovered": false,
+      "afterSnapshotRecovered": true,
+      "valuesRecord": "/data/updates/values.json"
+    },
+    {
+      "eventId": "evt-web-20261218-slm-p0009",
+      "placeId": "slm-p0009",
+      "recordedOn": "2026-12-18",
+      "effectiveOn": null,
+      "type": "public_source_research",
+      "fields": [
+        "schemaVersion",
+        "researchCheckedOn",
+        "prices",
+        "paymentMethods"
+      ],
+      "before": null,
+      "after": null,
+      "historicalValuesNotReconstructed": false,
+      "sourceRefs": [
+        "src-web-20261218-home-andy",
+        "src-web-20261218-xin-auto",
+        "src-web-20261218-xin-openrice"
+      ],
+      "beforeSnapshotRecovered": false,
+      "afterSnapshotRecovered": true,
+      "valuesRecord": "/data/updates/values.json"
+    },
+    {
+      "eventId": "evt-web-20261218-slm-p0010",
+      "placeId": "slm-p0010",
+      "recordedOn": "2026-12-18",
+      "effectiveOn": null,
+      "type": "public_source_research",
+      "fields": [
+        "schemaVersion",
+        "researchCheckedOn"
+      ],
+      "before": null,
+      "after": null,
+      "historicalValuesNotReconstructed": false,
+      "sourceRefs": [
+        "src-web-20261218-wang-footinder"
+      ],
+      "beforeSnapshotRecovered": false,
+      "afterSnapshotRecovered": true,
+      "valuesRecord": "/data/updates/values.json"
+    },
+    {
+      "eventId": "evt-web-20261218-slm-p0011",
+      "placeId": "slm-p0011",
+      "recordedOn": "2026-12-18",
+      "effectiveOn": null,
+      "type": "public_source_research",
+      "fields": [
+        "schemaVersion",
+        "researchCheckedOn",
+        "openingHours",
+        "prices",
+        "paymentMethods"
+      ],
+      "before": null,
+      "after": null,
+      "historicalValuesNotReconstructed": false,
+      "sourceRefs": [
+        "src-web-20261218-hai-claire",
+        "src-web-20261218-hai-udn",
+        "src-web-20261218-hai-openrice"
+      ],
+      "beforeSnapshotRecovered": false,
+      "afterSnapshotRecovered": true,
+      "valuesRecord": "/data/updates/values.json"
+    },
+    {
+      "eventId": "evt-web-20261218-slm-p0012",
+      "placeId": "slm-p0012",
+      "recordedOn": "2026-12-18",
+      "effectiveOn": null,
+      "type": "public_source_research",
+      "fields": [
+        "schemaVersion",
+        "researchCheckedOn",
+        "prices",
+        "paymentMethods"
+      ],
+      "before": null,
+      "after": null,
+      "historicalValuesNotReconstructed": false,
+      "sourceRefs": [
+        "src-web-20261218-loyal-andy",
+        "src-web-20261218-loyal-afu",
+        "src-web-20261218-loyal-openrice",
+        "src-web-20261218-home-nownews",
+        "src-web-20261218-loyal-conflict"
+      ],
+      "beforeSnapshotRecovered": false,
+      "afterSnapshotRecovered": true,
+      "valuesRecord": "/data/updates/values.json"
+    },
+    {
+      "eventId": "evt-web-20261218-slm-p0013",
+      "placeId": "slm-p0013",
+      "recordedOn": "2026-12-18",
+      "effectiveOn": null,
+      "type": "public_source_research",
+      "fields": [
+        "schemaVersion",
+        "researchCheckedOn",
+        "prices"
+      ],
+      "before": null,
+      "after": null,
+      "historicalValuesNotReconstructed": false,
+      "sourceRefs": [
+        "src-web-20261218-prince-tenjo",
+        "src-web-20261218-prince-1111",
+        "src-web-20261218-prince-other"
+      ],
+      "beforeSnapshotRecovered": false,
+      "afterSnapshotRecovered": true,
+      "valuesRecord": "/data/updates/values.json"
+    },
+    {
+      "eventId": "evt-web-20261218-slm-p0014",
+      "placeId": "slm-p0014",
+      "recordedOn": "2026-12-18",
+      "effectiveOn": null,
+      "type": "public_source_research",
+      "fields": [
+        "schemaVersion",
+        "researchCheckedOn",
+        "openingHours",
+        "prices"
+      ],
+      "before": null,
+      "after": null,
+      "historicalValuesNotReconstructed": false,
+      "sourceRefs": [
+        "src-web-20261218-flower-mirror",
+        "src-web-20261218-flower-wanteat",
+        "src-web-20261218-flower-oldpay"
+      ],
+      "beforeSnapshotRecovered": false,
+      "afterSnapshotRecovered": true,
+      "valuesRecord": "/data/updates/values.json"
+    },
+    {
+      "eventId": "evt-web-20261218-slm-p0015",
+      "placeId": "slm-p0015",
+      "recordedOn": "2026-12-18",
+      "effectiveOn": null,
+      "type": "public_source_research",
+      "fields": [
+        "schemaVersion",
+        "researchCheckedOn",
+        "paymentMethods"
+      ],
+      "before": null,
+      "after": null,
+      "historicalValuesNotReconstructed": false,
+      "sourceRefs": [
+        "src-web-20261218-deng-official",
+        "src-web-20261218-deng-openrice",
+        "src-web-20261218-deng-uber"
+      ],
+      "beforeSnapshotRecovered": false,
+      "afterSnapshotRecovered": true,
+      "valuesRecord": "/data/updates/values.json"
+    },
+    {
+      "eventId": "evt-maps-20261218-slm-p0001",
+      "placeId": "slm-p0001",
+      "recordedOn": "2026-12-18",
+      "effectiveOn": null,
+      "type": "public_maps_research_and_closure_policy",
+      "fields": [
+        "schemaVersion",
+        "openingHours",
+        "prices",
+        "paymentMethods",
+        "regularClosures"
+      ],
+      "before": null,
+      "after": null,
+      "historicalValuesNotReconstructed": false,
+      "sourceRefs": [
+        "src-web-20261218-ahui-carol",
+        "src-web-20261218-ahui-darren",
+        "src-web-20261218-ahui-city",
+        "src-maps-20261218-slm-p0001",
+        "src-web-20261218-ahui-jun",
+        "src-web-20261218-ahui-shark",
+        "src-maps-20261218-ahui-menu-photo"
+      ],
+      "beforeSnapshotRecovered": true,
+      "afterSnapshotRecovered": true,
+      "valuesRecord": "/data/updates/values.json"
+    },
+    {
+      "eventId": "evt-maps-20261218-slm-p0002",
+      "placeId": "slm-p0002",
+      "recordedOn": "2026-12-18",
+      "effectiveOn": null,
+      "type": "public_maps_research_and_closure_policy",
+      "fields": [
+        "schemaVersion",
+        "openingHours",
+        "prices",
+        "paymentMethods",
+        "regularClosures"
+      ],
+      "before": null,
+      "after": null,
+      "historicalValuesNotReconstructed": false,
+      "sourceRefs": [
+        "src-web-20261218-agar-auto",
+        "src-web-20261218-agar-index",
+        "src-web-20261218-agar-old",
+        "src-maps-20261218-slm-p0002",
+        "src-maps-20261218-agar-official-menu"
+      ],
+      "beforeSnapshotRecovered": true,
+      "afterSnapshotRecovered": true,
+      "valuesRecord": "/data/updates/values.json"
+    },
+    {
+      "eventId": "evt-maps-20261218-slm-p0003",
+      "placeId": "slm-p0003",
+      "recordedOn": "2026-12-18",
+      "effectiveOn": null,
+      "type": "public_maps_research_and_closure_policy",
+      "fields": [
+        "schemaVersion",
+        "openingHours",
+        "paymentMethods",
+        "regularClosures"
+      ],
+      "before": null,
+      "after": null,
+      "historicalValuesNotReconstructed": false,
+      "sourceRefs": [
+        "src-web-20261218-good-city",
+        "src-web-20261218-good-michelin",
+        "src-web-20261218-good-tvbs",
+        "src-web-20261218-good-whitney",
+        "src-maps-20261218-slm-p0003"
+      ],
+      "beforeSnapshotRecovered": true,
+      "afterSnapshotRecovered": true,
+      "valuesRecord": "/data/updates/values.json"
+    },
+    {
+      "eventId": "evt-maps-20261218-slm-p0004",
+      "placeId": "slm-p0004",
+      "recordedOn": "2026-12-18",
+      "effectiveOn": null,
+      "type": "public_maps_research_and_closure_policy",
+      "fields": [
+        "schemaVersion",
+        "openingHours",
+        "paymentMethods",
+        "regularClosures"
+      ],
+      "before": null,
+      "after": null,
+      "historicalValuesNotReconstructed": false,
+      "sourceRefs": [
+        "src-web-20261218-zhong-michelin",
+        "src-web-20261218-zhong-girls",
+        "src-maps-20261218-slm-p0004",
+        "src-web-20261218-zhong-k",
+        "src-maps-20261218-zhong-official-attempt"
+      ],
+      "beforeSnapshotRecovered": true,
+      "afterSnapshotRecovered": true,
+      "valuesRecord": "/data/updates/values.json"
+    },
+    {
+      "eventId": "evt-maps-20261218-slm-p0005",
+      "placeId": "slm-p0005",
+      "recordedOn": "2026-12-18",
+      "effectiveOn": null,
+      "type": "public_maps_research_and_closure_policy",
+      "fields": [
+        "schemaVersion",
+        "openingHours",
+        "paymentMethods",
+        "regularClosures"
+      ],
+      "before": null,
+      "after": null,
+      "historicalValuesNotReconstructed": false,
+      "sourceRefs": [
+        "src-web-20261218-home-andy",
+        "src-web-20261218-home-lupanda",
+        "src-web-20261218-home-nownews",
+        "src-maps-20261218-slm-p0005"
+      ],
+      "beforeSnapshotRecovered": true,
+      "afterSnapshotRecovered": true,
+      "valuesRecord": "/data/updates/values.json"
+    },
+    {
+      "eventId": "evt-maps-20261218-slm-p0006",
+      "placeId": "slm-p0006",
+      "recordedOn": "2026-12-18",
+      "effectiveOn": null,
+      "type": "public_maps_research_and_closure_policy",
+      "fields": [
+        "schemaVersion",
+        "openingHours",
+        "paymentMethods",
+        "regularClosures"
+      ],
+      "before": null,
+      "after": null,
+      "historicalValuesNotReconstructed": false,
+      "sourceRefs": [
+        "src-web-20261218-home-andy",
+        "src-web-20261218-hot-baliman",
+        "src-maps-20261218-slm-p0006"
+      ],
+      "beforeSnapshotRecovered": true,
+      "afterSnapshotRecovered": true,
+      "valuesRecord": "/data/updates/values.json"
+    },
+    {
+      "eventId": "evt-maps-20261218-slm-p0007",
+      "placeId": "slm-p0007",
+      "recordedOn": "2026-12-18",
+      "effectiveOn": null,
+      "type": "public_maps_research_and_closure_policy",
+      "fields": [
+        "schemaVersion",
+        "openingHours",
+        "paymentMethods",
+        "regularClosures"
+      ],
+      "before": null,
+      "after": null,
+      "historicalValuesNotReconstructed": false,
+      "sourceRefs": [
+        "src-web-20261218-chen-tabelog",
+        "src-web-20261218-chen-tripool",
+        "src-maps-20261218-slm-p0007"
+      ],
+      "beforeSnapshotRecovered": true,
+      "afterSnapshotRecovered": true,
+      "valuesRecord": "/data/updates/values.json"
+    },
+    {
+      "eventId": "evt-maps-20261218-slm-p0008",
+      "placeId": "slm-p0008",
+      "recordedOn": "2026-12-18",
+      "effectiveOn": null,
+      "type": "public_maps_research_and_closure_policy",
+      "fields": [
+        "schemaVersion",
+        "openingHours",
+        "paymentMethods",
+        "regularClosures"
+      ],
+      "before": null,
+      "after": null,
+      "historicalValuesNotReconstructed": false,
+      "sourceRefs": [
+        "src-web-20261218-fuzhou-openrice",
+        "src-web-20261218-fuzhou-tabelog",
+        "src-maps-20261218-slm-p0008",
+        "src-web-20261218-fuzhou-taiwanderers"
+      ],
+      "beforeSnapshotRecovered": true,
+      "afterSnapshotRecovered": true,
+      "valuesRecord": "/data/updates/values.json"
+    },
+    {
+      "eventId": "evt-maps-20261218-slm-p0009",
+      "placeId": "slm-p0009",
+      "recordedOn": "2026-12-18",
+      "effectiveOn": null,
+      "type": "public_maps_research_and_closure_policy",
+      "fields": [
+        "schemaVersion",
+        "openingHours",
+        "paymentMethods",
+        "regularClosures"
+      ],
+      "before": null,
+      "after": null,
+      "historicalValuesNotReconstructed": false,
+      "sourceRefs": [
+        "src-web-20261218-home-andy",
+        "src-web-20261218-xin-auto",
+        "src-web-20261218-xin-openrice",
+        "src-maps-20261218-slm-p0009"
+      ],
+      "beforeSnapshotRecovered": true,
+      "afterSnapshotRecovered": true,
+      "valuesRecord": "/data/updates/values.json"
+    },
+    {
+      "eventId": "evt-maps-20261218-slm-p0010",
+      "placeId": "slm-p0010",
+      "recordedOn": "2026-12-18",
+      "effectiveOn": null,
+      "type": "public_maps_research_and_closure_policy",
+      "fields": [
+        "schemaVersion",
+        "openingHours",
+        "regularClosures"
+      ],
+      "before": null,
+      "after": null,
+      "historicalValuesNotReconstructed": false,
+      "sourceRefs": [
+        "src-web-20261218-wang-footinder",
+        "src-maps-20261218-slm-p0010"
+      ],
+      "beforeSnapshotRecovered": true,
+      "afterSnapshotRecovered": true,
+      "valuesRecord": "/data/updates/values.json"
+    },
+    {
+      "eventId": "evt-maps-20261218-slm-p0011",
+      "placeId": "slm-p0011",
+      "recordedOn": "2026-12-18",
+      "effectiveOn": null,
+      "type": "public_maps_research_and_closure_policy",
+      "fields": [
+        "schemaVersion",
+        "openingHours",
+        "paymentMethods",
+        "regularClosures"
+      ],
+      "before": null,
+      "after": null,
+      "historicalValuesNotReconstructed": false,
+      "sourceRefs": [
+        "src-web-20261218-hai-claire",
+        "src-web-20261218-hai-udn",
+        "src-web-20261218-hai-openrice",
+        "src-maps-20261218-slm-p0011"
+      ],
+      "beforeSnapshotRecovered": true,
+      "afterSnapshotRecovered": true,
+      "valuesRecord": "/data/updates/values.json"
+    },
+    {
+      "eventId": "evt-maps-20261218-slm-p0012",
+      "placeId": "slm-p0012",
+      "recordedOn": "2026-12-18",
+      "effectiveOn": null,
+      "type": "public_maps_research_and_closure_policy",
+      "fields": [
+        "schemaVersion",
+        "openingHours",
+        "paymentMethods",
+        "regularClosures"
+      ],
+      "before": null,
+      "after": null,
+      "historicalValuesNotReconstructed": false,
+      "sourceRefs": [
+        "src-web-20261218-loyal-andy",
+        "src-web-20261218-loyal-afu",
+        "src-web-20261218-loyal-openrice",
+        "src-web-20261218-home-nownews",
+        "src-maps-20261218-slm-p0012",
+        "src-web-20261218-loyal-conflict"
+      ],
+      "beforeSnapshotRecovered": true,
+      "afterSnapshotRecovered": true,
+      "valuesRecord": "/data/updates/values.json"
+    },
+    {
+      "eventId": "evt-maps-20261218-slm-p0013",
+      "placeId": "slm-p0013",
+      "recordedOn": "2026-12-18",
+      "effectiveOn": null,
+      "type": "public_maps_research_and_closure_policy",
+      "fields": [
+        "schemaVersion",
+        "openingHours",
+        "paymentMethods",
+        "regularClosures"
+      ],
+      "before": null,
+      "after": null,
+      "historicalValuesNotReconstructed": false,
+      "sourceRefs": [
+        "src-web-20261218-prince-tenjo",
+        "src-web-20261218-prince-1111",
+        "src-maps-20261218-slm-p0013",
+        "src-web-20261218-prince-other"
+      ],
+      "beforeSnapshotRecovered": true,
+      "afterSnapshotRecovered": true,
+      "valuesRecord": "/data/updates/values.json"
+    },
+    {
+      "eventId": "evt-maps-20261218-slm-p0014",
+      "placeId": "slm-p0014",
+      "recordedOn": "2026-12-18",
+      "effectiveOn": null,
+      "type": "public_maps_research_and_closure_policy",
+      "fields": [
+        "schemaVersion",
+        "openingHours",
+        "paymentMethods",
+        "regularClosures"
+      ],
+      "before": null,
+      "after": null,
+      "historicalValuesNotReconstructed": false,
+      "sourceRefs": [
+        "src-web-20261218-flower-mirror",
+        "src-web-20261218-flower-wanteat",
+        "src-maps-20261218-slm-p0014",
+        "src-web-20261218-flower-oldpay"
+      ],
+      "beforeSnapshotRecovered": true,
+      "afterSnapshotRecovered": true,
+      "valuesRecord": "/data/updates/values.json"
+    },
+    {
+      "eventId": "evt-maps-20261218-slm-p0015",
+      "placeId": "slm-p0015",
+      "recordedOn": "2026-12-18",
+      "effectiveOn": null,
+      "type": "public_maps_research_and_closure_policy",
+      "fields": [
+        "schemaVersion",
+        "openingHours",
+        "paymentMethods",
+        "regularClosures"
+      ],
+      "before": null,
+      "after": null,
+      "historicalValuesNotReconstructed": false,
+      "sourceRefs": [
+        "src-web-20261218-deng-official",
+        "src-web-20261218-deng-openrice",
+        "src-web-20261218-deng-uber",
+        "src-maps-20261218-slm-p0015",
+        "src-maps-20261218-deng-official-attempt"
+      ],
+      "beforeSnapshotRecovered": true,
+      "afterSnapshotRecovered": true,
+      "valuesRecord": "/data/updates/values.json"
+    },
+    {
+      "eventId": "evt-branch-id-20261221-slm-p0001",
+      "placeId": "slm-p0001",
+      "recordedOn": "2026-12-21",
+      "effectiveOn": null,
+      "type": "import_reviewed_listing_identifier",
+      "fields": [
+        "navigation.googlePlaceId",
+        "navigation.google",
+        "recordUpdatedOn"
+      ],
+      "before": {
+        "googlePlaceId": null
+      },
+      "after": {
+        "googlePlaceId": "ChIJ7eHIpLquQjQRA7-Zdc5fy7w"
+      },
+      "historicalValuesNotReconstructed": false,
+      "sourceRefs": [
+        "src-reviewed-identifier-slm-p0001-20261218"
+      ],
+      "beforeSnapshotRecovered": true,
+      "afterSnapshotRecovered": true,
+      "valuesRecord": "/data/updates/values.json"
+    },
+    {
+      "eventId": "evt-branch-id-20261221-slm-p0010",
+      "placeId": "slm-p0010",
+      "recordedOn": "2026-12-21",
+      "effectiveOn": null,
+      "type": "import_reviewed_listing_identifier",
+      "fields": [
+        "navigation.googlePlaceId",
+        "navigation.google",
+        "recordUpdatedOn"
+      ],
+      "before": {
+        "googlePlaceId": null
+      },
+      "after": {
+        "googlePlaceId": "ChIJt7Z7iLquQjQRNTa4Q9T43IE"
+      },
+      "historicalValuesNotReconstructed": false,
+      "sourceRefs": [
+        "src-reviewed-identifier-slm-p0010-20261218"
+      ],
+      "beforeSnapshotRecovered": true,
+      "afterSnapshotRecovered": true,
+      "valuesRecord": "/data/updates/values.json"
+    },
+    {
+      "eventId": "evt-branch-id-20261221-slm-p0013",
+      "placeId": "slm-p0013",
+      "recordedOn": "2026-12-21",
+      "effectiveOn": null,
+      "type": "import_reviewed_listing_identifier",
+      "fields": [
+        "navigation.googlePlaceId",
+        "navigation.google",
+        "recordUpdatedOn"
+      ],
+      "before": {
+        "googlePlaceId": null
+      },
+      "after": {
+        "googlePlaceId": "ChIJRWVo-K-uQjQR7BzO1JBMPKI"
+      },
+      "historicalValuesNotReconstructed": false,
+      "sourceRefs": [
+        "src-reviewed-identifier-slm-p0013-20261218"
+      ],
+      "beforeSnapshotRecovered": true,
+      "afterSnapshotRecovered": true,
+      "valuesRecord": "/data/updates/values.json"
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "importedOn": "2026-12-21",
+  "originalReviewOn": "2026-12-18",
+  "newLiveMapVerification": false,
+  "records": [
+    {
+      "id": "slm-p0001",
+      "url": "https://www.google.com/maps/place/?q=place_id:ChIJ7eHIpLquQjQRA7-Zdc5fy7w",
+      "checkedOn": "2026-12-18",
+      "branchMatch": "name_and_address",
+      "listedAddress": "大南路52號"
+    },
+    {
+      "id": "slm-p0002",
+      "url": "https://www.google.com/maps/search/?api=1&query=%E5%AF%92%E5%A4%A9Q%E6%A3%92%20%E5%A4%A7%E5%8D%97%E8%B7%AF126%E8%99%9F",
+      "checkedOn": "2026-12-18",
+      "branchMatch": "name_and_address",
+      "listedAddress": "大南路126號"
+    },
+    {
+      "id": "slm-p0003",
+      "url": "https://www.google.com/maps/search/?api=1&query=%E5%A5%BD%E6%9C%8B%E5%8F%8B%E6%B6%BC%E9%BA%B5%20%E5%A4%A7%E5%8D%97%E8%B7%AF31%E8%99%9F",
+      "checkedOn": "2026-12-18",
+      "branchMatch": "name_and_address",
+      "listedAddress": "大南路31號"
+    },
+    {
+      "id": "slm-p0004",
+      "url": "https://www.google.com/maps/search/?api=1&query=%E9%8D%BE%E5%AE%B6%E5%8E%9F%E4%B8%8A%E6%B5%B7%E7%94%9F%E7%85%8E%E5%8C%85%20%E5%B0%8F%E6%9D%B1%E8%A1%9738%E8%99%9F",
+      "checkedOn": "2026-12-18",
+      "branchMatch": "name_and_address",
+      "listedAddress": "小東街38號"
+    },
+    {
+      "id": "slm-p0005",
+      "url": "https://www.google.com/maps/search/?api=1&query=%E5%AE%B6%E9%84%89%E7%A2%B3%E7%83%A4%E9%9B%9E%E6%8E%92%20%E5%9F%BA%E6%B2%B3%E8%B7%AF1%E8%99%9F",
+      "checkedOn": "2026-12-18",
+      "branchMatch": "name_and_address",
+      "listedAddress": "基河路1號"
+    },
+    {
+      "id": "slm-p0006",
+      "url": "https://www.google.com/maps/search/?api=1&query=%E8%B1%AA%E5%A4%A7%E5%A4%A7%E9%9B%9E%E6%8E%92%20%E5%9F%BA%E6%B2%B3%E8%B7%AF115%E8%99%9F",
+      "checkedOn": "2026-12-18",
+      "branchMatch": "name_and_address",
+      "listedAddress": "基河路115號"
+    },
+    {
+      "id": "slm-p0007",
+      "url": "https://www.google.com/maps/place/陳記臘腸大香腸/@25.0882579,121.5240562,17z/data=!4m6!3m5!1s0x3442aeb072bd76a3:0xfa2ce9bfe10d4bc2!8m2!3d25.0882579!4d121.5240562!16s%2Fg%2F11dfv58t1w",
+      "checkedOn": "2026-12-18",
+      "branchMatch": "name_and_phone_only",
+      "listedAddress": null
+    },
+    {
+      "id": "slm-p0008",
+      "url": "https://www.google.com/maps/search/?api=1&query=%E7%A6%8F%E5%B7%9E%E4%B8%96%E7%A5%96%E8%83%A1%E6%A4%92%E9%A4%85%E5%A3%AB%E6%9E%97%E5%BA%97%20%E5%A4%A7%E5%8D%97%E8%B7%AF45%E8%99%9F",
+      "checkedOn": "2026-12-18",
+      "branchMatch": "name_and_address",
+      "listedAddress": "大南路45號"
+    },
+    {
+      "id": "slm-p0009",
+      "url": "https://www.google.com/maps/search/?api=1&query=%E8%BE%9B%E7%99%BC%E4%BA%AD%20%E5%AE%89%E5%B9%B3%E8%A1%971%E8%99%9F",
+      "checkedOn": "2026-12-18",
+      "branchMatch": "name_and_address",
+      "listedAddress": "安平街1號"
+    },
+    {
+      "id": "slm-p0010",
+      "url": "https://www.google.com/maps/place/?q=place_id:ChIJt7Z7iLquQjQRNTa4Q9T43IE",
+      "checkedOn": "2026-12-18",
+      "branchMatch": "name_and_address",
+      "listedAddress": "大南路136號"
+    },
+    {
+      "id": "slm-p0011",
+      "url": "https://www.google.com/maps/search/?api=1&query=%E6%B5%B7%E5%8F%8B%E5%8D%81%E5%85%A8%E6%8E%92%E9%AA%A8%20%E5%A4%A7%E6%9D%B1%E8%B7%AF49%E8%99%9F",
+      "checkedOn": "2026-12-18",
+      "branchMatch": "name_and_address",
+      "listedAddress": "大東路49號"
+    },
+    {
+      "id": "slm-p0012",
+      "url": "https://www.google.com/maps/search/?api=1&query=%E5%BF%A0%E8%AA%A0%E8%99%9F%E8%9A%B5%E4%BB%94%E7%85%8E%20%E5%A4%A7%E6%9D%B1%E8%B7%AF15%E4%B9%8B32%E8%99%9F",
+      "checkedOn": "2026-12-18",
+      "branchMatch": "name_and_address",
+      "listedAddress": "大東路15之32號"
+    },
+    {
+      "id": "slm-p0013",
+      "url": "https://www.google.com/maps/place/?q=place_id:ChIJRWVo-K-uQjQR7BzO1JBMPKI",
+      "checkedOn": "2026-12-18",
+      "branchMatch": "name_and_address",
+      "listedAddress": "基河路1號"
+    },
+    {
+      "id": "slm-p0014",
+      "url": "https://www.google.com/maps/search/?api=1&query=%E8%8A%B1%E8%97%8F%E9%9B%AA%20%E5%A4%A7%E5%8C%97%E8%B7%AF27%E8%99%9F",
+      "checkedOn": "2026-12-18",
+      "branchMatch": "name_and_address",
+      "listedAddress": "大北路27號"
+    },
+    {
+      "id": "slm-p0015",
+      "url": "https://www.google.com/maps/search/?api=1&query=%E7%AD%89%E7%AD%89%E7%87%92%20%E5%A4%A7%E5%8D%97%E8%B7%AF84%E8%99%9F",
+      "checkedOn": "2026-12-18",
+      "branchMatch": "name_and_address",
+      "listedAddress": "大南路84號"
+    }
+  ]
+}

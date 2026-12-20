@@ -54,3 +54,14 @@ Unknown values remain unknown; they do not mean closed, unavailable or free. A M
 - [Evidence follow-up status](https://shilin-walk-map.github.io/data/review/)
 
 - [Visitor answer index](https://shilin-walk-map.github.io/data/answers/index.json): 40 editorial questions in eight languages, source context on each page.
+
+## Branch identity, walk plans and edit history
+- [English](https://shilin-walk-map.github.io/branches/): [Walks](https://shilin-walk-map.github.io/walks/) · [Edit history](https://shilin-walk-map.github.io/updates/)
+- [繁體中文](https://shilin-walk-map.github.io/zh-hant/branches/): [Walks](https://shilin-walk-map.github.io/zh-hant/walks/) · [Edit history](https://shilin-walk-map.github.io/zh-hant/updates/)
+- [繁體中文（香港）](https://shilin-walk-map.github.io/zh-hant-hk/branches/): [Walks](https://shilin-walk-map.github.io/zh-hant-hk/walks/) · [Edit history](https://shilin-walk-map.github.io/zh-hant-hk/updates/)
+- [日本語](https://shilin-walk-map.github.io/ja/branches/): [Walks](https://shilin-walk-map.github.io/ja/walks/) · [Edit history](https://shilin-walk-map.github.io/ja/updates/)
+- [한국어](https://shilin-walk-map.github.io/ko/branches/): [Walks](https://shilin-walk-map.github.io/ko/walks/) · [Edit history](https://shilin-walk-map.github.io/ko/updates/)
+- [Tiếng Việt](https://shilin-walk-map.github.io/vi/branches/): [Walks](https://shilin-walk-map.github.io/vi/walks/) · [Edit history](https://shilin-walk-map.github.io/vi/updates/)
+- [ไทย](https://shilin-walk-map.github.io/th/branches/): [Walks](https://shilin-walk-map.github.io/th/walks/) · [Edit history](https://shilin-walk-map.github.io/th/updates/)
+- [简体中文](https://shilin-walk-map.github.io/zh-hans/branches/): [Walks](https://shilin-walk-map.github.io/zh-hans/walks/) · [Edit history](https://shilin-walk-map.github.io/zh-hans/updates/)
+Budgets are not measured durations. Unknown coordinates, storefronts and historical values are not reconstructed.

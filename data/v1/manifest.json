@@ -25,7 +25,10 @@
     "placeMarkdown": "./places/{id}.md",
     "humanDirectory": "../../shops/",
     "datasetPage": "../",
-    "methodology": "../../about/data/"
+    "methodology": "../../about/data/",
+    "branchIdentity": "../identity/branches.json",
+    "walkPlans": "../walks/plans.json",
+    "readableChanges": "../../updates/"
   },
   "supportedQueries": [
     "id",
@@ -45,20 +48,20 @@
   "license": "No blanket reuse license is granted by this prototype. Third-party text, photos and logos are not relicensed. A public data license must be decided before promoting third-party reuse.",
   "files": {
     "places.json": {
-      "sha256": "83b41e87a8e65c77486a02cb437d757b7668d78917f3eab65326c4959b90fde7",
-      "bytes": 135047
+      "sha256": "e9ba2bb67499501749db00d61e1a865e7f7e9f64a1ede36b66be1a70c7e84d1f",
+      "bytes": 135698
     },
     "editions.json": {
       "sha256": "f2a43fcd45563b5e59fe8785e46e2e2bda0fa21d5ad8703ba10d0e5a15e93bb1",
       "bytes": 83353
     },
     "sources.json": {
-      "sha256": "706fd4c73e2d77dc76b77f2bef59e4fadca6db518dd51352b3b179a8453edc12",
-      "bytes": 50890
+      "sha256": "f0f29ff59ac2def78f611eea790acff4cc50ca122363496cb9673bd4959f1a67",
+      "bytes": 52828
     },
     "changes.json": {
-      "sha256": "48886494733a47fa7a3203c00412ef809cb09fecedaf1b1901ac9ffdfa96ef86",
-      "bytes": 39083
+      "sha256": "ff2850c987976fa25386b2e0dd3186fd32287ef694d548721b1cc9d8942b6c4a",
+      "bytes": 41657
     },
     "policy.json": {
       "sha256": "58c4c4a751c7ce50a5643eaef3d59718b13cc02039769c6ff6fd0301666a3a01",
@@ -69,8 +72,8 @@
       "bytes": 49448
     },
     "places/slm-p0001.json": {
-      "sha256": "919bc0eac7659a87dec05af7964aced8ad24b066e7e11ab5d73cd05867adc359",
-      "bytes": 6024
+      "sha256": "d03372f71842c3f5c467a966abf3c488f120fdb7ec224adf4157e54bdb71ba9a",
+      "bytes": 6233
     },
     "places/slm-p0002.json": {
       "sha256": "41f10172a0693b4ce88b0601d4bfea2c15cca48914506f1f9f6cbb18ac03c9ff",
@@ -105,8 +108,8 @@
       "bytes": 5539
     },
     "places/slm-p0010.json": {
-      "sha256": "bb3591158015641e29ff0fdf51c78f5c1d01f47e848bca50574400981140cb07",
-      "bytes": 5042
+      "sha256": "894d36bfd55890f742ad263c0e170129bae763e1cf43d3bed9d098c0b91a5ad4",
+      "bytes": 5251
     },
     "places/slm-p0011.json": {
       "sha256": "6cce4cf652ef9dd6fb7c38d23c8d4540d2c9970eff5c9e10d598e148afe17a28",
@@ -117,8 +120,8 @@
       "bytes": 5694
     },
     "places/slm-p0013.json": {
-      "sha256": "ac0a12d04963f4a38a013083023d9518f10c4477d30ec9dd773a336e63236433",
-      "bytes": 5822
+      "sha256": "321223f7ad6d09b9189156da1dee5fb8c0a86e9da5219ea35452b564fc5b80c8",
+      "bytes": 6031
     },
     "places/slm-p0014.json": {
       "sha256": "83fe81b620d0ba59757da82df1c0dd6c9d8a9e535ba72bfd0cf5b3caa456fa31",
@@ -268,5 +271,6 @@
       "sha256": "05f35800e2f2711ffe3eb25efa7ae42244816884c06592a73e5a14195854a5fa",
       "bytes": 2137
     }
-  }
+  },
+  "contentRevision": "2026-12-21"
 }

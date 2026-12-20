@@ -1049,5 +1049,77 @@
       "regularClosures"
     ],
     "note": "Read public Google Maps UI; not a merchant call or visit. Unconfirmed closure days remain unknown. Previous research preserved, including prior third-party closure claims."
+  },
+  {
+    "eventId": "evt-branch-id-20261221-slm-p0001",
+    "placeId": "slm-p0001",
+    "type": "import_reviewed_listing_identifier",
+    "recordedOn": "2026-12-21",
+    "effectiveOn": null,
+    "sourceRefs": [
+      "src-reviewed-identifier-slm-p0001-20261218"
+    ],
+    "previousSha256": "7f6f980785ab3306943603a15c70b99035cab80322cedc64a9ea0a1204c63518",
+    "resultSha256": "f1e24d2136fd0ed191b4c3fc5569d25f4dec7c4576dc7721aae4111dbb536f84",
+    "changedFields": [
+      "navigation.googlePlaceId",
+      "navigation.google",
+      "recordUpdatedOn"
+    ],
+    "beforeValues": {
+      "googlePlaceId": null
+    },
+    "afterValues": {
+      "googlePlaceId": "ChIJ7eHIpLquQjQRA7-Zdc5fy7w"
+    },
+    "note": "Imported a recorded identifier, not a relocation, new opening or fresh operational verification. All geographic coordinates remain unknown."
+  },
+  {
+    "eventId": "evt-branch-id-20261221-slm-p0010",
+    "placeId": "slm-p0010",
+    "type": "import_reviewed_listing_identifier",
+    "recordedOn": "2026-12-21",
+    "effectiveOn": null,
+    "sourceRefs": [
+      "src-reviewed-identifier-slm-p0010-20261218"
+    ],
+    "previousSha256": "a9ada05abe38bee3145e7df173a64da46c0e870a45c2aa929d5f5434f7868481",
+    "resultSha256": "947f264af001c7a974ac9aee61d540218f73a1acb5c291bd74513beb01d8195b",
+    "changedFields": [
+      "navigation.googlePlaceId",
+      "navigation.google",
+      "recordUpdatedOn"
+    ],
+    "beforeValues": {
+      "googlePlaceId": null
+    },
+    "afterValues": {
+      "googlePlaceId": "ChIJt7Z7iLquQjQRNTa4Q9T43IE"
+    },
+    "note": "Imported a recorded identifier, not a relocation, new opening or fresh operational verification. All geographic coordinates remain unknown."
+  },
+  {
+    "eventId": "evt-branch-id-20261221-slm-p0013",
+    "placeId": "slm-p0013",
+    "type": "import_reviewed_listing_identifier",
+    "recordedOn": "2026-12-21",
+    "effectiveOn": null,
+    "sourceRefs": [
+      "src-reviewed-identifier-slm-p0013-20261218"
+    ],
+    "previousSha256": "a7b83479713d03ac44ede3849d147b1acc7ff1316df839046951a9abebe9a7a9",
+    "resultSha256": "20bf66f43e542c34dd10d3ebe77c4aedbe5afe17934530d1ce8529738793b6ee",
+    "changedFields": [
+      "navigation.googlePlaceId",
+      "navigation.google",
+      "recordUpdatedOn"
+    ],
+    "beforeValues": {
+      "googlePlaceId": null
+    },
+    "afterValues": {
+      "googlePlaceId": "ChIJRWVo-K-uQjQR7BzO1JBMPKI"
+    },
+    "note": "Imported a recorded identifier, not a relocation, new opening or fresh operational verification. All geographic coordinates remain unknown."
   }
 ]

@@ -192,14 +192,18 @@
     "reviewAfter": null
   },
   "navigation": {
-    "google": "https://www.google.com/maps/dir/?api=1&destination=%E7%8E%8B%E5%AD%90%E8%B5%B7%E5%8F%B8%E9%A6%AC%E9%88%B4%E8%96%AF+%E8%87%BA%E5%8C%97%E5%B8%82%E5%A3%AB%E6%9E%97%E5%8D%80%E5%9F%BA%E6%B2%B3%E8%B7%AF1%E8%99%9F&travelmode=walking&dir_action=navigate",
+    "google": "https://www.google.com/maps/dir/?api=1&destination=%E7%8E%8B%E5%AD%90%E8%B5%B7%E5%8F%B8%E9%A6%AC%E9%88%B4%E8%96%AF+%E8%87%BA%E5%8C%97%E5%B8%82%E5%A3%AB%E6%9E%97%E5%8D%80%E5%9F%BA%E6%B2%B3%E8%B7%AF1%E8%99%9F&travelmode=walking&dir_action=navigate&destination_place_id=ChIJRWVo-K-uQjQR7BzO1JBMPKI",
     "apple": "https://maps.apple.com/directions?destination=%E7%8E%8B%E5%AD%90%E8%B5%B7%E5%8F%B8%E9%A6%AC%E9%88%B4%E8%96%AF+%E8%87%BA%E5%8C%97%E5%B8%82%E5%A3%AB%E6%9E%97%E5%8D%80%E5%9F%BA%E6%B2%B3%E8%B7%AF1%E8%99%9F&mode=walking",
     "googlePlaceId": {
-      "value": null,
-      "evidenceState": "unknown",
-      "sourceRefs": [],
+      "value": "ChIJRWVo-K-uQjQR7BzO1JBMPKI",
+      "evidenceState": "published_source",
+      "sourceRefs": [
+        "src-reviewed-identifier-slm-p0013-20261218"
+      ],
       "observedOn": null,
-      "reviewAfter": null
+      "reviewAfter": null,
+      "checkedOn": "2026-12-18",
+      "sourcePublishedOn": null
     },
     "targetLabel": "王子起司馬鈴薯",
     "liveListingVerified": false
@@ -207,7 +211,7 @@
   "relationships": {
     "operatorConnection": "not_assessed"
   },
-  "recordUpdatedOn": "2026-12-18",
+  "recordUpdatedOn": "2026-12-21",
   "researchCheckedOn": "2026-12-18",
   "regularClosures": {
     "value": null,

@@ -1,0 +1,74 @@
+{
+  "generatedOn": "2026-12-21",
+  "source": "Existing maintainer-selected illustration loop and referenced location records. Planning budgets are not measured durations.",
+  "plans": [
+    {
+      "id": "short",
+      "budgetMinutes": 30,
+      "steps": [
+        "slm-p0019",
+        "slm-p0018",
+        "slm-p0019"
+      ],
+      "optional": [],
+      "editorial": true,
+      "walkingMinutes": null,
+      "distanceMeters": null,
+      "queueMinutes": null,
+      "measured": false,
+      "budgetIsDurationEstimate": false,
+      "accessibilityVerified": null,
+      "coveredFromRain": null,
+      "shopOpenNowVerified": false
+    },
+    {
+      "id": "classic",
+      "budgetMinutes": 60,
+      "steps": [
+        "slm-p0019",
+        "大東路",
+        "大南路",
+        "slm-p0016",
+        "基河路",
+        "slm-p0018",
+        "slm-p0019"
+      ],
+      "optional": [],
+      "editorial": true,
+      "walkingMinutes": null,
+      "distanceMeters": null,
+      "queueMinutes": null,
+      "measured": false,
+      "budgetIsDurationEstimate": false,
+      "accessibilityVerified": null,
+      "coveredFromRain": null,
+      "shopOpenNowVerified": false
+    },
+    {
+      "id": "slow",
+      "budgetMinutes": 90,
+      "steps": [
+        "slm-p0019",
+        "大東路",
+        "大南路",
+        "slm-p0016",
+        "基河路",
+        "slm-p0018",
+        "slm-p0019"
+      ],
+      "optional": [
+        "slm-p0021",
+        "slm-p0020"
+      ],
+      "editorial": true,
+      "walkingMinutes": null,
+      "distanceMeters": null,
+      "queueMinutes": null,
+      "measured": false,
+      "budgetIsDurationEstimate": false,
+      "accessibilityVerified": null,
+      "coveredFromRain": null,
+      "shopOpenNowVerified": false
+    }
+  ]
+}

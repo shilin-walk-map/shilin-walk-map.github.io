@@ -1156,5 +1156,41 @@
     "accessMode": "not_found",
     "publisherType": "merchant_website",
     "note": "瀏覽器直接開啟回404，舊搜尋索引週二休未視為已讀到現行官方公告。"
+  },
+  {
+    "id": "src-reviewed-identifier-slm-p0001-20261218",
+    "type": "public_maps_listing",
+    "title": "Google Maps reviewed branch identifier · 阿輝麵線",
+    "url": "https://www.google.com/maps/place/?q=place_id:ChIJ7eHIpLquQjQRA7-Zdc5fy7w",
+    "publishedOn": null,
+    "retrievedOn": "2026-12-18",
+    "accessMode": "previously_recorded_browser_review",
+    "publisherType": "maps_listing",
+    "branchAddress": "大南路52號",
+    "note": "Identifier imported on 2026-12-21 from the retained 2026-12-18 browser review matching branch name and address. This is not a new Maps visit or current operational confirmation."
+  },
+  {
+    "id": "src-reviewed-identifier-slm-p0010-20261218",
+    "type": "public_maps_listing",
+    "title": "Google Maps reviewed branch identifier · 王記青蛙下蛋",
+    "url": "https://www.google.com/maps/place/?q=place_id:ChIJt7Z7iLquQjQRNTa4Q9T43IE",
+    "publishedOn": null,
+    "retrievedOn": "2026-12-18",
+    "accessMode": "previously_recorded_browser_review",
+    "publisherType": "maps_listing",
+    "branchAddress": "大南路136號",
+    "note": "Identifier imported on 2026-12-21 from the retained 2026-12-18 browser review matching branch name and address. This is not a new Maps visit or current operational confirmation."
+  },
+  {
+    "id": "src-reviewed-identifier-slm-p0013-20261218",
+    "type": "public_maps_listing",
+    "title": "Google Maps reviewed branch identifier · 王子起司馬鈴薯",
+    "url": "https://www.google.com/maps/place/?q=place_id:ChIJRWVo-K-uQjQR7BzO1JBMPKI",
+    "publishedOn": null,
+    "retrievedOn": "2026-12-18",
+    "accessMode": "previously_recorded_browser_review",
+    "publisherType": "maps_listing",
+    "branchAddress": "基河路1號",
+    "note": "Identifier imported on 2026-12-21 from the retained 2026-12-18 browser review matching branch name and address. This is not a new Maps visit or current operational confirmation."
   }
 ]

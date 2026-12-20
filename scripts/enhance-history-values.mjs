@@ -1,0 +1,15 @@
+import fs from 'node:fs/promises';
+import {languages} from './discovery-copy.mjs';
+import {text} from './identity-route-copy.mjs';
+export async function enhanceHistory(root){
+ const read=async p=>JSON.parse(await fs.readFile(new URL(p,root),'utf8'));
+ const [recovered,entries]=await Promise.all(['data/updates/values.json','data/updates/entries.json'].map(read));
+ const lookup=new Map(recovered.events.map(e=>[e.eventId,e]));
+ const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+ const labels={global:['Hours','Prices','Payments','Fixed closures','Cash','Closed'],zh:['營業時段','價格','付款','固定公休','現金','休息'],hk:['營業時段','價錢','付款','固定公休','現金','休息'],jp:['営業時間','価格','支払い','定休日','現金','休み'],kr:['영업시간','가격','결제','정기 휴무','현금','휴무'],cn:['营业时段','价格','付款','固定公休','现金','休息'],vn:['Giờ mở cửa','Giá','Thanh toán','Ngày nghỉ','Tiền mặt','Nghỉ'],th:['เวลาเปิด','ราคา','การชำระเงิน','วันหยุด','เงินสด','ปิด']};
+ function format(a,k,lang){const t=text[lang.id],l=labels[lang.id];if(!a||a.value===null)return t.unknown;if(k==='prices')return a.value.map(v=>v.itemName+' NT$'+v.amount+'/'+v.unit).join(' · ');if(k==='paymentMethods')return a.value.map(v=>v==='cash'?l[4]:v).join(' · ');if(k==='regularClosures')return a.value.join(', ');const h=a.value,day=d=>new Intl.DateTimeFormat(lang.code,{weekday:'short',timeZone:'UTC'}).format(new Date(Date.UTC(2024,0,d)));return h.weekly.map(d=>day(d.dayOfWeek)+' '+(d.closed?l[5]:d.intervals.map(v=>v.opens+'–'+(v.endsNextDay?'+1 ':'')+v.closes).join(', '))).concat((h.unknownDays||[]).map(d=>day(d)+' '+t.unknown)).join(' · ');}
+ function display(v,lang,identifier){const t=text[lang.id];if(!v)return esc(t.notStored);if(identifier)return '<code>'+esc(v.googlePlaceId?.value||t.unknown)+'</code>';return '<ul>'+['openingHours','prices','paymentMethods','regularClosures'].map((k,i)=>'<li><strong>'+esc(labels[lang.id][i])+': </strong>'+esc(format(v.fields[k],k,lang))+(v.fields[k]?.checkedOn?'<small>'+esc(t.reviewed)+': '+v.fields[k].checkedOn+'</small>':'')+'</li>').join('')+'</ul>';}
+ for(const lang of languages){const p=new URL(lang.prefix+'updates/index.html',root);let html=await fs.readFile(p,'utf8');html=html.replace(/<article class="update-card">[\s\S]*?<\/article>/g,card=>{const id=card.match(/<code>(evt-[^<]+)<\/code>/)?.[1],v=lookup.get(id);if(!v)return card;const t=text[lang.id],isId=id.startsWith('evt-branch-id-');return card.replace(/<dl>[\s\S]*?<\/dl>/,'<details class="history-values"><summary>'+esc(t.before)+' / '+esc(t.after)+'</summary><dl><dt>'+esc(t.before)+'</dt><dd>'+display(v.before,lang,isId)+'</dd><dt>'+esc(t.after)+'</dt><dd>'+display(v.after,lang,isId)+'</dd></dl></details>');});await fs.writeFile(p,html);}
+ for(const e of entries.events){const v=lookup.get(e.eventId);e.beforeSnapshotRecovered=!!v?.before;e.afterSnapshotRecovered=!!v?.after;e.historicalValuesNotReconstructed=!v?.after;e.valuesRecord='/data/updates/values.json';}
+ await fs.writeFile(new URL('data/updates/entries.json',root),JSON.stringify(entries,null,2)+'\n');
+}

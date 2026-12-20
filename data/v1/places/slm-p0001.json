@@ -197,14 +197,18 @@
     "reviewAfter": null
   },
   "navigation": {
-    "google": "https://www.google.com/maps/dir/?api=1&destination=%E5%A3%AB%E6%9E%97%E5%BB%9F%E5%8F%A3%E9%98%BF%E8%BC%9D%E9%BA%B5%E7%B7%9A+%E8%87%BA%E5%8C%97%E5%B8%82%E5%A3%AB%E6%9E%97%E5%8D%80%E5%A4%A7%E5%8D%97%E8%B7%AF52%E8%99%9F&travelmode=walking&dir_action=navigate",
+    "google": "https://www.google.com/maps/dir/?api=1&destination=%E5%A3%AB%E6%9E%97%E5%BB%9F%E5%8F%A3%E9%98%BF%E8%BC%9D%E9%BA%B5%E7%B7%9A+%E8%87%BA%E5%8C%97%E5%B8%82%E5%A3%AB%E6%9E%97%E5%8D%80%E5%A4%A7%E5%8D%97%E8%B7%AF52%E8%99%9F&travelmode=walking&dir_action=navigate&destination_place_id=ChIJ7eHIpLquQjQRA7-Zdc5fy7w",
     "apple": "https://maps.apple.com/directions?destination=%E5%A3%AB%E6%9E%97%E5%BB%9F%E5%8F%A3%E9%98%BF%E8%BC%9D%E9%BA%B5%E7%B7%9A+%E8%87%BA%E5%8C%97%E5%B8%82%E5%A3%AB%E6%9E%97%E5%8D%80%E5%A4%A7%E5%8D%97%E8%B7%AF52%E8%99%9F&mode=walking",
     "googlePlaceId": {
-      "value": null,
-      "evidenceState": "unknown",
-      "sourceRefs": [],
+      "value": "ChIJ7eHIpLquQjQRA7-Zdc5fy7w",
+      "evidenceState": "published_source",
+      "sourceRefs": [
+        "src-reviewed-identifier-slm-p0001-20261218"
+      ],
       "observedOn": null,
-      "reviewAfter": null
+      "reviewAfter": null,
+      "checkedOn": "2026-12-18",
+      "sourcePublishedOn": null
     },
     "targetLabel": "士林廟口阿輝麵線",
     "liveListingVerified": false
@@ -212,7 +216,7 @@
   "relationships": {
     "operatorConnection": "not_assessed"
   },
-  "recordUpdatedOn": "2026-12-18",
+  "recordUpdatedOn": "2026-12-21",
   "researchCheckedOn": "2026-12-18",
   "regularClosures": {
     "value": null,

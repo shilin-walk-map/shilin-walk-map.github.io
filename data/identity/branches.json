@@ -1,0 +1,742 @@
+{
+  "generatedOn": "2026-12-21",
+  "liveVerification": false,
+  "mapPixelsAreCoordinates": false,
+  "records": [
+    {
+      "id": "slm-p0001",
+      "name": "阿輝麵線",
+      "address": {
+        "value": "臺北市士林區大南路52號",
+        "evidenceState": "historical_confirmation",
+        "sourceRefs": [
+          "src-legacy-map",
+          "src-address-confirmations",
+          "src-link-001"
+        ],
+        "observedOn": "2026-10-27",
+        "reviewAfter": "2026-11-26"
+      },
+      "googlePlaceId": {
+        "value": "ChIJ7eHIpLquQjQRA7-Zdc5fy7w",
+        "evidenceState": "published_source",
+        "sourceRefs": [
+          "src-reviewed-identifier-slm-p0001-20261218"
+        ],
+        "observedOn": null,
+        "reviewAfter": null,
+        "checkedOn": "2026-12-18",
+        "sourcePublishedOn": null
+      },
+      "geo": {
+        "value": null,
+        "evidenceState": "unknown",
+        "sourceRefs": [],
+        "observedOn": null,
+        "reviewAfter": null
+      },
+      "storefrontDescription": {
+        "value": null,
+        "evidenceState": "unknown"
+      },
+      "listingMatch": "name_and_address",
+      "listingMatchCheckedOn": "2026-12-18",
+      "listingMatchIsCurrentConfirmation": false,
+      "coLocatedRecords": [
+        {
+          "id": "slm-p0027",
+          "name": "全家 大南店",
+          "address": "臺北市士林區大南路52號"
+        }
+      ],
+      "sourceRefs": [
+        "src-legacy-map",
+        "src-address-confirmations",
+        "src-link-001",
+        "src-reviewed-identifier-slm-p0001-20261218"
+      ],
+      "google": "https://www.google.com/maps/dir/?api=1&destination=%E5%A3%AB%E6%9E%97%E5%BB%9F%E5%8F%A3%E9%98%BF%E8%BC%9D%E9%BA%B5%E7%B7%9A+%E8%87%BA%E5%8C%97%E5%B8%82%E5%A3%AB%E6%9E%97%E5%8D%80%E5%A4%A7%E5%8D%97%E8%B7%AF52%E8%99%9F&travelmode=walking&dir_action=navigate&destination_place_id=ChIJ7eHIpLquQjQRA7-Zdc5fy7w",
+      "apple": "https://maps.apple.com/directions?destination=%E5%A3%AB%E6%9E%97%E5%BB%9F%E5%8F%A3%E9%98%BF%E8%BC%9D%E9%BA%B5%E7%B7%9A+%E8%87%BA%E5%8C%97%E5%B8%82%E5%A3%AB%E6%9E%97%E5%8D%80%E5%A4%A7%E5%8D%97%E8%B7%AF52%E8%99%9F&mode=walking"
+    },
+    {
+      "id": "slm-p0002",
+      "name": "寒天Q棒",
+      "address": {
+        "value": "臺北市士林區大南路126號",
+        "evidenceState": "historical_confirmation",
+        "sourceRefs": [
+          "src-legacy-map",
+          "src-address-confirmations",
+          "src-link-002",
+          "src-link-003",
+          "src-link-004"
+        ],
+        "observedOn": "2026-10-27",
+        "reviewAfter": "2026-11-26"
+      },
+      "googlePlaceId": {
+        "value": null,
+        "evidenceState": "unknown",
+        "sourceRefs": [],
+        "observedOn": null,
+        "reviewAfter": null
+      },
+      "geo": {
+        "value": null,
+        "evidenceState": "unknown",
+        "sourceRefs": [],
+        "observedOn": null,
+        "reviewAfter": null
+      },
+      "storefrontDescription": {
+        "value": null,
+        "evidenceState": "unknown"
+      },
+      "listingMatch": "name_and_address",
+      "listingMatchCheckedOn": "2026-12-18",
+      "listingMatchIsCurrentConfirmation": false,
+      "coLocatedRecords": [],
+      "sourceRefs": [
+        "src-legacy-map",
+        "src-address-confirmations",
+        "src-link-002",
+        "src-link-003",
+        "src-link-004"
+      ],
+      "google": "https://www.google.com/maps/dir/?api=1&destination=%E8%A9%B1%E6%8B%B3%E5%AF%92%E5%A4%A9Q%E6%A3%92+%E5%A3%AB%E6%9E%97%E5%BA%97+%E8%87%BA%E5%8C%97%E5%B8%82%E5%A3%AB%E6%9E%97%E5%8D%80%E5%A4%A7%E5%8D%97%E8%B7%AF126%E8%99%9F&travelmode=walking&dir_action=navigate",
+      "apple": "https://maps.apple.com/directions?destination=%E8%A9%B1%E6%8B%B3%E5%AF%92%E5%A4%A9Q%E6%A3%92+%E5%A3%AB%E6%9E%97%E5%BA%97+%E8%87%BA%E5%8C%97%E5%B8%82%E5%A3%AB%E6%9E%97%E5%8D%80%E5%A4%A7%E5%8D%97%E8%B7%AF126%E8%99%9F&mode=walking"
+    },
+    {
+      "id": "slm-p0003",
+      "name": "好朋友涼麵",
+      "address": {
+        "value": "臺北市士林區大南路31號",
+        "evidenceState": "historical_confirmation",
+        "sourceRefs": [
+          "src-legacy-map",
+          "src-address-confirmations",
+          "src-link-005"
+        ],
+        "observedOn": "2026-10-27",
+        "reviewAfter": "2026-11-26"
+      },
+      "googlePlaceId": {
+        "value": null,
+        "evidenceState": "unknown",
+        "sourceRefs": [],
+        "observedOn": null,
+        "reviewAfter": null
+      },
+      "geo": {
+        "value": null,
+        "evidenceState": "unknown",
+        "sourceRefs": [],
+        "observedOn": null,
+        "reviewAfter": null
+      },
+      "storefrontDescription": {
+        "value": null,
+        "evidenceState": "unknown"
+      },
+      "listingMatch": "name_and_address",
+      "listingMatchCheckedOn": "2026-12-18",
+      "listingMatchIsCurrentConfirmation": false,
+      "coLocatedRecords": [],
+      "sourceRefs": [
+        "src-legacy-map",
+        "src-address-confirmations",
+        "src-link-005"
+      ],
+      "google": "https://www.google.com/maps/dir/?api=1&destination=%E5%A5%BD%E6%9C%8B%E5%8F%8B%E6%B6%BC%E9%BA%B5+%E8%87%BA%E5%8C%97%E5%B8%82%E5%A3%AB%E6%9E%97%E5%8D%80%E5%A4%A7%E5%8D%97%E8%B7%AF31%E8%99%9F&travelmode=walking&dir_action=navigate",
+      "apple": "https://maps.apple.com/directions?destination=%E5%A5%BD%E6%9C%8B%E5%8F%8B%E6%B6%BC%E9%BA%B5+%E8%87%BA%E5%8C%97%E5%B8%82%E5%A3%AB%E6%9E%97%E5%8D%80%E5%A4%A7%E5%8D%97%E8%B7%AF31%E8%99%9F&mode=walking"
+    },
+    {
+      "id": "slm-p0004",
+      "name": "鍾家原上海生煎包",
+      "address": {
+        "value": "臺北市士林區小東街38號",
+        "evidenceState": "historical_confirmation",
+        "sourceRefs": [
+          "src-legacy-map",
+          "src-address-confirmations",
+          "src-link-006"
+        ],
+        "observedOn": "2026-10-27",
+        "reviewAfter": "2026-11-26"
+      },
+      "googlePlaceId": {
+        "value": null,
+        "evidenceState": "unknown",
+        "sourceRefs": [],
+        "observedOn": null,
+        "reviewAfter": null
+      },
+      "geo": {
+        "value": null,
+        "evidenceState": "unknown",
+        "sourceRefs": [],
+        "observedOn": null,
+        "reviewAfter": null
+      },
+      "storefrontDescription": {
+        "value": null,
+        "evidenceState": "unknown"
+      },
+      "listingMatch": "name_and_address",
+      "listingMatchCheckedOn": "2026-12-18",
+      "listingMatchIsCurrentConfirmation": false,
+      "coLocatedRecords": [],
+      "sourceRefs": [
+        "src-legacy-map",
+        "src-address-confirmations",
+        "src-link-006"
+      ],
+      "google": "https://www.google.com/maps/dir/?api=1&destination=%E9%8D%BE%E5%AE%B6%E5%8E%9F%E4%B8%8A%E6%B5%B7%E7%94%9F%E7%85%8E%E5%8C%85+%E8%87%BA%E5%8C%97%E5%B8%82%E5%A3%AB%E6%9E%97%E5%8D%80%E5%B0%8F%E6%9D%B1%E8%A1%9738%E8%99%9F&travelmode=walking&dir_action=navigate",
+      "apple": "https://maps.apple.com/directions?destination=%E9%8D%BE%E5%AE%B6%E5%8E%9F%E4%B8%8A%E6%B5%B7%E7%94%9F%E7%85%8E%E5%8C%85+%E8%87%BA%E5%8C%97%E5%B8%82%E5%A3%AB%E6%9E%97%E5%8D%80%E5%B0%8F%E6%9D%B1%E8%A1%9738%E8%99%9F&mode=walking"
+    },
+    {
+      "id": "slm-p0005",
+      "name": "家鄉碳烤雞排",
+      "address": {
+        "value": "臺北市士林區基河路1號",
+        "evidenceState": "historical_confirmation",
+        "sourceRefs": [
+          "src-legacy-map",
+          "src-address-confirmations",
+          "src-link-007",
+          "src-link-008"
+        ],
+        "observedOn": "2026-10-27",
+        "reviewAfter": "2026-11-26"
+      },
+      "googlePlaceId": {
+        "value": null,
+        "evidenceState": "unknown",
+        "sourceRefs": [],
+        "observedOn": null,
+        "reviewAfter": null
+      },
+      "geo": {
+        "value": null,
+        "evidenceState": "unknown",
+        "sourceRefs": [],
+        "observedOn": null,
+        "reviewAfter": null
+      },
+      "storefrontDescription": {
+        "value": null,
+        "evidenceState": "unknown"
+      },
+      "listingMatch": "name_and_address",
+      "listingMatchCheckedOn": "2026-12-18",
+      "listingMatchIsCurrentConfirmation": false,
+      "coLocatedRecords": [
+        {
+          "id": "slm-p0013",
+          "name": "王子起司馬鈴薯",
+          "address": "臺北市士林區基河路1號"
+        },
+        {
+          "id": "slm-p0026",
+          "name": "7-ELEVEN 新福慶門市",
+          "address": "臺北市士林區基河路1號1樓"
+        }
+      ],
+      "sourceRefs": [
+        "src-legacy-map",
+        "src-address-confirmations",
+        "src-link-007",
+        "src-link-008"
+      ],
+      "google": "https://www.google.com/maps/dir/?api=1&destination=%E5%AE%B6%E9%84%89%E7%A2%B3%E7%83%A4%E9%A6%99%E9%9B%9E%E6%8E%92+%E5%A3%AB%E6%9E%97%E5%BA%97+%E8%87%BA%E5%8C%97%E5%B8%82%E5%A3%AB%E6%9E%97%E5%8D%80%E5%9F%BA%E6%B2%B3%E8%B7%AF1%E8%99%9F&travelmode=walking&dir_action=navigate",
+      "apple": "https://maps.apple.com/directions?destination=%E5%AE%B6%E9%84%89%E7%A2%B3%E7%83%A4%E9%A6%99%E9%9B%9E%E6%8E%92+%E5%A3%AB%E6%9E%97%E5%BA%97+%E8%87%BA%E5%8C%97%E5%B8%82%E5%A3%AB%E6%9E%97%E5%8D%80%E5%9F%BA%E6%B2%B3%E8%B7%AF1%E8%99%9F&mode=walking"
+    },
+    {
+      "id": "slm-p0006",
+      "name": "豪大大雞排",
+      "address": {
+        "value": "臺北市士林區基河路115號",
+        "evidenceState": "historical_confirmation",
+        "sourceRefs": [
+          "src-legacy-map",
+          "src-address-confirmations",
+          "src-link-009",
+          "src-link-010"
+        ],
+        "observedOn": "2026-10-27",
+        "reviewAfter": "2026-11-26"
+      },
+      "googlePlaceId": {
+        "value": null,
+        "evidenceState": "unknown",
+        "sourceRefs": [],
+        "observedOn": null,
+        "reviewAfter": null
+      },
+      "geo": {
+        "value": null,
+        "evidenceState": "unknown",
+        "sourceRefs": [],
+        "observedOn": null,
+        "reviewAfter": null
+      },
+      "storefrontDescription": {
+        "value": null,
+        "evidenceState": "unknown"
+      },
+      "listingMatch": "name_and_address",
+      "listingMatchCheckedOn": "2026-12-18",
+      "listingMatchIsCurrentConfirmation": false,
+      "coLocatedRecords": [],
+      "sourceRefs": [
+        "src-legacy-map",
+        "src-address-confirmations",
+        "src-link-009",
+        "src-link-010"
+      ],
+      "google": "https://www.google.com/maps/dir/?api=1&destination=%E5%A3%AB%E6%9E%97%E8%B1%AA%E5%A4%A7%E5%A4%A7%E9%9B%9E%E6%8E%92+%E5%9F%BA%E6%B2%B3%E5%BA%97+%E8%87%BA%E5%8C%97%E5%B8%82%E5%A3%AB%E6%9E%97%E5%8D%80%E5%9F%BA%E6%B2%B3%E8%B7%AF115%E8%99%9F&travelmode=walking&dir_action=navigate",
+      "apple": "https://maps.apple.com/directions?destination=%E5%A3%AB%E6%9E%97%E8%B1%AA%E5%A4%A7%E5%A4%A7%E9%9B%9E%E6%8E%92+%E5%9F%BA%E6%B2%B3%E5%BA%97+%E8%87%BA%E5%8C%97%E5%B8%82%E5%A3%AB%E6%9E%97%E5%8D%80%E5%9F%BA%E6%B2%B3%E8%B7%AF115%E8%99%9F&mode=walking"
+    },
+    {
+      "id": "slm-p0007",
+      "name": "陳記臘腸大香腸",
+      "address": {
+        "value": "臺北市士林區大南路89之15號",
+        "evidenceState": "historical_confirmation",
+        "sourceRefs": [
+          "src-legacy-map",
+          "src-address-confirmations",
+          "src-link-011",
+          "src-link-012"
+        ],
+        "observedOn": "2026-10-27",
+        "reviewAfter": "2026-11-26"
+      },
+      "googlePlaceId": {
+        "value": null,
+        "evidenceState": "unknown",
+        "sourceRefs": [],
+        "observedOn": null,
+        "reviewAfter": null
+      },
+      "geo": {
+        "value": null,
+        "evidenceState": "unknown",
+        "sourceRefs": [],
+        "observedOn": null,
+        "reviewAfter": null
+      },
+      "storefrontDescription": {
+        "value": null,
+        "evidenceState": "unknown"
+      },
+      "listingMatch": "name_and_phone_only",
+      "listingMatchCheckedOn": "2026-12-18",
+      "listingMatchIsCurrentConfirmation": false,
+      "coLocatedRecords": [],
+      "sourceRefs": [
+        "src-legacy-map",
+        "src-address-confirmations",
+        "src-link-011",
+        "src-link-012"
+      ],
+      "google": "https://www.google.com/maps/dir/?api=1&destination=%E9%99%B3%E8%A8%98%E8%87%98%E8%85%B8%E5%A4%A7%E9%A6%99%E8%85%B8+%E8%87%BA%E5%8C%97%E5%B8%82%E5%A3%AB%E6%9E%97%E5%8D%80%E5%A4%A7%E5%8D%97%E8%B7%AF89%E4%B9%8B15%E8%99%9F&travelmode=walking&dir_action=navigate",
+      "apple": "https://maps.apple.com/directions?destination=%E9%99%B3%E8%A8%98%E8%87%98%E8%85%B8%E5%A4%A7%E9%A6%99%E8%85%B8+%E8%87%BA%E5%8C%97%E5%B8%82%E5%A3%AB%E6%9E%97%E5%8D%80%E5%A4%A7%E5%8D%97%E8%B7%AF89%E4%B9%8B15%E8%99%9F&mode=walking"
+    },
+    {
+      "id": "slm-p0008",
+      "name": "福州世祖胡椒餅士林店",
+      "address": {
+        "value": "臺北市士林區大南路45號",
+        "evidenceState": "historical_confirmation",
+        "sourceRefs": [
+          "src-legacy-map",
+          "src-address-confirmations",
+          "src-link-013",
+          "src-link-014"
+        ],
+        "observedOn": "2026-10-27",
+        "reviewAfter": "2026-11-26"
+      },
+      "googlePlaceId": {
+        "value": null,
+        "evidenceState": "unknown",
+        "sourceRefs": [],
+        "observedOn": null,
+        "reviewAfter": null
+      },
+      "geo": {
+        "value": null,
+        "evidenceState": "unknown",
+        "sourceRefs": [],
+        "observedOn": null,
+        "reviewAfter": null
+      },
+      "storefrontDescription": {
+        "value": null,
+        "evidenceState": "unknown"
+      },
+      "listingMatch": "name_and_address",
+      "listingMatchCheckedOn": "2026-12-18",
+      "listingMatchIsCurrentConfirmation": false,
+      "coLocatedRecords": [],
+      "sourceRefs": [
+        "src-legacy-map",
+        "src-address-confirmations",
+        "src-link-013",
+        "src-link-014"
+      ],
+      "google": "https://www.google.com/maps/dir/?api=1&destination=%E7%A6%8F%E5%B7%9E%E4%B8%96%E7%A5%96%E8%83%A1%E6%A4%92%E9%A4%85+%E5%A3%AB%E6%9E%97%E5%BA%97+%E8%87%BA%E5%8C%97%E5%B8%82%E5%A3%AB%E6%9E%97%E5%8D%80%E5%A4%A7%E5%8D%97%E8%B7%AF45%E8%99%9F&travelmode=walking&dir_action=navigate",
+      "apple": "https://maps.apple.com/directions?destination=%E7%A6%8F%E5%B7%9E%E4%B8%96%E7%A5%96%E8%83%A1%E6%A4%92%E9%A4%85+%E5%A3%AB%E6%9E%97%E5%BA%97+%E8%87%BA%E5%8C%97%E5%B8%82%E5%A3%AB%E6%9E%97%E5%8D%80%E5%A4%A7%E5%8D%97%E8%B7%AF45%E8%99%9F&mode=walking"
+    },
+    {
+      "id": "slm-p0009",
+      "name": "辛發亭",
+      "address": {
+        "value": "臺北市士林區安平街1號",
+        "evidenceState": "historical_confirmation",
+        "sourceRefs": [
+          "src-legacy-map",
+          "src-address-confirmations",
+          "src-link-015",
+          "src-link-016"
+        ],
+        "observedOn": "2026-10-27",
+        "reviewAfter": "2026-11-26"
+      },
+      "googlePlaceId": {
+        "value": null,
+        "evidenceState": "unknown",
+        "sourceRefs": [],
+        "observedOn": null,
+        "reviewAfter": null
+      },
+      "geo": {
+        "value": null,
+        "evidenceState": "unknown",
+        "sourceRefs": [],
+        "observedOn": null,
+        "reviewAfter": null
+      },
+      "storefrontDescription": {
+        "value": null,
+        "evidenceState": "unknown"
+      },
+      "listingMatch": "name_and_address",
+      "listingMatchCheckedOn": "2026-12-18",
+      "listingMatchIsCurrentConfirmation": false,
+      "coLocatedRecords": [],
+      "sourceRefs": [
+        "src-legacy-map",
+        "src-address-confirmations",
+        "src-link-015",
+        "src-link-016"
+      ],
+      "google": "https://www.google.com/maps/dir/?api=1&destination=%E8%BE%9B%E7%99%BC%E4%BA%AD%E5%86%B0%E5%93%81%E5%90%8D%E5%BA%97+%E8%87%BA%E5%8C%97%E5%B8%82%E5%A3%AB%E6%9E%97%E5%8D%80%E5%AE%89%E5%B9%B3%E8%A1%971%E8%99%9F&travelmode=walking&dir_action=navigate",
+      "apple": "https://maps.apple.com/directions?destination=%E8%BE%9B%E7%99%BC%E4%BA%AD%E5%86%B0%E5%93%81%E5%90%8D%E5%BA%97+%E8%87%BA%E5%8C%97%E5%B8%82%E5%A3%AB%E6%9E%97%E5%8D%80%E5%AE%89%E5%B9%B3%E8%A1%971%E8%99%9F&mode=walking"
+    },
+    {
+      "id": "slm-p0010",
+      "name": "王記青蛙下蛋",
+      "address": {
+        "value": "臺北市士林區大南路136號",
+        "evidenceState": "historical_confirmation",
+        "sourceRefs": [
+          "src-legacy-map",
+          "src-address-confirmations",
+          "src-link-017",
+          "src-link-018"
+        ],
+        "observedOn": "2026-10-27",
+        "reviewAfter": "2026-11-26"
+      },
+      "googlePlaceId": {
+        "value": "ChIJt7Z7iLquQjQRNTa4Q9T43IE",
+        "evidenceState": "published_source",
+        "sourceRefs": [
+          "src-reviewed-identifier-slm-p0010-20261218"
+        ],
+        "observedOn": null,
+        "reviewAfter": null,
+        "checkedOn": "2026-12-18",
+        "sourcePublishedOn": null
+      },
+      "geo": {
+        "value": null,
+        "evidenceState": "unknown",
+        "sourceRefs": [],
+        "observedOn": null,
+        "reviewAfter": null
+      },
+      "storefrontDescription": {
+        "value": null,
+        "evidenceState": "unknown"
+      },
+      "listingMatch": "name_and_address",
+      "listingMatchCheckedOn": "2026-12-18",
+      "listingMatchIsCurrentConfirmation": false,
+      "coLocatedRecords": [],
+      "sourceRefs": [
+        "src-legacy-map",
+        "src-address-confirmations",
+        "src-link-017",
+        "src-link-018",
+        "src-reviewed-identifier-slm-p0010-20261218"
+      ],
+      "google": "https://www.google.com/maps/dir/?api=1&destination=%E5%A3%AB%E6%9E%97%E7%8E%8B%E8%A8%98%E9%9D%92%E8%9B%99%E4%B8%8B%E8%9B%8B%E5%A4%A7%E5%8D%97%E4%BA%8C%E5%BA%97+%E8%87%BA%E5%8C%97%E5%B8%82%E5%A3%AB%E6%9E%97%E5%8D%80%E5%A4%A7%E5%8D%97%E8%B7%AF136%E8%99%9F&travelmode=walking&dir_action=navigate&destination_place_id=ChIJt7Z7iLquQjQRNTa4Q9T43IE",
+      "apple": "https://maps.apple.com/directions?destination=%E5%A3%AB%E6%9E%97%E7%8E%8B%E8%A8%98%E9%9D%92%E8%9B%99%E4%B8%8B%E8%9B%8B%E5%A4%A7%E5%8D%97%E4%BA%8C%E5%BA%97+%E8%87%BA%E5%8C%97%E5%B8%82%E5%A3%AB%E6%9E%97%E5%8D%80%E5%A4%A7%E5%8D%97%E8%B7%AF136%E8%99%9F&mode=walking"
+    },
+    {
+      "id": "slm-p0011",
+      "name": "海友十全排骨",
+      "address": {
+        "value": "臺北市士林區大東路49號",
+        "evidenceState": "historical_confirmation",
+        "sourceRefs": [
+          "src-legacy-map",
+          "src-address-confirmations",
+          "src-link-019",
+          "src-link-020"
+        ],
+        "observedOn": "2026-10-27",
+        "reviewAfter": "2026-11-26"
+      },
+      "googlePlaceId": {
+        "value": null,
+        "evidenceState": "unknown",
+        "sourceRefs": [],
+        "observedOn": null,
+        "reviewAfter": null
+      },
+      "geo": {
+        "value": null,
+        "evidenceState": "unknown",
+        "sourceRefs": [],
+        "observedOn": null,
+        "reviewAfter": null
+      },
+      "storefrontDescription": {
+        "value": null,
+        "evidenceState": "unknown"
+      },
+      "listingMatch": "name_and_address",
+      "listingMatchCheckedOn": "2026-12-18",
+      "listingMatchIsCurrentConfirmation": false,
+      "coLocatedRecords": [],
+      "sourceRefs": [
+        "src-legacy-map",
+        "src-address-confirmations",
+        "src-link-019",
+        "src-link-020"
+      ],
+      "google": "https://www.google.com/maps/dir/?api=1&destination=%E6%B5%B7%E5%8F%8B%E5%8D%81%E5%85%A8%E6%8E%92%E9%AA%A8+%E8%87%BA%E5%8C%97%E5%B8%82%E5%A3%AB%E6%9E%97%E5%8D%80%E5%A4%A7%E6%9D%B1%E8%B7%AF49%E8%99%9F&travelmode=walking&dir_action=navigate",
+      "apple": "https://maps.apple.com/directions?destination=%E6%B5%B7%E5%8F%8B%E5%8D%81%E5%85%A8%E6%8E%92%E9%AA%A8+%E8%87%BA%E5%8C%97%E5%B8%82%E5%A3%AB%E6%9E%97%E5%8D%80%E5%A4%A7%E6%9D%B1%E8%B7%AF49%E8%99%9F&mode=walking"
+    },
+    {
+      "id": "slm-p0012",
+      "name": "忠誠號蚵仔煎",
+      "address": {
+        "value": "臺北市士林區大東路15之32號",
+        "evidenceState": "historical_confirmation",
+        "sourceRefs": [
+          "src-legacy-map",
+          "src-address-confirmations",
+          "src-link-021",
+          "src-link-022"
+        ],
+        "observedOn": "2026-10-27",
+        "reviewAfter": "2026-11-26"
+      },
+      "googlePlaceId": {
+        "value": null,
+        "evidenceState": "unknown",
+        "sourceRefs": [],
+        "observedOn": null,
+        "reviewAfter": null
+      },
+      "geo": {
+        "value": null,
+        "evidenceState": "unknown",
+        "sourceRefs": [],
+        "observedOn": null,
+        "reviewAfter": null
+      },
+      "storefrontDescription": {
+        "value": null,
+        "evidenceState": "unknown"
+      },
+      "listingMatch": "name_and_address",
+      "listingMatchCheckedOn": "2026-12-18",
+      "listingMatchIsCurrentConfirmation": false,
+      "coLocatedRecords": [],
+      "sourceRefs": [
+        "src-legacy-map",
+        "src-address-confirmations",
+        "src-link-021",
+        "src-link-022"
+      ],
+      "google": "https://www.google.com/maps/dir/?api=1&destination=%E5%BF%A0%E8%AA%A0%E8%99%9F%E8%9A%B5%E4%BB%94%E7%85%8E+%E8%87%BA%E5%8C%97%E5%B8%82%E5%A3%AB%E6%9E%97%E5%8D%80%E5%A4%A7%E6%9D%B1%E8%B7%AF15%E4%B9%8B32%E8%99%9F&travelmode=walking&dir_action=navigate",
+      "apple": "https://maps.apple.com/directions?destination=%E5%BF%A0%E8%AA%A0%E8%99%9F%E8%9A%B5%E4%BB%94%E7%85%8E+%E8%87%BA%E5%8C%97%E5%B8%82%E5%A3%AB%E6%9E%97%E5%8D%80%E5%A4%A7%E6%9D%B1%E8%B7%AF15%E4%B9%8B32%E8%99%9F&mode=walking"
+    },
+    {
+      "id": "slm-p0013",
+      "name": "王子起司馬鈴薯",
+      "address": {
+        "value": "臺北市士林區基河路1號",
+        "evidenceState": "historical_confirmation",
+        "sourceRefs": [
+          "src-legacy-map",
+          "src-address-confirmations",
+          "src-link-023",
+          "src-link-024",
+          "src-link-025"
+        ],
+        "observedOn": "2026-10-27",
+        "reviewAfter": "2026-11-26"
+      },
+      "googlePlaceId": {
+        "value": "ChIJRWVo-K-uQjQR7BzO1JBMPKI",
+        "evidenceState": "published_source",
+        "sourceRefs": [
+          "src-reviewed-identifier-slm-p0013-20261218"
+        ],
+        "observedOn": null,
+        "reviewAfter": null,
+        "checkedOn": "2026-12-18",
+        "sourcePublishedOn": null
+      },
+      "geo": {
+        "value": null,
+        "evidenceState": "unknown",
+        "sourceRefs": [],
+        "observedOn": null,
+        "reviewAfter": null
+      },
+      "storefrontDescription": {
+        "value": null,
+        "evidenceState": "unknown"
+      },
+      "listingMatch": "name_and_address",
+      "listingMatchCheckedOn": "2026-12-18",
+      "listingMatchIsCurrentConfirmation": false,
+      "coLocatedRecords": [
+        {
+          "id": "slm-p0005",
+          "name": "家鄉碳烤雞排",
+          "address": "臺北市士林區基河路1號"
+        },
+        {
+          "id": "slm-p0026",
+          "name": "7-ELEVEN 新福慶門市",
+          "address": "臺北市士林區基河路1號1樓"
+        }
+      ],
+      "sourceRefs": [
+        "src-legacy-map",
+        "src-address-confirmations",
+        "src-link-023",
+        "src-link-024",
+        "src-link-025",
+        "src-reviewed-identifier-slm-p0013-20261218"
+      ],
+      "google": "https://www.google.com/maps/dir/?api=1&destination=%E7%8E%8B%E5%AD%90%E8%B5%B7%E5%8F%B8%E9%A6%AC%E9%88%B4%E8%96%AF+%E8%87%BA%E5%8C%97%E5%B8%82%E5%A3%AB%E6%9E%97%E5%8D%80%E5%9F%BA%E6%B2%B3%E8%B7%AF1%E8%99%9F&travelmode=walking&dir_action=navigate&destination_place_id=ChIJRWVo-K-uQjQR7BzO1JBMPKI",
+      "apple": "https://maps.apple.com/directions?destination=%E7%8E%8B%E5%AD%90%E8%B5%B7%E5%8F%B8%E9%A6%AC%E9%88%B4%E8%96%AF+%E8%87%BA%E5%8C%97%E5%B8%82%E5%A3%AB%E6%9E%97%E5%8D%80%E5%9F%BA%E6%B2%B3%E8%B7%AF1%E8%99%9F&mode=walking"
+    },
+    {
+      "id": "slm-p0014",
+      "name": "花藏雪",
+      "address": {
+        "value": "臺北市士林區大北路27號",
+        "evidenceState": "historical_confirmation",
+        "sourceRefs": [
+          "src-legacy-map",
+          "src-address-confirmations",
+          "src-link-026",
+          "src-link-027",
+          "src-link-028"
+        ],
+        "observedOn": "2026-10-27",
+        "reviewAfter": "2026-11-26"
+      },
+      "googlePlaceId": {
+        "value": null,
+        "evidenceState": "unknown",
+        "sourceRefs": [],
+        "observedOn": null,
+        "reviewAfter": null
+      },
+      "geo": {
+        "value": null,
+        "evidenceState": "unknown",
+        "sourceRefs": [],
+        "observedOn": null,
+        "reviewAfter": null
+      },
+      "storefrontDescription": {
+        "value": null,
+        "evidenceState": "unknown"
+      },
+      "listingMatch": "name_and_address",
+      "listingMatchCheckedOn": "2026-12-18",
+      "listingMatchIsCurrentConfirmation": false,
+      "coLocatedRecords": [],
+      "sourceRefs": [
+        "src-legacy-map",
+        "src-address-confirmations",
+        "src-link-026",
+        "src-link-027",
+        "src-link-028"
+      ],
+      "google": "https://www.google.com/maps/dir/?api=1&destination=%E8%8A%B1%E8%97%8F%E9%9B%AA+%E6%89%8B%E4%BD%9C%E9%9B%AA%E6%B0%B7+%E8%87%BA%E5%8C%97%E5%B8%82%E5%A3%AB%E6%9E%97%E5%8D%80%E5%A4%A7%E5%8C%97%E8%B7%AF27%E8%99%9F&travelmode=walking&dir_action=navigate",
+      "apple": "https://maps.apple.com/directions?destination=%E8%8A%B1%E8%97%8F%E9%9B%AA+%E6%89%8B%E4%BD%9C%E9%9B%AA%E6%B0%B7+%E8%87%BA%E5%8C%97%E5%B8%82%E5%A3%AB%E6%9E%97%E5%8D%80%E5%A4%A7%E5%8C%97%E8%B7%AF27%E8%99%9F&mode=walking"
+    },
+    {
+      "id": "slm-p0015",
+      "name": "等等燒",
+      "address": {
+        "value": "臺北市士林區大南路84號廟口商圈15號",
+        "evidenceState": "historical_confirmation",
+        "sourceRefs": [
+          "src-legacy-map",
+          "src-address-confirmations",
+          "src-link-029",
+          "src-link-030",
+          "src-link-031"
+        ],
+        "observedOn": "2026-10-27",
+        "reviewAfter": "2026-11-26"
+      },
+      "googlePlaceId": {
+        "value": null,
+        "evidenceState": "unknown",
+        "sourceRefs": [],
+        "observedOn": null,
+        "reviewAfter": null
+      },
+      "geo": {
+        "value": null,
+        "evidenceState": "unknown",
+        "sourceRefs": [],
+        "observedOn": null,
+        "reviewAfter": null
+      },
+      "storefrontDescription": {
+        "value": null,
+        "evidenceState": "unknown"
+      },
+      "listingMatch": "name_and_address",
+      "listingMatchCheckedOn": "2026-12-18",
+      "listingMatchIsCurrentConfirmation": false,
+      "coLocatedRecords": [],
+      "sourceRefs": [
+        "src-legacy-map",
+        "src-address-confirmations",
+        "src-link-029",
+        "src-link-030",
+        "src-link-031"
+      ],
+      "google": "https://www.google.com/maps/dir/?api=1&destination=%E7%AD%89%E7%AD%89%E7%87%92+%E5%A3%AB%E6%9E%97%E5%BA%97+%E8%87%BA%E5%8C%97%E5%B8%82%E5%A3%AB%E6%9E%97%E5%8D%80%E5%A4%A7%E5%8D%97%E8%B7%AF84%E8%99%9F%E5%BB%9F%E5%8F%A3%E5%95%86%E5%9C%8815%E8%99%9F&travelmode=walking&dir_action=navigate",
+      "apple": "https://maps.apple.com/directions?destination=%E7%AD%89%E7%AD%89%E7%87%92+%E5%A3%AB%E6%9E%97%E5%BA%97+%E8%87%BA%E5%8C%97%E5%B8%82%E5%A3%AB%E6%9E%97%E5%8D%80%E5%A4%A7%E5%8D%97%E8%B7%AF84%E8%99%9F%E5%BB%9F%E5%8F%A3%E5%95%86%E5%9C%8815%E8%99%9F&mode=walking"
+    }
+  ]
+}

@@ -1,0 +1,6106 @@
+{
+  "generatedOn": "2026-12-21",
+  "method": "Only exact record SHA-256 matches; no historical values inferred from current records.",
+  "events": [
+    {
+      "eventId": "evt-web-20261218-slm-p0001",
+      "previousSha256": "047d7fd1ba011b2a4d7406a9004592bdef74ce0b83d12f51d4a7e821ca5c49fc",
+      "resultSha256": "e89160c0b1c4fb9de072b6d8a46927f7b0920faf0f818cf5c3e6719ccdde0462",
+      "before": null,
+      "after": {
+        "snapshotOrigin": "outputs/shilin-business-research-20261218/catalog/v1/places.json",
+        "fields": {
+          "openingHours": {
+            "value": {
+              "timeZone": "Asia/Taipei",
+              "weekly": [
+                {
+                  "dayOfWeek": 1,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "15:30",
+                      "closes": "23:30",
+                      "endsNextDay": false
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 2,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "15:30",
+                      "closes": "23:30",
+                      "endsNextDay": false
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 3,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "15:30",
+                      "closes": "23:30",
+                      "endsNextDay": false
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 4,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "15:30",
+                      "closes": "23:30",
+                      "endsNextDay": false
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 5,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "15:30",
+                      "closes": "23:30",
+                      "endsNextDay": false
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 6,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "15:30",
+                      "closes": "23:30",
+                      "endsNextDay": false
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 7,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "15:30",
+                      "closes": "23:30",
+                      "endsNextDay": false
+                    }
+                  ]
+                }
+              ],
+              "exceptions": [],
+              "unknownDays": []
+            },
+            "evidenceState": "published_source",
+            "sourceRefs": [
+              "src-web-20261218-ahui-carol",
+              "src-web-20261218-ahui-darren"
+            ],
+            "observedOn": null,
+            "reviewAfter": "2026-07-22",
+            "checkedOn": "2026-12-18",
+            "sourcePublishedOn": "2026-07-08",
+            "coverage": "complete_schedule",
+            "notes": "採兩篇2026年對到大南路52號的報導；政府2024年舊頁23:00未當現況。未確認臨時公休。"
+          },
+          "prices": {
+            "value": null,
+            "evidenceState": "unknown",
+            "sourceRefs": [],
+            "observedOn": null,
+            "reviewAfter": null
+          },
+          "paymentMethods": {
+            "value": [
+              "cash"
+            ],
+            "evidenceState": "published_source",
+            "sourceRefs": [
+              "src-web-20261218-ahui-carol",
+              "src-web-20261218-ahui-darren"
+            ],
+            "observedOn": null,
+            "reviewAfter": "2026-08-07",
+            "checkedOn": "2026-12-18",
+            "sourcePublishedOn": "2026-07-08",
+            "coverage": "known_methods_only",
+            "notes": "各來源都支持現金；現金限定與多元支付說法不一致，未填任何未確認的電子支付品牌。"
+          },
+          "regularClosures": null
+        },
+        "googlePlaceId": {
+          "value": null,
+          "evidenceState": "unknown",
+          "sourceRefs": [],
+          "observedOn": null,
+          "reviewAfter": null
+        }
+      }
+    },
+    {
+      "eventId": "evt-web-20261218-slm-p0002",
+      "previousSha256": "d5bf48e64292e8d17327b2c5eac6384472b4ec5df218d5e0dd3f1e3f56f58828",
+      "resultSha256": "4b27d7b8343e543a1ccca648ce9365b652a399e13a217a1dfb7e1b5259fc2aaf",
+      "before": null,
+      "after": {
+        "snapshotOrigin": "outputs/shilin-business-research-20261218/catalog/v1/places.json",
+        "fields": {
+          "openingHours": {
+            "value": null,
+            "evidenceState": "unknown",
+            "sourceRefs": [],
+            "observedOn": null,
+            "reviewAfter": null
+          },
+          "prices": {
+            "value": null,
+            "evidenceState": "unknown",
+            "sourceRefs": [],
+            "observedOn": null,
+            "reviewAfter": null
+          },
+          "paymentMethods": {
+            "value": null,
+            "evidenceState": "unknown",
+            "sourceRefs": [],
+            "observedOn": null,
+            "reviewAfter": null
+          },
+          "regularClosures": null
+        },
+        "googlePlaceId": {
+          "value": null,
+          "evidenceState": "unknown",
+          "sourceRefs": [],
+          "observedOn": null,
+          "reviewAfter": null
+        }
+      }
+    },
+    {
+      "eventId": "evt-web-20261218-slm-p0003",
+      "previousSha256": "9e47b44c5455040409144e9d565ae84a3733ce5c0ec1b0406a7509f7acfcfa7e",
+      "resultSha256": "6395791c8a6e38e310102f3f4566994189ceabea696cb6f5dd5b039db9ae6a52",
+      "before": null,
+      "after": {
+        "snapshotOrigin": "outputs/shilin-business-research-20261218/catalog/v1/places.json",
+        "fields": {
+          "openingHours": {
+            "value": {
+              "timeZone": "Asia/Taipei",
+              "weekly": [
+                {
+                  "dayOfWeek": 1,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "16:30",
+                      "closes": "23:30",
+                      "endsNextDay": false
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 2,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "16:30",
+                      "closes": "23:30",
+                      "endsNextDay": false
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 3,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "16:30",
+                      "closes": "23:30",
+                      "endsNextDay": false
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 5,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "16:30",
+                      "closes": "23:30",
+                      "endsNextDay": false
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 6,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "16:30",
+                      "closes": "23:30",
+                      "endsNextDay": false
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 7,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "16:30",
+                      "closes": "23:30",
+                      "endsNextDay": false
+                    }
+                  ]
+                }
+              ],
+              "exceptions": [],
+              "unknownDays": [
+                4
+              ]
+            },
+            "evidenceState": "published_source",
+            "sourceRefs": [
+              "src-web-20261218-good-city",
+              "src-web-20261218-good-michelin",
+              "src-web-20261218-good-tvbs"
+            ],
+            "observedOn": null,
+            "reviewAfter": null,
+            "checkedOn": "2026-12-18",
+            "sourcePublishedOn": null,
+            "coverage": "partial_schedule",
+            "notes": "週四政府與食尚玩家寫公休，米其林寫營業，該日保留unknownDays，不當成已確認休息或開門。"
+          },
+          "prices": {
+            "value": [
+              {
+                "itemName": "涼麵（小）",
+                "currency": "TWD",
+                "amount": 60,
+                "unit": "碗",
+                "channel": "in_store"
+              },
+              {
+                "itemName": "涼麵（大）",
+                "currency": "TWD",
+                "amount": 75,
+                "unit": "碗",
+                "channel": "in_store"
+              },
+              {
+                "itemName": "味噌湯加蛋",
+                "currency": "TWD",
+                "amount": 45,
+                "unit": "碗",
+                "channel": "in_store"
+              }
+            ],
+            "evidenceState": "published_source",
+            "sourceRefs": [
+              "src-web-20261218-good-whitney",
+              "src-web-20261218-good-tvbs"
+            ],
+            "observedOn": "2026-03-27",
+            "reviewAfter": "2026-04-26",
+            "checkedOn": "2026-12-18",
+            "sourcePublishedOn": "2026-05-05",
+            "coverage": "price_examples",
+            "notes": "用餐日期取食記明載2026-03-27；為歷史門市價目範例，未保證目前售價。"
+          },
+          "paymentMethods": {
+            "value": [
+              "cash"
+            ],
+            "evidenceState": "published_source",
+            "sourceRefs": [
+              "src-web-20261218-good-michelin"
+            ],
+            "observedOn": null,
+            "reviewAfter": null,
+            "checkedOn": "2026-12-18",
+            "sourcePublishedOn": null,
+            "coverage": "reported_cash_only",
+            "notes": "米其林明列cash only；頁面未提供此欄更新日，未當成現場確認。"
+          },
+          "regularClosures": null
+        },
+        "googlePlaceId": {
+          "value": null,
+          "evidenceState": "unknown",
+          "sourceRefs": [],
+          "observedOn": null,
+          "reviewAfter": null
+        }
+      }
+    },
+    {
+      "eventId": "evt-web-20261218-slm-p0004",
+      "previousSha256": "f6f4df9632b8929501637c9a73039df9e73caf65c0157a53a923578a6e880c42",
+      "resultSha256": "db5ba0d8377fac86c70544d349baf550038e1fc0a94a2c464ce2d93993cbb5aa",
+      "before": null,
+      "after": {
+        "snapshotOrigin": "outputs/shilin-business-research-20261218/catalog/v1/places.json",
+        "fields": {
+          "openingHours": {
+            "value": {
+              "timeZone": "Asia/Taipei",
+              "weekly": [
+                {
+                  "dayOfWeek": 3,
+                  "closed": true,
+                  "intervals": []
+                }
+              ],
+              "exceptions": [],
+              "unknownDays": [
+                1,
+                2,
+                4,
+                5,
+                6,
+                7
+              ]
+            },
+            "evidenceState": "published_source",
+            "sourceRefs": [
+              "src-web-20261218-zhong-michelin",
+              "src-web-20261218-zhong-girls"
+            ],
+            "observedOn": null,
+            "reviewAfter": "2026-08-12",
+            "checkedOn": "2026-12-18",
+            "sourcePublishedOn": "2026-07-29",
+            "coverage": "partial_schedule",
+            "notes": "共同支持週三休；米其林有分平假日14或15點開、20或21點收，食記15–21點，未能排除變更，未填其他六天。"
+          },
+          "prices": {
+            "value": [
+              {
+                "itemName": "高麗菜生煎包",
+                "currency": "TWD",
+                "amount": 20,
+                "unit": "顆",
+                "channel": "in_store"
+              },
+              {
+                "itemName": "鮮肉生煎包",
+                "currency": "TWD",
+                "amount": 20,
+                "unit": "顆",
+                "channel": "in_store"
+              }
+            ],
+            "evidenceState": "published_source",
+            "sourceRefs": [
+              "src-web-20261218-zhong-girls",
+              "src-web-20261218-zhong-k"
+            ],
+            "observedOn": null,
+            "reviewAfter": "2026-08-28",
+            "checkedOn": "2026-12-18",
+            "sourcePublishedOn": "2026-07-29",
+            "coverage": "price_examples",
+            "notes": "兩篇2026年同地址食記一致；沒有將其他店家的25元價格套入。"
+          },
+          "paymentMethods": {
+            "value": [
+              "cash"
+            ],
+            "evidenceState": "published_source",
+            "sourceRefs": [
+              "src-web-20261218-zhong-michelin"
+            ],
+            "observedOn": null,
+            "reviewAfter": null,
+            "checkedOn": "2026-12-18",
+            "sourcePublishedOn": null,
+            "coverage": "reported_cash_only",
+            "notes": "米其林明列只接受現金，該欄更新日期不明。"
+          },
+          "regularClosures": null
+        },
+        "googlePlaceId": {
+          "value": null,
+          "evidenceState": "unknown",
+          "sourceRefs": [],
+          "observedOn": null,
+          "reviewAfter": null
+        }
+      }
+    },
+    {
+      "eventId": "evt-web-20261218-slm-p0005",
+      "previousSha256": "d578d16b6e291b3861bd3a908b8d3a3ecb5b17ce9444b1c987b6db13b5e501f1",
+      "resultSha256": "c8157fd2c4bb9e614e91de17e33ac0be74a340e4f353dc17cae7ffea975326ed",
+      "before": null,
+      "after": {
+        "snapshotOrigin": "outputs/shilin-business-research-20261218/catalog/v1/places.json",
+        "fields": {
+          "openingHours": {
+            "value": {
+              "timeZone": "Asia/Taipei",
+              "weekly": [
+                {
+                  "dayOfWeek": 1,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "16:00",
+                      "closes": "00:00",
+                      "endsNextDay": true
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 2,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "16:00",
+                      "closes": "00:00",
+                      "endsNextDay": true
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 3,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "16:00",
+                      "closes": "00:00",
+                      "endsNextDay": true
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 4,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "16:00",
+                      "closes": "00:00",
+                      "endsNextDay": true
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 5,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "16:00",
+                      "closes": "00:00",
+                      "endsNextDay": true
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 6,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "16:00",
+                      "closes": "00:00",
+                      "endsNextDay": true
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 7,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "16:00",
+                      "closes": "00:00",
+                      "endsNextDay": true
+                    }
+                  ]
+                }
+              ],
+              "exceptions": [],
+              "unknownDays": []
+            },
+            "evidenceState": "published_source",
+            "sourceRefs": [
+              "src-web-20261218-home-andy",
+              "src-web-20261218-home-lupanda",
+              "src-web-20261218-home-nownews"
+            ],
+            "observedOn": null,
+            "reviewAfter": "2026-04-29",
+            "checkedOn": "2026-12-18",
+            "sourcePublishedOn": "2026-04-15",
+            "coverage": "complete_schedule",
+            "notes": "近期同地址報導一致16點到午夜；網路亦有00:30、17點開門的較舊或未註日期版本，未採入。"
+          },
+          "prices": {
+            "value": [
+              {
+                "itemName": "碳烤雞排",
+                "currency": "TWD",
+                "amount": 100,
+                "unit": "片",
+                "channel": "in_store"
+              }
+            ],
+            "evidenceState": "published_source",
+            "sourceRefs": [
+              "src-web-20261218-home-andy",
+              "src-web-20261218-home-lupanda"
+            ],
+            "observedOn": null,
+            "reviewAfter": "2026-05-15",
+            "checkedOn": "2026-12-18",
+            "sourcePublishedOn": "2026-04-15",
+            "coverage": "price_examples",
+            "notes": "對到基河路1號門市；未混用其他夜市或外送價格。"
+          },
+          "paymentMethods": {
+            "value": null,
+            "evidenceState": "unknown",
+            "sourceRefs": [],
+            "observedOn": null,
+            "reviewAfter": null
+          },
+          "regularClosures": null
+        },
+        "googlePlaceId": {
+          "value": null,
+          "evidenceState": "unknown",
+          "sourceRefs": [],
+          "observedOn": null,
+          "reviewAfter": null
+        }
+      }
+    },
+    {
+      "eventId": "evt-web-20261218-slm-p0006",
+      "previousSha256": "94fc236ef9db378f15e5b8b83c09938a6e4e480ce45ec3d6b2240d451480174b",
+      "resultSha256": "a6218d262473680aa412a35d588d97aa985969c4d9c3a449686456f541e6f5cb",
+      "before": null,
+      "after": {
+        "snapshotOrigin": "outputs/shilin-business-research-20261218/catalog/v1/places.json",
+        "fields": {
+          "openingHours": {
+            "value": {
+              "timeZone": "Asia/Taipei",
+              "weekly": [
+                {
+                  "dayOfWeek": 1,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "15:30",
+                      "closes": "00:00",
+                      "endsNextDay": true
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 2,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "15:30",
+                      "closes": "00:00",
+                      "endsNextDay": true
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 3,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "15:30",
+                      "closes": "00:00",
+                      "endsNextDay": true
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 4,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "15:30",
+                      "closes": "00:00",
+                      "endsNextDay": true
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 5,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "15:30",
+                      "closes": "00:00",
+                      "endsNextDay": true
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 6,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "15:30",
+                      "closes": "00:00",
+                      "endsNextDay": true
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 7,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "15:30",
+                      "closes": "00:00",
+                      "endsNextDay": true
+                    }
+                  ]
+                }
+              ],
+              "exceptions": [],
+              "unknownDays": []
+            },
+            "evidenceState": "published_source",
+            "sourceRefs": [
+              "src-web-20261218-home-andy",
+              "src-web-20261218-hot-baliman"
+            ],
+            "observedOn": null,
+            "reviewAfter": "2026-11-11",
+            "checkedOn": "2026-12-18",
+            "sourcePublishedOn": "2026-10-28",
+            "coverage": "complete_schedule",
+            "notes": "只採基河路115號店；15:30為來源概略開賣時間，臨時休假未知。"
+          },
+          "prices": {
+            "value": [
+              {
+                "itemName": "招牌豪大大雞排",
+                "currency": "TWD",
+                "amount": 95,
+                "unit": "片",
+                "channel": "in_store"
+              }
+            ],
+            "evidenceState": "published_source",
+            "sourceRefs": [
+              "src-web-20261218-hot-baliman"
+            ],
+            "observedOn": null,
+            "reviewAfter": "2026-11-27",
+            "checkedOn": "2026-12-18",
+            "sourcePublishedOn": "2026-10-28",
+            "coverage": "price_examples",
+            "notes": "來源明確指基河店95；脆皮雞排90及其他炸物是蘆洲菜單，不套用基河店。"
+          },
+          "paymentMethods": {
+            "value": [
+              "cash"
+            ],
+            "evidenceState": "published_source",
+            "sourceRefs": [
+              "src-web-20261218-hot-baliman"
+            ],
+            "observedOn": null,
+            "reviewAfter": "2026-11-27",
+            "checkedOn": "2026-12-18",
+            "sourcePublishedOn": "2026-10-28",
+            "coverage": "reported_cash_only",
+            "notes": "來源分店比較明載基河店只收現金。非親自向店家確認。"
+          },
+          "regularClosures": null
+        },
+        "googlePlaceId": {
+          "value": null,
+          "evidenceState": "unknown",
+          "sourceRefs": [],
+          "observedOn": null,
+          "reviewAfter": null
+        }
+      }
+    },
+    {
+      "eventId": "evt-web-20261218-slm-p0007",
+      "previousSha256": "4e8edb6884b7351d3d58b6100c264f9c5618b5cd1f85d6260a060e6bf1d44798",
+      "resultSha256": "e6286b9848d12935d379a7e5974759381f6df6db17649874c48a8e3179754291",
+      "before": null,
+      "after": {
+        "snapshotOrigin": "outputs/shilin-business-research-20261218/catalog/v1/places.json",
+        "fields": {
+          "openingHours": {
+            "value": null,
+            "evidenceState": "unknown",
+            "sourceRefs": [],
+            "observedOn": null,
+            "reviewAfter": null
+          },
+          "prices": {
+            "value": null,
+            "evidenceState": "unknown",
+            "sourceRefs": [],
+            "observedOn": null,
+            "reviewAfter": null
+          },
+          "paymentMethods": {
+            "value": null,
+            "evidenceState": "unknown",
+            "sourceRefs": [],
+            "observedOn": null,
+            "reviewAfter": null
+          },
+          "regularClosures": null
+        },
+        "googlePlaceId": {
+          "value": null,
+          "evidenceState": "unknown",
+          "sourceRefs": [],
+          "observedOn": null,
+          "reviewAfter": null
+        }
+      }
+    },
+    {
+      "eventId": "evt-web-20261218-slm-p0008",
+      "previousSha256": "b80813cf4028dcc47c477cce649a421f897d64ab3c5487b2393e6b82a26db029",
+      "resultSha256": "055000fa89e2c8a4f4230434348029d46dbe94703765fe14b94ce5ff8b85d0dc",
+      "before": null,
+      "after": {
+        "snapshotOrigin": "outputs/shilin-business-research-20261218/catalog/v1/places.json",
+        "fields": {
+          "openingHours": {
+            "value": {
+              "timeZone": "Asia/Taipei",
+              "weekly": [
+                {
+                  "dayOfWeek": 1,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "16:00",
+                      "closes": "00:00",
+                      "endsNextDay": true
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 2,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "16:00",
+                      "closes": "00:00",
+                      "endsNextDay": true
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 3,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "16:00",
+                      "closes": "00:00",
+                      "endsNextDay": true
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 4,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "16:00",
+                      "closes": "00:00",
+                      "endsNextDay": true
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 5,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "16:00",
+                      "closes": "00:00",
+                      "endsNextDay": true
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 6,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "16:00",
+                      "closes": "00:00",
+                      "endsNextDay": true
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 7,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "16:00",
+                      "closes": "00:00",
+                      "endsNextDay": true
+                    }
+                  ]
+                }
+              ],
+              "exceptions": [],
+              "unknownDays": []
+            },
+            "evidenceState": "published_source",
+            "sourceRefs": [
+              "src-web-20261218-fuzhou-openrice",
+              "src-web-20261218-fuzhou-tabelog"
+            ],
+            "observedOn": null,
+            "reviewAfter": null,
+            "checkedOn": "2026-12-18",
+            "sourcePublishedOn": null,
+            "coverage": "complete_schedule",
+            "notes": "兩個對到大南路45號的列表一致，皆未註該欄更新日期。"
+          },
+          "prices": {
+            "value": null,
+            "evidenceState": "unknown",
+            "sourceRefs": [],
+            "observedOn": null,
+            "reviewAfter": null
+          },
+          "paymentMethods": {
+            "value": [
+              "cash"
+            ],
+            "evidenceState": "published_source",
+            "sourceRefs": [
+              "src-web-20261218-fuzhou-openrice"
+            ],
+            "observedOn": null,
+            "reviewAfter": null,
+            "checkedOn": "2026-12-18",
+            "sourcePublishedOn": null,
+            "coverage": "known_methods_only",
+            "notes": "OpenRice明列現金；未據未註日期的列表推定其他電子付款不可用。"
+          },
+          "regularClosures": null
+        },
+        "googlePlaceId": {
+          "value": null,
+          "evidenceState": "unknown",
+          "sourceRefs": [],
+          "observedOn": null,
+          "reviewAfter": null
+        }
+      }
+    },
+    {
+      "eventId": "evt-web-20261218-slm-p0009",
+      "previousSha256": "713218128e94ccf42a45a0e9ab793818f67af64dbb6137121e93d3278484ef95",
+      "resultSha256": "88a2282bfce8d910450917cbdf6bd8c98f5bd41053f1b28e187e68a8997960ec",
+      "before": null,
+      "after": {
+        "snapshotOrigin": "outputs/shilin-business-research-20261218/catalog/v1/places.json",
+        "fields": {
+          "openingHours": {
+            "value": null,
+            "evidenceState": "unknown",
+            "sourceRefs": [],
+            "observedOn": null,
+            "reviewAfter": null
+          },
+          "prices": {
+            "value": [
+              {
+                "itemName": "新鮮芒果雪片",
+                "currency": "TWD",
+                "amount": 170,
+                "unit": "份",
+                "channel": "in_store",
+                "seasonal": true
+              }
+            ],
+            "evidenceState": "published_source",
+            "sourceRefs": [
+              "src-web-20261218-home-andy"
+            ],
+            "observedOn": null,
+            "reviewAfter": null,
+            "checkedOn": "2026-12-18",
+            "sourcePublishedOn": null,
+            "coverage": "price_examples",
+            "notes": "只採實吃文章文字明載的門市範例；未確認實訪日期，季節限定不代表12月仍販售。"
+          },
+          "paymentMethods": {
+            "value": [
+              "cash"
+            ],
+            "evidenceState": "published_source",
+            "sourceRefs": [
+              "src-web-20261218-xin-openrice"
+            ],
+            "observedOn": null,
+            "reviewAfter": null,
+            "checkedOn": "2026-12-18",
+            "sourcePublishedOn": null,
+            "coverage": "known_methods_only",
+            "notes": "可讀取付款欄列現金，沒有把其他未列出的方法當成不接受。"
+          },
+          "regularClosures": null
+        },
+        "googlePlaceId": {
+          "value": null,
+          "evidenceState": "unknown",
+          "sourceRefs": [],
+          "observedOn": null,
+          "reviewAfter": null
+        }
+      }
+    },
+    {
+      "eventId": "evt-web-20261218-slm-p0010",
+      "previousSha256": "6e7fcabe32bae90e62383456b14729db95db83dddf056a4f4db55e545dc217df",
+      "resultSha256": "2fd93c17f026ec417163c3e5fb84ae8018f87897c915e0350865e1b43878e37c",
+      "before": null,
+      "after": {
+        "snapshotOrigin": "outputs/shilin-business-research-20261218/catalog/v1/places.json",
+        "fields": {
+          "openingHours": {
+            "value": null,
+            "evidenceState": "unknown",
+            "sourceRefs": [],
+            "observedOn": null,
+            "reviewAfter": null
+          },
+          "prices": {
+            "value": null,
+            "evidenceState": "unknown",
+            "sourceRefs": [],
+            "observedOn": null,
+            "reviewAfter": null
+          },
+          "paymentMethods": {
+            "value": null,
+            "evidenceState": "unknown",
+            "sourceRefs": [],
+            "observedOn": null,
+            "reviewAfter": null
+          },
+          "regularClosures": null
+        },
+        "googlePlaceId": {
+          "value": null,
+          "evidenceState": "unknown",
+          "sourceRefs": [],
+          "observedOn": null,
+          "reviewAfter": null
+        }
+      }
+    },
+    {
+      "eventId": "evt-web-20261218-slm-p0011",
+      "previousSha256": "c923c304cd7e806b343adf60e5569f988e2f0c5d805c6092a68526a3809dcc8d",
+      "resultSha256": "3d511a07405af9639bdae11de1f24a148c2d4112c0450e18be059e6af2298a1c",
+      "before": null,
+      "after": {
+        "snapshotOrigin": "outputs/shilin-business-research-20261218/catalog/v1/places.json",
+        "fields": {
+          "openingHours": {
+            "value": {
+              "timeZone": "Asia/Taipei",
+              "weekly": [
+                {
+                  "dayOfWeek": 1,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "15:00",
+                      "closes": "00:00",
+                      "endsNextDay": true
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 2,
+                  "closed": true,
+                  "intervals": []
+                },
+                {
+                  "dayOfWeek": 3,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "15:00",
+                      "closes": "00:00",
+                      "endsNextDay": true
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 4,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "15:00",
+                      "closes": "00:00",
+                      "endsNextDay": true
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 5,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "15:00",
+                      "closes": "00:00",
+                      "endsNextDay": true
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 6,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "15:00",
+                      "closes": "00:00",
+                      "endsNextDay": true
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 7,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "15:00",
+                      "closes": "00:00",
+                      "endsNextDay": true
+                    }
+                  ]
+                }
+              ],
+              "exceptions": [],
+              "unknownDays": []
+            },
+            "evidenceState": "published_source",
+            "sourceRefs": [
+              "src-web-20261218-hai-udn",
+              "src-web-20261218-hai-openrice",
+              "src-web-20261218-hai-claire"
+            ],
+            "observedOn": null,
+            "reviewAfter": "2026-11-19",
+            "checkedOn": "2026-12-18",
+            "sourcePublishedOn": "2026-11-05",
+            "coverage": "complete_schedule",
+            "notes": "近期媒體及同址列表一致；臨時休假未確認。"
+          },
+          "prices": {
+            "value": [
+              {
+                "itemName": "十全藥燉排骨",
+                "currency": "TWD",
+                "amount": 110,
+                "unit": "碗",
+                "channel": "in_store"
+              },
+              {
+                "itemName": "十全藥燉肋排",
+                "currency": "TWD",
+                "amount": 120,
+                "unit": "碗",
+                "channel": "in_store"
+              },
+              {
+                "itemName": "十全藥燉雞腿",
+                "currency": "TWD",
+                "amount": 120,
+                "unit": "碗",
+                "channel": "in_store"
+              },
+              {
+                "itemName": "十全藥燉羊排",
+                "currency": "TWD",
+                "amount": 180,
+                "unit": "碗",
+                "channel": "in_store"
+              }
+            ],
+            "evidenceState": "published_source",
+            "sourceRefs": [
+              "src-web-20261218-hai-claire"
+            ],
+            "observedOn": null,
+            "reviewAfter": "2026-04-27",
+            "checkedOn": "2026-12-18",
+            "sourcePublishedOn": "2026-03-28",
+            "coverage": "price_examples",
+            "notes": "文章明載之門市品項範例；不是完整菜單，也不是今日報價。"
+          },
+          "paymentMethods": {
+            "value": [
+              "cash"
+            ],
+            "evidenceState": "published_source",
+            "sourceRefs": [
+              "src-web-20261218-hai-openrice"
+            ],
+            "observedOn": null,
+            "reviewAfter": null,
+            "checkedOn": "2026-12-18",
+            "sourcePublishedOn": null,
+            "coverage": "known_methods_only",
+            "notes": "付款欄列現金，更新日期不明；不推定現金限定。"
+          },
+          "regularClosures": null
+        },
+        "googlePlaceId": {
+          "value": null,
+          "evidenceState": "unknown",
+          "sourceRefs": [],
+          "observedOn": null,
+          "reviewAfter": null
+        }
+      }
+    },
+    {
+      "eventId": "evt-web-20261218-slm-p0012",
+      "previousSha256": "4e841acff4acc7cc8222f269cfa7198c9f5000d4fd0950823e31ec9bf3a2169d",
+      "resultSha256": "f56117c2c31ae1afdf2f41bf4cbbd530899b941e631e7c6edfcc62a7017eafc3",
+      "before": null,
+      "after": {
+        "snapshotOrigin": "outputs/shilin-business-research-20261218/catalog/v1/places.json",
+        "fields": {
+          "openingHours": {
+            "value": null,
+            "evidenceState": "unknown",
+            "sourceRefs": [],
+            "observedOn": null,
+            "reviewAfter": null
+          },
+          "prices": {
+            "value": [
+              {
+                "itemName": "基隆天婦羅",
+                "currency": "TWD",
+                "amount": 60,
+                "unit": "份",
+                "channel": "in_store"
+              }
+            ],
+            "evidenceState": "published_source",
+            "sourceRefs": [
+              "src-web-20261218-loyal-afu"
+            ],
+            "observedOn": null,
+            "reviewAfter": "2026-09-25",
+            "checkedOn": "2026-12-18",
+            "sourcePublishedOn": "2026-08-26",
+            "coverage": "price_examples",
+            "notes": "只採文章文字能核對的60元；未讀到可確認的蚵仔煎門市價，未將Uber Eats 100元套入門市。"
+          },
+          "paymentMethods": {
+            "value": [
+              "cash"
+            ],
+            "evidenceState": "published_source",
+            "sourceRefs": [
+              "src-web-20261218-loyal-openrice"
+            ],
+            "observedOn": null,
+            "reviewAfter": null,
+            "checkedOn": "2026-12-18",
+            "sourcePublishedOn": null,
+            "coverage": "known_methods_only",
+            "notes": "現金有付款欄支持；LINE Pay說法不一致，未寫可用，也未寫現金限定。"
+          },
+          "regularClosures": null
+        },
+        "googlePlaceId": {
+          "value": null,
+          "evidenceState": "unknown",
+          "sourceRefs": [],
+          "observedOn": null,
+          "reviewAfter": null
+        }
+      }
+    },
+    {
+      "eventId": "evt-web-20261218-slm-p0013",
+      "previousSha256": "b575a3885a059cf47244b36f8cd4f5552d119f2c56ec5f9d389a7d302eda8622",
+      "resultSha256": "d0b5e170dbe20c77a02c402d7f70edc996aba913d5c4463d6d704b63a2de6acf",
+      "before": null,
+      "after": {
+        "snapshotOrigin": "outputs/shilin-business-research-20261218/catalog/v1/places.json",
+        "fields": {
+          "openingHours": {
+            "value": null,
+            "evidenceState": "unknown",
+            "sourceRefs": [],
+            "observedOn": null,
+            "reviewAfter": null
+          },
+          "prices": {
+            "value": [
+              {
+                "itemName": "王子綜合起司馬鈴薯",
+                "currency": "TWD",
+                "amount": 100,
+                "unit": "份",
+                "channel": "in_store"
+              }
+            ],
+            "evidenceState": "published_source",
+            "sourceRefs": [
+              "src-web-20261218-prince-tenjo"
+            ],
+            "observedOn": null,
+            "reviewAfter": "2026-03-17",
+            "checkedOn": "2026-12-18",
+            "sourcePublishedOn": "2026-02-15",
+            "coverage": "price_examples",
+            "notes": "只採基河路1號食記明確品項；80–100區間未拆成未確認的個別口味價。"
+          },
+          "paymentMethods": {
+            "value": null,
+            "evidenceState": "unknown",
+            "sourceRefs": [],
+            "observedOn": null,
+            "reviewAfter": null
+          },
+          "regularClosures": null
+        },
+        "googlePlaceId": {
+          "value": null,
+          "evidenceState": "unknown",
+          "sourceRefs": [],
+          "observedOn": null,
+          "reviewAfter": null
+        }
+      }
+    },
+    {
+      "eventId": "evt-web-20261218-slm-p0014",
+      "previousSha256": "71a014ff82eeb1e1175db7476b90e3e29837aa484390a34db3e5a7edb0cb04ed",
+      "resultSha256": "319ad71c375fa57a45f1e1602e34d07ab0d37ba096e8bb64274848928f864c71",
+      "before": null,
+      "after": {
+        "snapshotOrigin": "outputs/shilin-business-research-20261218/catalog/v1/places.json",
+        "fields": {
+          "openingHours": {
+            "value": {
+              "timeZone": "Asia/Taipei",
+              "weekly": [
+                {
+                  "dayOfWeek": 1,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "13:00",
+                      "closes": "21:00",
+                      "endsNextDay": false
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 2,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "13:00",
+                      "closes": "21:00",
+                      "endsNextDay": false
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 3,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "13:00",
+                      "closes": "21:00",
+                      "endsNextDay": false
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 4,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "13:00",
+                      "closes": "21:00",
+                      "endsNextDay": false
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 5,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "13:00",
+                      "closes": "21:00",
+                      "endsNextDay": false
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 6,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "13:00",
+                      "closes": "21:00",
+                      "endsNextDay": false
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 7,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "13:00",
+                      "closes": "21:00",
+                      "endsNextDay": false
+                    }
+                  ]
+                }
+              ],
+              "exceptions": [],
+              "unknownDays": []
+            },
+            "evidenceState": "published_source",
+            "sourceRefs": [
+              "src-web-20261218-flower-mirror",
+              "src-web-20261218-flower-wanteat"
+            ],
+            "observedOn": null,
+            "reviewAfter": "2026-10-01",
+            "checkedOn": "2026-12-18",
+            "sourcePublishedOn": "2026-09-17",
+            "coverage": "complete_schedule",
+            "notes": "13–21為2026-09-17轉載商家貼文列示例行時間；不定休，不能據例行時間保證某天營業。官方Facebook本次未成功直接開啟。"
+          },
+          "prices": {
+            "value": [
+              {
+                "itemName": "宇治金時雪",
+                "currency": "TWD",
+                "amount": 200,
+                "unit": "份",
+                "channel": "in_store",
+                "validFrom": "2026-03-20"
+              },
+              {
+                "itemName": "宇治金時雪霜",
+                "currency": "TWD",
+                "amount": 220,
+                "unit": "份",
+                "channel": "in_store",
+                "validFrom": "2026-03-20"
+              }
+            ],
+            "evidenceState": "published_source",
+            "sourceRefs": [
+              "src-web-20261218-flower-mirror"
+            ],
+            "observedOn": null,
+            "reviewAfter": "2026-04-17",
+            "checkedOn": "2026-12-18",
+            "sourcePublishedOn": "2026-03-18",
+            "coverage": "price_examples",
+            "notes": "保存轉載的商家調價公告：自2026-03-20生效；不是官方原貼文直接確認，不採調價前160／180元。"
+          },
+          "paymentMethods": {
+            "value": null,
+            "evidenceState": "unknown",
+            "sourceRefs": [],
+            "observedOn": null,
+            "reviewAfter": null
+          },
+          "regularClosures": null
+        },
+        "googlePlaceId": {
+          "value": null,
+          "evidenceState": "unknown",
+          "sourceRefs": [],
+          "observedOn": null,
+          "reviewAfter": null
+        }
+      }
+    },
+    {
+      "eventId": "evt-web-20261218-slm-p0015",
+      "previousSha256": "a9492d8d2237a4cf0cee85b3f609019c94c1e936e09330b7607a392892956e49",
+      "resultSha256": "5c669730d49bfb3faa266a61c9181e06d439f4ded38ed36d2767e01db7f57b9e",
+      "before": null,
+      "after": {
+        "snapshotOrigin": "outputs/shilin-business-research-20261218/catalog/v1/places.json",
+        "fields": {
+          "openingHours": {
+            "value": null,
+            "evidenceState": "unknown",
+            "sourceRefs": [],
+            "observedOn": null,
+            "reviewAfter": null
+          },
+          "prices": {
+            "value": null,
+            "evidenceState": "unknown",
+            "sourceRefs": [],
+            "observedOn": null,
+            "reviewAfter": null
+          },
+          "paymentMethods": {
+            "value": [
+              "cash"
+            ],
+            "evidenceState": "published_source",
+            "sourceRefs": [
+              "src-web-20261218-deng-openrice"
+            ],
+            "observedOn": null,
+            "reviewAfter": null,
+            "checkedOn": "2026-12-18",
+            "sourcePublishedOn": null,
+            "coverage": "known_methods_only",
+            "notes": "列表付款欄列現金；Uber Eats線上付款不代表門市接受相同支付方式。"
+          },
+          "regularClosures": null
+        },
+        "googlePlaceId": {
+          "value": null,
+          "evidenceState": "unknown",
+          "sourceRefs": [],
+          "observedOn": null,
+          "reviewAfter": null
+        }
+      }
+    },
+    {
+      "eventId": "evt-maps-20261218-slm-p0001",
+      "previousSha256": "e89160c0b1c4fb9de072b6d8a46927f7b0920faf0f818cf5c3e6719ccdde0462",
+      "resultSha256": "7f6f980785ab3306943603a15c70b99035cab80322cedc64a9ea0a1204c63518",
+      "before": {
+        "snapshotOrigin": "outputs/shilin-business-research-20261218/catalog/v1/places.json",
+        "fields": {
+          "openingHours": {
+            "value": {
+              "timeZone": "Asia/Taipei",
+              "weekly": [
+                {
+                  "dayOfWeek": 1,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "15:30",
+                      "closes": "23:30",
+                      "endsNextDay": false
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 2,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "15:30",
+                      "closes": "23:30",
+                      "endsNextDay": false
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 3,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "15:30",
+                      "closes": "23:30",
+                      "endsNextDay": false
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 4,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "15:30",
+                      "closes": "23:30",
+                      "endsNextDay": false
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 5,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "15:30",
+                      "closes": "23:30",
+                      "endsNextDay": false
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 6,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "15:30",
+                      "closes": "23:30",
+                      "endsNextDay": false
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 7,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "15:30",
+                      "closes": "23:30",
+                      "endsNextDay": false
+                    }
+                  ]
+                }
+              ],
+              "exceptions": [],
+              "unknownDays": []
+            },
+            "evidenceState": "published_source",
+            "sourceRefs": [
+              "src-web-20261218-ahui-carol",
+              "src-web-20261218-ahui-darren"
+            ],
+            "observedOn": null,
+            "reviewAfter": "2026-07-22",
+            "checkedOn": "2026-12-18",
+            "sourcePublishedOn": "2026-07-08",
+            "coverage": "complete_schedule",
+            "notes": "採兩篇2026年對到大南路52號的報導；政府2024年舊頁23:00未當現況。未確認臨時公休。"
+          },
+          "prices": {
+            "value": null,
+            "evidenceState": "unknown",
+            "sourceRefs": [],
+            "observedOn": null,
+            "reviewAfter": null
+          },
+          "paymentMethods": {
+            "value": [
+              "cash"
+            ],
+            "evidenceState": "published_source",
+            "sourceRefs": [
+              "src-web-20261218-ahui-carol",
+              "src-web-20261218-ahui-darren"
+            ],
+            "observedOn": null,
+            "reviewAfter": "2026-08-07",
+            "checkedOn": "2026-12-18",
+            "sourcePublishedOn": "2026-07-08",
+            "coverage": "known_methods_only",
+            "notes": "各來源都支持現金；現金限定與多元支付說法不一致，未填任何未確認的電子支付品牌。"
+          },
+          "regularClosures": null
+        },
+        "googlePlaceId": {
+          "value": null,
+          "evidenceState": "unknown",
+          "sourceRefs": [],
+          "observedOn": null,
+          "reviewAfter": null
+        }
+      },
+      "after": {
+        "snapshotOrigin": "outputs/shilin-google-maps-review-20261218/catalog/v1/places.json",
+        "fields": {
+          "openingHours": {
+            "value": {
+              "timeZone": "Asia/Taipei",
+              "weekly": [
+                {
+                  "dayOfWeek": 1,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "15:30",
+                      "closes": "23:30",
+                      "endsNextDay": false
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 2,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "15:30",
+                      "closes": "23:30",
+                      "endsNextDay": false
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 3,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "15:30",
+                      "closes": "23:30",
+                      "endsNextDay": false
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 4,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "15:30",
+                      "closes": "23:30",
+                      "endsNextDay": false
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 5,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "15:30",
+                      "closes": "23:30",
+                      "endsNextDay": false
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 6,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "15:30",
+                      "closes": "23:30",
+                      "endsNextDay": false
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 7,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "15:30",
+                      "closes": "23:30",
+                      "endsNextDay": false
+                    }
+                  ]
+                }
+              ],
+              "exceptions": [],
+              "unknownDays": []
+            },
+            "evidenceState": "published_source",
+            "sourceRefs": [
+              "src-maps-20261218-slm-p0001"
+            ],
+            "observedOn": null,
+            "reviewAfter": null,
+            "checkedOn": "2026-12-18",
+            "sourcePublishedOn": null,
+            "coverage": "complete_schedule",
+            "notes": "Google 地圖刊載的一般時段，並非已確認每天都營業或今日會開門。固定公休另列，未找到可採用的官方公告即維持未知。"
+          },
+          "prices": {
+            "value": [
+              {
+                "itemName": "綜合麵線（小）",
+                "currency": "TWD",
+                "amount": 60,
+                "unit": "碗",
+                "channel": "in_store"
+              },
+              {
+                "itemName": "綜合麵線（大）",
+                "currency": "TWD",
+                "amount": 70,
+                "unit": "碗",
+                "channel": "in_store"
+              }
+            ],
+            "evidenceState": "published_source",
+            "sourceRefs": [
+              "src-maps-20261218-ahui-menu-photo"
+            ],
+            "observedOn": null,
+            "reviewAfter": null,
+            "checkedOn": "2026-12-18",
+            "sourcePublishedOn": null,
+            "coverage": "price_examples",
+            "notes": "Google 地圖菜單相簿第2張標「2026年3月」，價牌小60／大70。與2026年小60食記一致，另一40元文章仍保留於歷史查閱。照片標示月份不是可確認的拍攝日，現價仍須以店家公告為準。"
+          },
+          "paymentMethods": {
+            "value": [
+              "cash"
+            ],
+            "evidenceState": "published_source",
+            "sourceRefs": [
+              "src-maps-20261218-slm-p0001"
+            ],
+            "observedOn": null,
+            "reviewAfter": null,
+            "checkedOn": "2026-12-18",
+            "sourcePublishedOn": null,
+            "coverage": "known_methods_only",
+            "notes": "Google 地圖列只收現金，但政府及部分食記提及電子支付，排他性說法仍有歧異；只填已支持的現金，不填現金限定或未確認的支付品牌。"
+          },
+          "regularClosures": {
+            "value": null,
+            "evidenceState": "unknown",
+            "sourceRefs": [],
+            "observedOn": null,
+            "reviewAfter": null
+          }
+        },
+        "googlePlaceId": {
+          "value": null,
+          "evidenceState": "unknown",
+          "sourceRefs": [],
+          "observedOn": null,
+          "reviewAfter": null
+        }
+      }
+    },
+    {
+      "eventId": "evt-maps-20261218-slm-p0002",
+      "previousSha256": "4b27d7b8343e543a1ccca648ce9365b652a399e13a217a1dfb7e1b5259fc2aaf",
+      "resultSha256": "136b00a6f90f9888cacea631bee715e7ae82fb63b3f6f9849f4746945ebd60b4",
+      "before": {
+        "snapshotOrigin": "outputs/shilin-business-research-20261218/catalog/v1/places.json",
+        "fields": {
+          "openingHours": {
+            "value": null,
+            "evidenceState": "unknown",
+            "sourceRefs": [],
+            "observedOn": null,
+            "reviewAfter": null
+          },
+          "prices": {
+            "value": null,
+            "evidenceState": "unknown",
+            "sourceRefs": [],
+            "observedOn": null,
+            "reviewAfter": null
+          },
+          "paymentMethods": {
+            "value": null,
+            "evidenceState": "unknown",
+            "sourceRefs": [],
+            "observedOn": null,
+            "reviewAfter": null
+          },
+          "regularClosures": null
+        },
+        "googlePlaceId": {
+          "value": null,
+          "evidenceState": "unknown",
+          "sourceRefs": [],
+          "observedOn": null,
+          "reviewAfter": null
+        }
+      },
+      "after": {
+        "snapshotOrigin": "current validated catalog",
+        "fields": {
+          "openingHours": {
+            "value": {
+              "timeZone": "Asia/Taipei",
+              "weekly": [
+                {
+                  "dayOfWeek": 1,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "18:00",
+                      "closes": "22:00",
+                      "endsNextDay": false
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 2,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "18:00",
+                      "closes": "22:00",
+                      "endsNextDay": false
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 3,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "18:00",
+                      "closes": "22:00",
+                      "endsNextDay": false
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 4,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "18:00",
+                      "closes": "22:00",
+                      "endsNextDay": false
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 5,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "18:00",
+                      "closes": "22:30",
+                      "endsNextDay": false
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 6,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "17:00",
+                      "closes": "22:30",
+                      "endsNextDay": false
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 7,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "17:00",
+                      "closes": "22:00",
+                      "endsNextDay": false
+                    }
+                  ]
+                }
+              ],
+              "exceptions": [],
+              "unknownDays": []
+            },
+            "evidenceState": "published_source",
+            "sourceRefs": [
+              "src-maps-20261218-slm-p0002"
+            ],
+            "observedOn": null,
+            "reviewAfter": null,
+            "checkedOn": "2026-12-18",
+            "sourcePublishedOn": null,
+            "coverage": "complete_schedule",
+            "notes": "Google 地圖刊載的一般時段，並非已確認每天都營業或今日會開門。固定公休另列，未找到可採用的官方公告即維持未知。 店名另註公休日機動調整。"
+          },
+          "prices": {
+            "value": [
+              {
+                "itemName": "寒天Q棒",
+                "currency": "TWD",
+                "amount": 15,
+                "unit": "支",
+                "channel": "in_store"
+              }
+            ],
+            "evidenceState": "published_source",
+            "sourceRefs": [
+              "src-maps-20261218-agar-official-menu"
+            ],
+            "observedOn": null,
+            "reviewAfter": null,
+            "checkedOn": "2026-12-18",
+            "sourcePublishedOn": null,
+            "coverage": "price_examples",
+            "notes": "Google 地圖所連的官方菜單列每支15元，另寫買十送一及禮盒包裝+20；菜單未標生效／更新日，不宣稱今日向商家詢價確認。"
+          },
+          "paymentMethods": {
+            "value": [
+              "cash"
+            ],
+            "evidenceState": "published_source",
+            "sourceRefs": [
+              "src-maps-20261218-slm-p0002"
+            ],
+            "observedOn": null,
+            "reviewAfter": null,
+            "checkedOn": "2026-12-18",
+            "sourcePublishedOn": null,
+            "coverage": "reported_cash_only",
+            "notes": "Google 地圖簡介明列「只收現金」；記為平台刊載，未向店家確認；未列出電子支付品牌。"
+          },
+          "regularClosures": {
+            "value": null,
+            "evidenceState": "unknown",
+            "sourceRefs": [],
+            "observedOn": null,
+            "reviewAfter": null
+          }
+        },
+        "googlePlaceId": {
+          "value": null,
+          "evidenceState": "unknown",
+          "sourceRefs": [],
+          "observedOn": null,
+          "reviewAfter": null
+        }
+      }
+    },
+    {
+      "eventId": "evt-maps-20261218-slm-p0003",
+      "previousSha256": "6395791c8a6e38e310102f3f4566994189ceabea696cb6f5dd5b039db9ae6a52",
+      "resultSha256": "403bc6ab6a072100c02dcb5075f8266a29e3ee33e66e08eb853dd21e736dedb6",
+      "before": {
+        "snapshotOrigin": "outputs/shilin-business-research-20261218/catalog/v1/places.json",
+        "fields": {
+          "openingHours": {
+            "value": {
+              "timeZone": "Asia/Taipei",
+              "weekly": [
+                {
+                  "dayOfWeek": 1,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "16:30",
+                      "closes": "23:30",
+                      "endsNextDay": false
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 2,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "16:30",
+                      "closes": "23:30",
+                      "endsNextDay": false
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 3,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "16:30",
+                      "closes": "23:30",
+                      "endsNextDay": false
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 5,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "16:30",
+                      "closes": "23:30",
+                      "endsNextDay": false
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 6,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "16:30",
+                      "closes": "23:30",
+                      "endsNextDay": false
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 7,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "16:30",
+                      "closes": "23:30",
+                      "endsNextDay": false
+                    }
+                  ]
+                }
+              ],
+              "exceptions": [],
+              "unknownDays": [
+                4
+              ]
+            },
+            "evidenceState": "published_source",
+            "sourceRefs": [
+              "src-web-20261218-good-city",
+              "src-web-20261218-good-michelin",
+              "src-web-20261218-good-tvbs"
+            ],
+            "observedOn": null,
+            "reviewAfter": null,
+            "checkedOn": "2026-12-18",
+            "sourcePublishedOn": null,
+            "coverage": "partial_schedule",
+            "notes": "週四政府與食尚玩家寫公休，米其林寫營業，該日保留unknownDays，不當成已確認休息或開門。"
+          },
+          "prices": {
+            "value": [
+              {
+                "itemName": "涼麵（小）",
+                "currency": "TWD",
+                "amount": 60,
+                "unit": "碗",
+                "channel": "in_store"
+              },
+              {
+                "itemName": "涼麵（大）",
+                "currency": "TWD",
+                "amount": 75,
+                "unit": "碗",
+                "channel": "in_store"
+              },
+              {
+                "itemName": "味噌湯加蛋",
+                "currency": "TWD",
+                "amount": 45,
+                "unit": "碗",
+                "channel": "in_store"
+              }
+            ],
+            "evidenceState": "published_source",
+            "sourceRefs": [
+              "src-web-20261218-good-whitney",
+              "src-web-20261218-good-tvbs"
+            ],
+            "observedOn": "2026-03-27",
+            "reviewAfter": "2026-04-26",
+            "checkedOn": "2026-12-18",
+            "sourcePublishedOn": "2026-05-05",
+            "coverage": "price_examples",
+            "notes": "用餐日期取食記明載2026-03-27；為歷史門市價目範例，未保證目前售價。"
+          },
+          "paymentMethods": {
+            "value": [
+              "cash"
+            ],
+            "evidenceState": "published_source",
+            "sourceRefs": [
+              "src-web-20261218-good-michelin"
+            ],
+            "observedOn": null,
+            "reviewAfter": null,
+            "checkedOn": "2026-12-18",
+            "sourcePublishedOn": null,
+            "coverage": "reported_cash_only",
+            "notes": "米其林明列cash only；頁面未提供此欄更新日，未當成現場確認。"
+          },
+          "regularClosures": null
+        },
+        "googlePlaceId": {
+          "value": null,
+          "evidenceState": "unknown",
+          "sourceRefs": [],
+          "observedOn": null,
+          "reviewAfter": null
+        }
+      },
+      "after": {
+        "snapshotOrigin": "current validated catalog",
+        "fields": {
+          "openingHours": {
+            "value": {
+              "timeZone": "Asia/Taipei",
+              "weekly": [
+                {
+                  "dayOfWeek": 1,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "16:30",
+                      "closes": "23:30",
+                      "endsNextDay": false
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 2,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "16:30",
+                      "closes": "23:30",
+                      "endsNextDay": false
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 3,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "16:30",
+                      "closes": "23:30",
+                      "endsNextDay": false
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 5,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "16:30",
+                      "closes": "23:30",
+                      "endsNextDay": false
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 6,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "16:30",
+                      "closes": "23:30",
+                      "endsNextDay": false
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 7,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "16:30",
+                      "closes": "23:30",
+                      "endsNextDay": false
+                    }
+                  ]
+                }
+              ],
+              "exceptions": [],
+              "unknownDays": [
+                4
+              ]
+            },
+            "evidenceState": "published_source",
+            "sourceRefs": [
+              "src-maps-20261218-slm-p0003"
+            ],
+            "observedOn": null,
+            "reviewAfter": null,
+            "checkedOn": "2026-12-18",
+            "sourcePublishedOn": null,
+            "coverage": "partial_schedule",
+            "notes": "Google 地圖刊載的一般時段，並非已確認每天都營業或今日會開門。固定公休另列，未找到可採用的官方公告即維持未知。 地圖顯示「休息」的週四未轉成固定公休，該日時段未知。"
+          },
+          "prices": {
+            "value": [
+              {
+                "itemName": "涼麵（小）",
+                "currency": "TWD",
+                "amount": 60,
+                "unit": "碗",
+                "channel": "in_store"
+              },
+              {
+                "itemName": "涼麵（大）",
+                "currency": "TWD",
+                "amount": 75,
+                "unit": "碗",
+                "channel": "in_store"
+              },
+              {
+                "itemName": "味噌湯加蛋",
+                "currency": "TWD",
+                "amount": 45,
+                "unit": "碗",
+                "channel": "in_store"
+              }
+            ],
+            "evidenceState": "published_source",
+            "sourceRefs": [
+              "src-web-20261218-good-whitney",
+              "src-web-20261218-good-tvbs"
+            ],
+            "observedOn": "2026-03-27",
+            "reviewAfter": "2026-04-26",
+            "checkedOn": "2026-12-18",
+            "sourcePublishedOn": "2026-05-05",
+            "coverage": "price_examples",
+            "notes": "用餐日期取食記明載2026-03-27；為歷史門市價目範例，未保證目前售價。"
+          },
+          "paymentMethods": {
+            "value": [
+              "cash"
+            ],
+            "evidenceState": "published_source",
+            "sourceRefs": [
+              "src-maps-20261218-slm-p0003"
+            ],
+            "observedOn": null,
+            "reviewAfter": null,
+            "checkedOn": "2026-12-18",
+            "sourcePublishedOn": null,
+            "coverage": "reported_cash_only",
+            "notes": "Google 地圖簡介明列「只收現金」；記為平台刊載，未向店家確認；未列出電子支付品牌。"
+          },
+          "regularClosures": {
+            "value": null,
+            "evidenceState": "unknown",
+            "sourceRefs": [],
+            "observedOn": null,
+            "reviewAfter": null
+          }
+        },
+        "googlePlaceId": {
+          "value": null,
+          "evidenceState": "unknown",
+          "sourceRefs": [],
+          "observedOn": null,
+          "reviewAfter": null
+        }
+      }
+    },
+    {
+      "eventId": "evt-maps-20261218-slm-p0004",
+      "previousSha256": "db5ba0d8377fac86c70544d349baf550038e1fc0a94a2c464ce2d93993cbb5aa",
+      "resultSha256": "b7121a8116238c03d767671c913d028a3e46f6a036dc6d64ed34236ca09a985d",
+      "before": {
+        "snapshotOrigin": "outputs/shilin-business-research-20261218/catalog/v1/places.json",
+        "fields": {
+          "openingHours": {
+            "value": {
+              "timeZone": "Asia/Taipei",
+              "weekly": [
+                {
+                  "dayOfWeek": 3,
+                  "closed": true,
+                  "intervals": []
+                }
+              ],
+              "exceptions": [],
+              "unknownDays": [
+                1,
+                2,
+                4,
+                5,
+                6,
+                7
+              ]
+            },
+            "evidenceState": "published_source",
+            "sourceRefs": [
+              "src-web-20261218-zhong-michelin",
+              "src-web-20261218-zhong-girls"
+            ],
+            "observedOn": null,
+            "reviewAfter": "2026-08-12",
+            "checkedOn": "2026-12-18",
+            "sourcePublishedOn": "2026-07-29",
+            "coverage": "partial_schedule",
+            "notes": "共同支持週三休；米其林有分平假日14或15點開、20或21點收，食記15–21點，未能排除變更，未填其他六天。"
+          },
+          "prices": {
+            "value": [
+              {
+                "itemName": "高麗菜生煎包",
+                "currency": "TWD",
+                "amount": 20,
+                "unit": "顆",
+                "channel": "in_store"
+              },
+              {
+                "itemName": "鮮肉生煎包",
+                "currency": "TWD",
+                "amount": 20,
+                "unit": "顆",
+                "channel": "in_store"
+              }
+            ],
+            "evidenceState": "published_source",
+            "sourceRefs": [
+              "src-web-20261218-zhong-girls",
+              "src-web-20261218-zhong-k"
+            ],
+            "observedOn": null,
+            "reviewAfter": "2026-08-28",
+            "checkedOn": "2026-12-18",
+            "sourcePublishedOn": "2026-07-29",
+            "coverage": "price_examples",
+            "notes": "兩篇2026年同地址食記一致；沒有將其他店家的25元價格套入。"
+          },
+          "paymentMethods": {
+            "value": [
+              "cash"
+            ],
+            "evidenceState": "published_source",
+            "sourceRefs": [
+              "src-web-20261218-zhong-michelin"
+            ],
+            "observedOn": null,
+            "reviewAfter": null,
+            "checkedOn": "2026-12-18",
+            "sourcePublishedOn": null,
+            "coverage": "reported_cash_only",
+            "notes": "米其林明列只接受現金，該欄更新日期不明。"
+          },
+          "regularClosures": null
+        },
+        "googlePlaceId": {
+          "value": null,
+          "evidenceState": "unknown",
+          "sourceRefs": [],
+          "observedOn": null,
+          "reviewAfter": null
+        }
+      },
+      "after": {
+        "snapshotOrigin": "current validated catalog",
+        "fields": {
+          "openingHours": {
+            "value": {
+              "timeZone": "Asia/Taipei",
+              "weekly": [
+                {
+                  "dayOfWeek": 1,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "15:00",
+                      "closes": "20:00",
+                      "endsNextDay": false
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 2,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "15:00",
+                      "closes": "20:00",
+                      "endsNextDay": false
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 4,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "15:00",
+                      "closes": "20:00",
+                      "endsNextDay": false
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 5,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "15:00",
+                      "closes": "20:00",
+                      "endsNextDay": false
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 6,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "14:00",
+                      "closes": "20:00",
+                      "endsNextDay": false
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 7,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "14:00",
+                      "closes": "20:00",
+                      "endsNextDay": false
+                    }
+                  ]
+                }
+              ],
+              "exceptions": [],
+              "unknownDays": [
+                3
+              ]
+            },
+            "evidenceState": "published_source",
+            "sourceRefs": [
+              "src-maps-20261218-slm-p0004"
+            ],
+            "observedOn": null,
+            "reviewAfter": null,
+            "checkedOn": "2026-12-18",
+            "sourcePublishedOn": null,
+            "coverage": "partial_schedule",
+            "notes": "Google 地圖刊載的一般時段，並非已確認每天都營業或今日會開門。固定公休另列，未找到可採用的官方公告即維持未知。 地圖顯示「休息」的週三未轉成固定公休，該日時段未知。"
+          },
+          "prices": {
+            "value": [
+              {
+                "itemName": "高麗菜生煎包",
+                "currency": "TWD",
+                "amount": 20,
+                "unit": "顆",
+                "channel": "in_store"
+              },
+              {
+                "itemName": "鮮肉生煎包",
+                "currency": "TWD",
+                "amount": 20,
+                "unit": "顆",
+                "channel": "in_store"
+              }
+            ],
+            "evidenceState": "published_source",
+            "sourceRefs": [
+              "src-web-20261218-zhong-girls",
+              "src-web-20261218-zhong-k"
+            ],
+            "observedOn": null,
+            "reviewAfter": "2026-08-28",
+            "checkedOn": "2026-12-18",
+            "sourcePublishedOn": "2026-07-29",
+            "coverage": "price_examples",
+            "notes": "兩篇2026年同地址食記一致；沒有將其他店家的25元價格套入。"
+          },
+          "paymentMethods": {
+            "value": [
+              "cash"
+            ],
+            "evidenceState": "published_source",
+            "sourceRefs": [
+              "src-maps-20261218-slm-p0004"
+            ],
+            "observedOn": null,
+            "reviewAfter": null,
+            "checkedOn": "2026-12-18",
+            "sourcePublishedOn": null,
+            "coverage": "reported_cash_only",
+            "notes": "Google 地圖簡介明列「只收現金」；記為平台刊載，未向店家確認；未列出電子支付品牌。"
+          },
+          "regularClosures": {
+            "value": null,
+            "evidenceState": "unknown",
+            "sourceRefs": [],
+            "observedOn": null,
+            "reviewAfter": null
+          }
+        },
+        "googlePlaceId": {
+          "value": null,
+          "evidenceState": "unknown",
+          "sourceRefs": [],
+          "observedOn": null,
+          "reviewAfter": null
+        }
+      }
+    },
+    {
+      "eventId": "evt-maps-20261218-slm-p0005",
+      "previousSha256": "c8157fd2c4bb9e614e91de17e33ac0be74a340e4f353dc17cae7ffea975326ed",
+      "resultSha256": "a09cf471d57c318ede596df03e3d8927254327bb20f8578089d2c45996eaacb9",
+      "before": {
+        "snapshotOrigin": "outputs/shilin-business-research-20261218/catalog/v1/places.json",
+        "fields": {
+          "openingHours": {
+            "value": {
+              "timeZone": "Asia/Taipei",
+              "weekly": [
+                {
+                  "dayOfWeek": 1,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "16:00",
+                      "closes": "00:00",
+                      "endsNextDay": true
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 2,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "16:00",
+                      "closes": "00:00",
+                      "endsNextDay": true
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 3,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "16:00",
+                      "closes": "00:00",
+                      "endsNextDay": true
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 4,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "16:00",
+                      "closes": "00:00",
+                      "endsNextDay": true
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 5,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "16:00",
+                      "closes": "00:00",
+                      "endsNextDay": true
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 6,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "16:00",
+                      "closes": "00:00",
+                      "endsNextDay": true
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 7,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "16:00",
+                      "closes": "00:00",
+                      "endsNextDay": true
+                    }
+                  ]
+                }
+              ],
+              "exceptions": [],
+              "unknownDays": []
+            },
+            "evidenceState": "published_source",
+            "sourceRefs": [
+              "src-web-20261218-home-andy",
+              "src-web-20261218-home-lupanda",
+              "src-web-20261218-home-nownews"
+            ],
+            "observedOn": null,
+            "reviewAfter": "2026-04-29",
+            "checkedOn": "2026-12-18",
+            "sourcePublishedOn": "2026-04-15",
+            "coverage": "complete_schedule",
+            "notes": "近期同地址報導一致16點到午夜；網路亦有00:30、17點開門的較舊或未註日期版本，未採入。"
+          },
+          "prices": {
+            "value": [
+              {
+                "itemName": "碳烤雞排",
+                "currency": "TWD",
+                "amount": 100,
+                "unit": "片",
+                "channel": "in_store"
+              }
+            ],
+            "evidenceState": "published_source",
+            "sourceRefs": [
+              "src-web-20261218-home-andy",
+              "src-web-20261218-home-lupanda"
+            ],
+            "observedOn": null,
+            "reviewAfter": "2026-05-15",
+            "checkedOn": "2026-12-18",
+            "sourcePublishedOn": "2026-04-15",
+            "coverage": "price_examples",
+            "notes": "對到基河路1號門市；未混用其他夜市或外送價格。"
+          },
+          "paymentMethods": {
+            "value": null,
+            "evidenceState": "unknown",
+            "sourceRefs": [],
+            "observedOn": null,
+            "reviewAfter": null
+          },
+          "regularClosures": null
+        },
+        "googlePlaceId": {
+          "value": null,
+          "evidenceState": "unknown",
+          "sourceRefs": [],
+          "observedOn": null,
+          "reviewAfter": null
+        }
+      },
+      "after": {
+        "snapshotOrigin": "current validated catalog",
+        "fields": {
+          "openingHours": {
+            "value": {
+              "timeZone": "Asia/Taipei",
+              "weekly": [
+                {
+                  "dayOfWeek": 1,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "16:00",
+                      "closes": "00:00",
+                      "endsNextDay": true
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 2,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "16:00",
+                      "closes": "00:00",
+                      "endsNextDay": true
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 3,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "16:00",
+                      "closes": "00:00",
+                      "endsNextDay": true
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 4,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "16:00",
+                      "closes": "00:00",
+                      "endsNextDay": true
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 5,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "16:00",
+                      "closes": "00:00",
+                      "endsNextDay": true
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 6,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "16:00",
+                      "closes": "00:00",
+                      "endsNextDay": true
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 7,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "16:00",
+                      "closes": "00:00",
+                      "endsNextDay": true
+                    }
+                  ]
+                }
+              ],
+              "exceptions": [],
+              "unknownDays": []
+            },
+            "evidenceState": "published_source",
+            "sourceRefs": [
+              "src-maps-20261218-slm-p0005"
+            ],
+            "observedOn": null,
+            "reviewAfter": null,
+            "checkedOn": "2026-12-18",
+            "sourcePublishedOn": null,
+            "coverage": "complete_schedule",
+            "notes": "Google 地圖刊載的一般時段，並非已確認每天都營業或今日會開門。固定公休另列，未找到可採用的官方公告即維持未知。"
+          },
+          "prices": {
+            "value": [
+              {
+                "itemName": "碳烤雞排",
+                "currency": "TWD",
+                "amount": 100,
+                "unit": "片",
+                "channel": "in_store"
+              }
+            ],
+            "evidenceState": "published_source",
+            "sourceRefs": [
+              "src-web-20261218-home-andy",
+              "src-web-20261218-home-lupanda"
+            ],
+            "observedOn": null,
+            "reviewAfter": "2026-05-15",
+            "checkedOn": "2026-12-18",
+            "sourcePublishedOn": "2026-04-15",
+            "coverage": "price_examples",
+            "notes": "對到基河路1號門市；未混用其他夜市或外送價格。"
+          },
+          "paymentMethods": {
+            "value": [
+              "cash"
+            ],
+            "evidenceState": "published_source",
+            "sourceRefs": [
+              "src-maps-20261218-slm-p0005"
+            ],
+            "observedOn": null,
+            "reviewAfter": null,
+            "checkedOn": "2026-12-18",
+            "sourcePublishedOn": null,
+            "coverage": "reported_cash_only",
+            "notes": "Google 地圖簡介明列「只收現金」；記為平台刊載，未向店家確認；未列出電子支付品牌。"
+          },
+          "regularClosures": {
+            "value": null,
+            "evidenceState": "unknown",
+            "sourceRefs": [],
+            "observedOn": null,
+            "reviewAfter": null
+          }
+        },
+        "googlePlaceId": {
+          "value": null,
+          "evidenceState": "unknown",
+          "sourceRefs": [],
+          "observedOn": null,
+          "reviewAfter": null
+        }
+      }
+    },
+    {
+      "eventId": "evt-maps-20261218-slm-p0006",
+      "previousSha256": "a6218d262473680aa412a35d588d97aa985969c4d9c3a449686456f541e6f5cb",
+      "resultSha256": "af911635f1cce48346c0f8d8fc0c1f092b2446a4384b67a3dbbfda125d9bb327",
+      "before": {
+        "snapshotOrigin": "outputs/shilin-business-research-20261218/catalog/v1/places.json",
+        "fields": {
+          "openingHours": {
+            "value": {
+              "timeZone": "Asia/Taipei",
+              "weekly": [
+                {
+                  "dayOfWeek": 1,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "15:30",
+                      "closes": "00:00",
+                      "endsNextDay": true
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 2,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "15:30",
+                      "closes": "00:00",
+                      "endsNextDay": true
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 3,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "15:30",
+                      "closes": "00:00",
+                      "endsNextDay": true
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 4,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "15:30",
+                      "closes": "00:00",
+                      "endsNextDay": true
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 5,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "15:30",
+                      "closes": "00:00",
+                      "endsNextDay": true
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 6,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "15:30",
+                      "closes": "00:00",
+                      "endsNextDay": true
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 7,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "15:30",
+                      "closes": "00:00",
+                      "endsNextDay": true
+                    }
+                  ]
+                }
+              ],
+              "exceptions": [],
+              "unknownDays": []
+            },
+            "evidenceState": "published_source",
+            "sourceRefs": [
+              "src-web-20261218-home-andy",
+              "src-web-20261218-hot-baliman"
+            ],
+            "observedOn": null,
+            "reviewAfter": "2026-11-11",
+            "checkedOn": "2026-12-18",
+            "sourcePublishedOn": "2026-10-28",
+            "coverage": "complete_schedule",
+            "notes": "只採基河路115號店；15:30為來源概略開賣時間，臨時休假未知。"
+          },
+          "prices": {
+            "value": [
+              {
+                "itemName": "招牌豪大大雞排",
+                "currency": "TWD",
+                "amount": 95,
+                "unit": "片",
+                "channel": "in_store"
+              }
+            ],
+            "evidenceState": "published_source",
+            "sourceRefs": [
+              "src-web-20261218-hot-baliman"
+            ],
+            "observedOn": null,
+            "reviewAfter": "2026-11-27",
+            "checkedOn": "2026-12-18",
+            "sourcePublishedOn": "2026-10-28",
+            "coverage": "price_examples",
+            "notes": "來源明確指基河店95；脆皮雞排90及其他炸物是蘆洲菜單，不套用基河店。"
+          },
+          "paymentMethods": {
+            "value": [
+              "cash"
+            ],
+            "evidenceState": "published_source",
+            "sourceRefs": [
+              "src-web-20261218-hot-baliman"
+            ],
+            "observedOn": null,
+            "reviewAfter": "2026-11-27",
+            "checkedOn": "2026-12-18",
+            "sourcePublishedOn": "2026-10-28",
+            "coverage": "reported_cash_only",
+            "notes": "來源分店比較明載基河店只收現金。非親自向店家確認。"
+          },
+          "regularClosures": null
+        },
+        "googlePlaceId": {
+          "value": null,
+          "evidenceState": "unknown",
+          "sourceRefs": [],
+          "observedOn": null,
+          "reviewAfter": null
+        }
+      },
+      "after": {
+        "snapshotOrigin": "current validated catalog",
+        "fields": {
+          "openingHours": {
+            "value": {
+              "timeZone": "Asia/Taipei",
+              "weekly": [
+                {
+                  "dayOfWeek": 1,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "15:30",
+                      "closes": "00:00",
+                      "endsNextDay": true
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 2,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "15:30",
+                      "closes": "00:00",
+                      "endsNextDay": true
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 3,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "15:30",
+                      "closes": "00:00",
+                      "endsNextDay": true
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 4,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "15:30",
+                      "closes": "00:00",
+                      "endsNextDay": true
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 5,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "15:30",
+                      "closes": "00:00",
+                      "endsNextDay": true
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 6,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "15:30",
+                      "closes": "00:00",
+                      "endsNextDay": true
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 7,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "15:30",
+                      "closes": "00:00",
+                      "endsNextDay": true
+                    }
+                  ]
+                }
+              ],
+              "exceptions": [],
+              "unknownDays": []
+            },
+            "evidenceState": "published_source",
+            "sourceRefs": [
+              "src-maps-20261218-slm-p0006"
+            ],
+            "observedOn": null,
+            "reviewAfter": null,
+            "checkedOn": "2026-12-18",
+            "sourcePublishedOn": null,
+            "coverage": "complete_schedule",
+            "notes": "Google 地圖刊載的一般時段，並非已確認每天都營業或今日會開門。固定公休另列，未找到可採用的官方公告即維持未知。"
+          },
+          "prices": {
+            "value": [
+              {
+                "itemName": "招牌豪大大雞排",
+                "currency": "TWD",
+                "amount": 95,
+                "unit": "片",
+                "channel": "in_store"
+              }
+            ],
+            "evidenceState": "published_source",
+            "sourceRefs": [
+              "src-web-20261218-hot-baliman"
+            ],
+            "observedOn": null,
+            "reviewAfter": "2026-11-27",
+            "checkedOn": "2026-12-18",
+            "sourcePublishedOn": "2026-10-28",
+            "coverage": "price_examples",
+            "notes": "來源明確指基河店95；脆皮雞排90及其他炸物是蘆洲菜單，不套用基河店。"
+          },
+          "paymentMethods": {
+            "value": [
+              "cash"
+            ],
+            "evidenceState": "published_source",
+            "sourceRefs": [
+              "src-maps-20261218-slm-p0006"
+            ],
+            "observedOn": null,
+            "reviewAfter": null,
+            "checkedOn": "2026-12-18",
+            "sourcePublishedOn": null,
+            "coverage": "reported_cash_only",
+            "notes": "Google 地圖簡介明列「只收現金」；記為平台刊載，未向店家確認；未列出電子支付品牌。"
+          },
+          "regularClosures": {
+            "value": null,
+            "evidenceState": "unknown",
+            "sourceRefs": [],
+            "observedOn": null,
+            "reviewAfter": null
+          }
+        },
+        "googlePlaceId": {
+          "value": null,
+          "evidenceState": "unknown",
+          "sourceRefs": [],
+          "observedOn": null,
+          "reviewAfter": null
+        }
+      }
+    },
+    {
+      "eventId": "evt-maps-20261218-slm-p0007",
+      "previousSha256": "e6286b9848d12935d379a7e5974759381f6df6db17649874c48a8e3179754291",
+      "resultSha256": "cc223bf092a3939a5aa91d4c8c8c723a55627272dac33efb0510092d760e4b26",
+      "before": {
+        "snapshotOrigin": "outputs/shilin-business-research-20261218/catalog/v1/places.json",
+        "fields": {
+          "openingHours": {
+            "value": null,
+            "evidenceState": "unknown",
+            "sourceRefs": [],
+            "observedOn": null,
+            "reviewAfter": null
+          },
+          "prices": {
+            "value": null,
+            "evidenceState": "unknown",
+            "sourceRefs": [],
+            "observedOn": null,
+            "reviewAfter": null
+          },
+          "paymentMethods": {
+            "value": null,
+            "evidenceState": "unknown",
+            "sourceRefs": [],
+            "observedOn": null,
+            "reviewAfter": null
+          },
+          "regularClosures": null
+        },
+        "googlePlaceId": {
+          "value": null,
+          "evidenceState": "unknown",
+          "sourceRefs": [],
+          "observedOn": null,
+          "reviewAfter": null
+        }
+      },
+      "after": {
+        "snapshotOrigin": "current validated catalog",
+        "fields": {
+          "openingHours": {
+            "value": {
+              "timeZone": "Asia/Taipei",
+              "weekly": [
+                {
+                  "dayOfWeek": 1,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "16:00",
+                      "closes": "00:00",
+                      "endsNextDay": true
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 2,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "16:00",
+                      "closes": "00:00",
+                      "endsNextDay": true
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 3,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "16:00",
+                      "closes": "00:00",
+                      "endsNextDay": true
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 4,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "16:00",
+                      "closes": "00:00",
+                      "endsNextDay": true
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 5,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "16:00",
+                      "closes": "00:00",
+                      "endsNextDay": true
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 6,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "16:00",
+                      "closes": "00:00",
+                      "endsNextDay": true
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 7,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "16:00",
+                      "closes": "00:00",
+                      "endsNextDay": true
+                    }
+                  ]
+                }
+              ],
+              "exceptions": [],
+              "unknownDays": []
+            },
+            "evidenceState": "published_source",
+            "sourceRefs": [
+              "src-maps-20261218-slm-p0007"
+            ],
+            "observedOn": null,
+            "reviewAfter": null,
+            "checkedOn": "2026-12-18",
+            "sourcePublishedOn": null,
+            "coverage": "complete_schedule",
+            "notes": "Google 地圖刊載的一般時段，並非已確認每天都營業或今日會開門。固定公休另列，未找到可採用的官方公告即維持未知。 Google未列門牌，以店名及電話比對；不更動原店址。"
+          },
+          "prices": {
+            "value": null,
+            "evidenceState": "unknown",
+            "sourceRefs": [],
+            "observedOn": null,
+            "reviewAfter": null
+          },
+          "paymentMethods": {
+            "value": [
+              "cash"
+            ],
+            "evidenceState": "published_source",
+            "sourceRefs": [
+              "src-maps-20261218-slm-p0007"
+            ],
+            "observedOn": null,
+            "reviewAfter": null,
+            "checkedOn": "2026-12-18",
+            "sourcePublishedOn": null,
+            "coverage": "reported_cash_only",
+            "notes": "Google 地圖簡介明列「只收現金」；記為平台刊載，未向店家確認；未列出電子支付品牌。"
+          },
+          "regularClosures": {
+            "value": null,
+            "evidenceState": "unknown",
+            "sourceRefs": [],
+            "observedOn": null,
+            "reviewAfter": null
+          }
+        },
+        "googlePlaceId": {
+          "value": null,
+          "evidenceState": "unknown",
+          "sourceRefs": [],
+          "observedOn": null,
+          "reviewAfter": null
+        }
+      }
+    },
+    {
+      "eventId": "evt-maps-20261218-slm-p0008",
+      "previousSha256": "055000fa89e2c8a4f4230434348029d46dbe94703765fe14b94ce5ff8b85d0dc",
+      "resultSha256": "01943a570830ae13454b7247958629d5d8861ece74ad48cb8cb6e42984bd5557",
+      "before": {
+        "snapshotOrigin": "outputs/shilin-business-research-20261218/catalog/v1/places.json",
+        "fields": {
+          "openingHours": {
+            "value": {
+              "timeZone": "Asia/Taipei",
+              "weekly": [
+                {
+                  "dayOfWeek": 1,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "16:00",
+                      "closes": "00:00",
+                      "endsNextDay": true
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 2,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "16:00",
+                      "closes": "00:00",
+                      "endsNextDay": true
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 3,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "16:00",
+                      "closes": "00:00",
+                      "endsNextDay": true
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 4,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "16:00",
+                      "closes": "00:00",
+                      "endsNextDay": true
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 5,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "16:00",
+                      "closes": "00:00",
+                      "endsNextDay": true
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 6,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "16:00",
+                      "closes": "00:00",
+                      "endsNextDay": true
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 7,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "16:00",
+                      "closes": "00:00",
+                      "endsNextDay": true
+                    }
+                  ]
+                }
+              ],
+              "exceptions": [],
+              "unknownDays": []
+            },
+            "evidenceState": "published_source",
+            "sourceRefs": [
+              "src-web-20261218-fuzhou-openrice",
+              "src-web-20261218-fuzhou-tabelog"
+            ],
+            "observedOn": null,
+            "reviewAfter": null,
+            "checkedOn": "2026-12-18",
+            "sourcePublishedOn": null,
+            "coverage": "complete_schedule",
+            "notes": "兩個對到大南路45號的列表一致，皆未註該欄更新日期。"
+          },
+          "prices": {
+            "value": null,
+            "evidenceState": "unknown",
+            "sourceRefs": [],
+            "observedOn": null,
+            "reviewAfter": null
+          },
+          "paymentMethods": {
+            "value": [
+              "cash"
+            ],
+            "evidenceState": "published_source",
+            "sourceRefs": [
+              "src-web-20261218-fuzhou-openrice"
+            ],
+            "observedOn": null,
+            "reviewAfter": null,
+            "checkedOn": "2026-12-18",
+            "sourcePublishedOn": null,
+            "coverage": "known_methods_only",
+            "notes": "OpenRice明列現金；未據未註日期的列表推定其他電子付款不可用。"
+          },
+          "regularClosures": null
+        },
+        "googlePlaceId": {
+          "value": null,
+          "evidenceState": "unknown",
+          "sourceRefs": [],
+          "observedOn": null,
+          "reviewAfter": null
+        }
+      },
+      "after": {
+        "snapshotOrigin": "current validated catalog",
+        "fields": {
+          "openingHours": {
+            "value": {
+              "timeZone": "Asia/Taipei",
+              "weekly": [
+                {
+                  "dayOfWeek": 1,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "16:00",
+                      "closes": "00:00",
+                      "endsNextDay": true
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 2,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "16:00",
+                      "closes": "00:00",
+                      "endsNextDay": true
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 3,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "16:00",
+                      "closes": "00:00",
+                      "endsNextDay": true
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 4,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "16:00",
+                      "closes": "00:00",
+                      "endsNextDay": true
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 5,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "16:00",
+                      "closes": "00:00",
+                      "endsNextDay": true
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 6,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "16:00",
+                      "closes": "00:00",
+                      "endsNextDay": true
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 7,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "16:00",
+                      "closes": "00:00",
+                      "endsNextDay": true
+                    }
+                  ]
+                }
+              ],
+              "exceptions": [],
+              "unknownDays": []
+            },
+            "evidenceState": "published_source",
+            "sourceRefs": [
+              "src-maps-20261218-slm-p0008"
+            ],
+            "observedOn": null,
+            "reviewAfter": null,
+            "checkedOn": "2026-12-18",
+            "sourcePublishedOn": null,
+            "coverage": "complete_schedule",
+            "notes": "Google 地圖刊載的一般時段，並非已確認每天都營業或今日會開門。固定公休另列，未找到可採用的官方公告即維持未知。"
+          },
+          "prices": {
+            "value": null,
+            "evidenceState": "unknown",
+            "sourceRefs": [],
+            "observedOn": null,
+            "reviewAfter": null
+          },
+          "paymentMethods": {
+            "value": [
+              "cash"
+            ],
+            "evidenceState": "published_source",
+            "sourceRefs": [
+              "src-maps-20261218-slm-p0008"
+            ],
+            "observedOn": null,
+            "reviewAfter": null,
+            "checkedOn": "2026-12-18",
+            "sourcePublishedOn": null,
+            "coverage": "reported_cash_only",
+            "notes": "Google 地圖簡介明列「只收現金」；記為平台刊載，未向店家確認；未列出電子支付品牌。"
+          },
+          "regularClosures": {
+            "value": null,
+            "evidenceState": "unknown",
+            "sourceRefs": [],
+            "observedOn": null,
+            "reviewAfter": null
+          }
+        },
+        "googlePlaceId": {
+          "value": null,
+          "evidenceState": "unknown",
+          "sourceRefs": [],
+          "observedOn": null,
+          "reviewAfter": null
+        }
+      }
+    },
+    {
+      "eventId": "evt-maps-20261218-slm-p0009",
+      "previousSha256": "88a2282bfce8d910450917cbdf6bd8c98f5bd41053f1b28e187e68a8997960ec",
+      "resultSha256": "f4b3c72ba16b6178e5c43e5c9393cd507eaa5d4713e43a2ef8317625c2b54097",
+      "before": {
+        "snapshotOrigin": "outputs/shilin-business-research-20261218/catalog/v1/places.json",
+        "fields": {
+          "openingHours": {
+            "value": null,
+            "evidenceState": "unknown",
+            "sourceRefs": [],
+            "observedOn": null,
+            "reviewAfter": null
+          },
+          "prices": {
+            "value": [
+              {
+                "itemName": "新鮮芒果雪片",
+                "currency": "TWD",
+                "amount": 170,
+                "unit": "份",
+                "channel": "in_store",
+                "seasonal": true
+              }
+            ],
+            "evidenceState": "published_source",
+            "sourceRefs": [
+              "src-web-20261218-home-andy"
+            ],
+            "observedOn": null,
+            "reviewAfter": null,
+            "checkedOn": "2026-12-18",
+            "sourcePublishedOn": null,
+            "coverage": "price_examples",
+            "notes": "只採實吃文章文字明載的門市範例；未確認實訪日期，季節限定不代表12月仍販售。"
+          },
+          "paymentMethods": {
+            "value": [
+              "cash"
+            ],
+            "evidenceState": "published_source",
+            "sourceRefs": [
+              "src-web-20261218-xin-openrice"
+            ],
+            "observedOn": null,
+            "reviewAfter": null,
+            "checkedOn": "2026-12-18",
+            "sourcePublishedOn": null,
+            "coverage": "known_methods_only",
+            "notes": "可讀取付款欄列現金，沒有把其他未列出的方法當成不接受。"
+          },
+          "regularClosures": null
+        },
+        "googlePlaceId": {
+          "value": null,
+          "evidenceState": "unknown",
+          "sourceRefs": [],
+          "observedOn": null,
+          "reviewAfter": null
+        }
+      },
+      "after": {
+        "snapshotOrigin": "current validated catalog",
+        "fields": {
+          "openingHours": {
+            "value": {
+              "timeZone": "Asia/Taipei",
+              "weekly": [
+                {
+                  "dayOfWeek": 1,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "14:00",
+                      "closes": "23:00",
+                      "endsNextDay": false
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 3,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "14:00",
+                      "closes": "23:00",
+                      "endsNextDay": false
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 4,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "14:00",
+                      "closes": "23:00",
+                      "endsNextDay": false
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 5,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "14:00",
+                      "closes": "23:00",
+                      "endsNextDay": false
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 6,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "14:00",
+                      "closes": "23:00",
+                      "endsNextDay": false
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 7,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "14:00",
+                      "closes": "23:00",
+                      "endsNextDay": false
+                    }
+                  ]
+                }
+              ],
+              "exceptions": [],
+              "unknownDays": [
+                2
+              ]
+            },
+            "evidenceState": "published_source",
+            "sourceRefs": [
+              "src-maps-20261218-slm-p0009"
+            ],
+            "observedOn": null,
+            "reviewAfter": null,
+            "checkedOn": "2026-12-18",
+            "sourcePublishedOn": null,
+            "coverage": "partial_schedule",
+            "notes": "Google 地圖刊載的一般時段，並非已確認每天都營業或今日會開門。固定公休另列，未找到可採用的官方公告即維持未知。 地圖顯示「休息」的週二未轉成固定公休，該日時段未知。"
+          },
+          "prices": {
+            "value": [
+              {
+                "itemName": "新鮮芒果雪片",
+                "currency": "TWD",
+                "amount": 170,
+                "unit": "份",
+                "channel": "in_store",
+                "seasonal": true
+              }
+            ],
+            "evidenceState": "published_source",
+            "sourceRefs": [
+              "src-web-20261218-home-andy"
+            ],
+            "observedOn": null,
+            "reviewAfter": null,
+            "checkedOn": "2026-12-18",
+            "sourcePublishedOn": null,
+            "coverage": "price_examples",
+            "notes": "只採實吃文章文字明載的門市範例；未確認實訪日期，季節限定不代表12月仍販售。"
+          },
+          "paymentMethods": {
+            "value": [
+              "cash"
+            ],
+            "evidenceState": "published_source",
+            "sourceRefs": [
+              "src-maps-20261218-slm-p0009"
+            ],
+            "observedOn": null,
+            "reviewAfter": null,
+            "checkedOn": "2026-12-18",
+            "sourcePublishedOn": null,
+            "coverage": "reported_cash_only",
+            "notes": "Google 地圖簡介明列「只收現金」；記為平台刊載，未向店家確認；未列出電子支付品牌。"
+          },
+          "regularClosures": {
+            "value": null,
+            "evidenceState": "unknown",
+            "sourceRefs": [],
+            "observedOn": null,
+            "reviewAfter": null
+          }
+        },
+        "googlePlaceId": {
+          "value": null,
+          "evidenceState": "unknown",
+          "sourceRefs": [],
+          "observedOn": null,
+          "reviewAfter": null
+        }
+      }
+    },
+    {
+      "eventId": "evt-maps-20261218-slm-p0010",
+      "previousSha256": "2fd93c17f026ec417163c3e5fb84ae8018f87897c915e0350865e1b43878e37c",
+      "resultSha256": "a9ada05abe38bee3145e7df173a64da46c0e870a45c2aa929d5f5434f7868481",
+      "before": {
+        "snapshotOrigin": "outputs/shilin-business-research-20261218/catalog/v1/places.json",
+        "fields": {
+          "openingHours": {
+            "value": null,
+            "evidenceState": "unknown",
+            "sourceRefs": [],
+            "observedOn": null,
+            "reviewAfter": null
+          },
+          "prices": {
+            "value": null,
+            "evidenceState": "unknown",
+            "sourceRefs": [],
+            "observedOn": null,
+            "reviewAfter": null
+          },
+          "paymentMethods": {
+            "value": null,
+            "evidenceState": "unknown",
+            "sourceRefs": [],
+            "observedOn": null,
+            "reviewAfter": null
+          },
+          "regularClosures": null
+        },
+        "googlePlaceId": {
+          "value": null,
+          "evidenceState": "unknown",
+          "sourceRefs": [],
+          "observedOn": null,
+          "reviewAfter": null
+        }
+      },
+      "after": {
+        "snapshotOrigin": "outputs/shilin-google-maps-review-20261218/catalog/v1/places.json",
+        "fields": {
+          "openingHours": {
+            "value": {
+              "timeZone": "Asia/Taipei",
+              "weekly": [
+                {
+                  "dayOfWeek": 1,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "14:00",
+                      "closes": "00:00",
+                      "endsNextDay": true
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 2,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "14:00",
+                      "closes": "00:00",
+                      "endsNextDay": true
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 3,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "14:00",
+                      "closes": "00:00",
+                      "endsNextDay": true
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 4,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "14:00",
+                      "closes": "00:00",
+                      "endsNextDay": true
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 5,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "14:00",
+                      "closes": "00:00",
+                      "endsNextDay": true
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 6,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "14:00",
+                      "closes": "00:00",
+                      "endsNextDay": true
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 7,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "14:00",
+                      "closes": "00:00",
+                      "endsNextDay": true
+                    }
+                  ]
+                }
+              ],
+              "exceptions": [],
+              "unknownDays": []
+            },
+            "evidenceState": "published_source",
+            "sourceRefs": [
+              "src-maps-20261218-slm-p0010"
+            ],
+            "observedOn": null,
+            "reviewAfter": null,
+            "checkedOn": "2026-12-18",
+            "sourcePublishedOn": null,
+            "coverage": "complete_schedule",
+            "notes": "Google 地圖刊載的一般時段，並非已確認每天都營業或今日會開門。固定公休另列，未找到可採用的官方公告即維持未知。"
+          },
+          "prices": {
+            "value": null,
+            "evidenceState": "unknown",
+            "sourceRefs": [],
+            "observedOn": null,
+            "reviewAfter": null
+          },
+          "paymentMethods": {
+            "value": null,
+            "evidenceState": "unknown",
+            "sourceRefs": [],
+            "observedOn": null,
+            "reviewAfter": null
+          },
+          "regularClosures": {
+            "value": null,
+            "evidenceState": "unknown",
+            "sourceRefs": [],
+            "observedOn": null,
+            "reviewAfter": null
+          }
+        },
+        "googlePlaceId": {
+          "value": null,
+          "evidenceState": "unknown",
+          "sourceRefs": [],
+          "observedOn": null,
+          "reviewAfter": null
+        }
+      }
+    },
+    {
+      "eventId": "evt-maps-20261218-slm-p0011",
+      "previousSha256": "3d511a07405af9639bdae11de1f24a148c2d4112c0450e18be059e6af2298a1c",
+      "resultSha256": "ddbd4147fe6770a100ee4840cf10805dae69e8c308b5515beea5b233743c4441",
+      "before": {
+        "snapshotOrigin": "outputs/shilin-business-research-20261218/catalog/v1/places.json",
+        "fields": {
+          "openingHours": {
+            "value": {
+              "timeZone": "Asia/Taipei",
+              "weekly": [
+                {
+                  "dayOfWeek": 1,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "15:00",
+                      "closes": "00:00",
+                      "endsNextDay": true
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 2,
+                  "closed": true,
+                  "intervals": []
+                },
+                {
+                  "dayOfWeek": 3,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "15:00",
+                      "closes": "00:00",
+                      "endsNextDay": true
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 4,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "15:00",
+                      "closes": "00:00",
+                      "endsNextDay": true
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 5,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "15:00",
+                      "closes": "00:00",
+                      "endsNextDay": true
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 6,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "15:00",
+                      "closes": "00:00",
+                      "endsNextDay": true
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 7,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "15:00",
+                      "closes": "00:00",
+                      "endsNextDay": true
+                    }
+                  ]
+                }
+              ],
+              "exceptions": [],
+              "unknownDays": []
+            },
+            "evidenceState": "published_source",
+            "sourceRefs": [
+              "src-web-20261218-hai-udn",
+              "src-web-20261218-hai-openrice",
+              "src-web-20261218-hai-claire"
+            ],
+            "observedOn": null,
+            "reviewAfter": "2026-11-19",
+            "checkedOn": "2026-12-18",
+            "sourcePublishedOn": "2026-11-05",
+            "coverage": "complete_schedule",
+            "notes": "近期媒體及同址列表一致；臨時休假未確認。"
+          },
+          "prices": {
+            "value": [
+              {
+                "itemName": "十全藥燉排骨",
+                "currency": "TWD",
+                "amount": 110,
+                "unit": "碗",
+                "channel": "in_store"
+              },
+              {
+                "itemName": "十全藥燉肋排",
+                "currency": "TWD",
+                "amount": 120,
+                "unit": "碗",
+                "channel": "in_store"
+              },
+              {
+                "itemName": "十全藥燉雞腿",
+                "currency": "TWD",
+                "amount": 120,
+                "unit": "碗",
+                "channel": "in_store"
+              },
+              {
+                "itemName": "十全藥燉羊排",
+                "currency": "TWD",
+                "amount": 180,
+                "unit": "碗",
+                "channel": "in_store"
+              }
+            ],
+            "evidenceState": "published_source",
+            "sourceRefs": [
+              "src-web-20261218-hai-claire"
+            ],
+            "observedOn": null,
+            "reviewAfter": "2026-04-27",
+            "checkedOn": "2026-12-18",
+            "sourcePublishedOn": "2026-03-28",
+            "coverage": "price_examples",
+            "notes": "文章明載之門市品項範例；不是完整菜單，也不是今日報價。"
+          },
+          "paymentMethods": {
+            "value": [
+              "cash"
+            ],
+            "evidenceState": "published_source",
+            "sourceRefs": [
+              "src-web-20261218-hai-openrice"
+            ],
+            "observedOn": null,
+            "reviewAfter": null,
+            "checkedOn": "2026-12-18",
+            "sourcePublishedOn": null,
+            "coverage": "known_methods_only",
+            "notes": "付款欄列現金，更新日期不明；不推定現金限定。"
+          },
+          "regularClosures": null
+        },
+        "googlePlaceId": {
+          "value": null,
+          "evidenceState": "unknown",
+          "sourceRefs": [],
+          "observedOn": null,
+          "reviewAfter": null
+        }
+      },
+      "after": {
+        "snapshotOrigin": "current validated catalog",
+        "fields": {
+          "openingHours": {
+            "value": {
+              "timeZone": "Asia/Taipei",
+              "weekly": [
+                {
+                  "dayOfWeek": 1,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "15:00",
+                      "closes": "00:00",
+                      "endsNextDay": true
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 3,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "15:00",
+                      "closes": "00:00",
+                      "endsNextDay": true
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 4,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "15:00",
+                      "closes": "00:00",
+                      "endsNextDay": true
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 5,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "15:00",
+                      "closes": "00:00",
+                      "endsNextDay": true
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 6,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "15:00",
+                      "closes": "00:00",
+                      "endsNextDay": true
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 7,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "15:00",
+                      "closes": "00:00",
+                      "endsNextDay": true
+                    }
+                  ]
+                }
+              ],
+              "exceptions": [],
+              "unknownDays": [
+                2
+              ]
+            },
+            "evidenceState": "published_source",
+            "sourceRefs": [
+              "src-maps-20261218-slm-p0011"
+            ],
+            "observedOn": null,
+            "reviewAfter": null,
+            "checkedOn": "2026-12-18",
+            "sourcePublishedOn": null,
+            "coverage": "partial_schedule",
+            "notes": "Google 地圖刊載的一般時段，並非已確認每天都營業或今日會開門。固定公休另列，未找到可採用的官方公告即維持未知。 地圖顯示「休息」的週二未轉成固定公休，該日時段未知。"
+          },
+          "prices": {
+            "value": [
+              {
+                "itemName": "十全藥燉排骨",
+                "currency": "TWD",
+                "amount": 110,
+                "unit": "碗",
+                "channel": "in_store"
+              },
+              {
+                "itemName": "十全藥燉肋排",
+                "currency": "TWD",
+                "amount": 120,
+                "unit": "碗",
+                "channel": "in_store"
+              },
+              {
+                "itemName": "十全藥燉雞腿",
+                "currency": "TWD",
+                "amount": 120,
+                "unit": "碗",
+                "channel": "in_store"
+              },
+              {
+                "itemName": "十全藥燉羊排",
+                "currency": "TWD",
+                "amount": 180,
+                "unit": "碗",
+                "channel": "in_store"
+              }
+            ],
+            "evidenceState": "published_source",
+            "sourceRefs": [
+              "src-web-20261218-hai-claire"
+            ],
+            "observedOn": null,
+            "reviewAfter": "2026-04-27",
+            "checkedOn": "2026-12-18",
+            "sourcePublishedOn": "2026-03-28",
+            "coverage": "price_examples",
+            "notes": "文章明載之門市品項範例；不是完整菜單，也不是今日報價。"
+          },
+          "paymentMethods": {
+            "value": [
+              "cash"
+            ],
+            "evidenceState": "published_source",
+            "sourceRefs": [
+              "src-maps-20261218-slm-p0011"
+            ],
+            "observedOn": null,
+            "reviewAfter": null,
+            "checkedOn": "2026-12-18",
+            "sourcePublishedOn": null,
+            "coverage": "reported_cash_only",
+            "notes": "Google 地圖簡介明列「只收現金」；記為平台刊載，未向店家確認；未列出電子支付品牌。"
+          },
+          "regularClosures": {
+            "value": null,
+            "evidenceState": "unknown",
+            "sourceRefs": [],
+            "observedOn": null,
+            "reviewAfter": null
+          }
+        },
+        "googlePlaceId": {
+          "value": null,
+          "evidenceState": "unknown",
+          "sourceRefs": [],
+          "observedOn": null,
+          "reviewAfter": null
+        }
+      }
+    },
+    {
+      "eventId": "evt-maps-20261218-slm-p0012",
+      "previousSha256": "f56117c2c31ae1afdf2f41bf4cbbd530899b941e631e7c6edfcc62a7017eafc3",
+      "resultSha256": "f0e7cc4c85dbfb2cd1910da01cbde87f6442352c91298bae98e7cc791e6c832f",
+      "before": {
+        "snapshotOrigin": "outputs/shilin-business-research-20261218/catalog/v1/places.json",
+        "fields": {
+          "openingHours": {
+            "value": null,
+            "evidenceState": "unknown",
+            "sourceRefs": [],
+            "observedOn": null,
+            "reviewAfter": null
+          },
+          "prices": {
+            "value": [
+              {
+                "itemName": "基隆天婦羅",
+                "currency": "TWD",
+                "amount": 60,
+                "unit": "份",
+                "channel": "in_store"
+              }
+            ],
+            "evidenceState": "published_source",
+            "sourceRefs": [
+              "src-web-20261218-loyal-afu"
+            ],
+            "observedOn": null,
+            "reviewAfter": "2026-09-25",
+            "checkedOn": "2026-12-18",
+            "sourcePublishedOn": "2026-08-26",
+            "coverage": "price_examples",
+            "notes": "只採文章文字能核對的60元；未讀到可確認的蚵仔煎門市價，未將Uber Eats 100元套入門市。"
+          },
+          "paymentMethods": {
+            "value": [
+              "cash"
+            ],
+            "evidenceState": "published_source",
+            "sourceRefs": [
+              "src-web-20261218-loyal-openrice"
+            ],
+            "observedOn": null,
+            "reviewAfter": null,
+            "checkedOn": "2026-12-18",
+            "sourcePublishedOn": null,
+            "coverage": "known_methods_only",
+            "notes": "現金有付款欄支持；LINE Pay說法不一致，未寫可用，也未寫現金限定。"
+          },
+          "regularClosures": null
+        },
+        "googlePlaceId": {
+          "value": null,
+          "evidenceState": "unknown",
+          "sourceRefs": [],
+          "observedOn": null,
+          "reviewAfter": null
+        }
+      },
+      "after": {
+        "snapshotOrigin": "current validated catalog",
+        "fields": {
+          "openingHours": {
+            "value": {
+              "timeZone": "Asia/Taipei",
+              "weekly": [
+                {
+                  "dayOfWeek": 1,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "16:00",
+                      "closes": "01:00",
+                      "endsNextDay": true
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 2,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "16:00",
+                      "closes": "01:00",
+                      "endsNextDay": true
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 3,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "16:00",
+                      "closes": "01:00",
+                      "endsNextDay": true
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 4,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "16:00",
+                      "closes": "01:00",
+                      "endsNextDay": true
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 5,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "16:00",
+                      "closes": "01:00",
+                      "endsNextDay": true
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 6,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "16:00",
+                      "closes": "01:00",
+                      "endsNextDay": true
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 7,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "16:00",
+                      "closes": "01:00",
+                      "endsNextDay": true
+                    }
+                  ]
+                }
+              ],
+              "exceptions": [],
+              "unknownDays": []
+            },
+            "evidenceState": "published_source",
+            "sourceRefs": [
+              "src-maps-20261218-slm-p0012"
+            ],
+            "observedOn": null,
+            "reviewAfter": null,
+            "checkedOn": "2026-12-18",
+            "sourcePublishedOn": null,
+            "coverage": "complete_schedule",
+            "notes": "Google 地圖刊載的一般時段，並非已確認每天都營業或今日會開門。固定公休另列，未找到可採用的官方公告即維持未知。"
+          },
+          "prices": {
+            "value": [
+              {
+                "itemName": "基隆天婦羅",
+                "currency": "TWD",
+                "amount": 60,
+                "unit": "份",
+                "channel": "in_store"
+              }
+            ],
+            "evidenceState": "published_source",
+            "sourceRefs": [
+              "src-web-20261218-loyal-afu"
+            ],
+            "observedOn": null,
+            "reviewAfter": "2026-09-25",
+            "checkedOn": "2026-12-18",
+            "sourcePublishedOn": "2026-08-26",
+            "coverage": "price_examples",
+            "notes": "只採文章文字能核對的60元；未讀到可確認的蚵仔煎門市價，未將Uber Eats 100元套入門市。"
+          },
+          "paymentMethods": {
+            "value": [
+              "cash"
+            ],
+            "evidenceState": "published_source",
+            "sourceRefs": [
+              "src-maps-20261218-slm-p0012"
+            ],
+            "observedOn": null,
+            "reviewAfter": null,
+            "checkedOn": "2026-12-18",
+            "sourcePublishedOn": null,
+            "coverage": "reported_cash_only",
+            "notes": "Google 地圖簡介明列「只收現金」；記為平台刊載，未向店家確認；未列出電子支付品牌。"
+          },
+          "regularClosures": {
+            "value": null,
+            "evidenceState": "unknown",
+            "sourceRefs": [],
+            "observedOn": null,
+            "reviewAfter": null
+          }
+        },
+        "googlePlaceId": {
+          "value": null,
+          "evidenceState": "unknown",
+          "sourceRefs": [],
+          "observedOn": null,
+          "reviewAfter": null
+        }
+      }
+    },
+    {
+      "eventId": "evt-maps-20261218-slm-p0013",
+      "previousSha256": "d0b5e170dbe20c77a02c402d7f70edc996aba913d5c4463d6d704b63a2de6acf",
+      "resultSha256": "a7b83479713d03ac44ede3849d147b1acc7ff1316df839046951a9abebe9a7a9",
+      "before": {
+        "snapshotOrigin": "outputs/shilin-business-research-20261218/catalog/v1/places.json",
+        "fields": {
+          "openingHours": {
+            "value": null,
+            "evidenceState": "unknown",
+            "sourceRefs": [],
+            "observedOn": null,
+            "reviewAfter": null
+          },
+          "prices": {
+            "value": [
+              {
+                "itemName": "王子綜合起司馬鈴薯",
+                "currency": "TWD",
+                "amount": 100,
+                "unit": "份",
+                "channel": "in_store"
+              }
+            ],
+            "evidenceState": "published_source",
+            "sourceRefs": [
+              "src-web-20261218-prince-tenjo"
+            ],
+            "observedOn": null,
+            "reviewAfter": "2026-03-17",
+            "checkedOn": "2026-12-18",
+            "sourcePublishedOn": "2026-02-15",
+            "coverage": "price_examples",
+            "notes": "只採基河路1號食記明確品項；80–100區間未拆成未確認的個別口味價。"
+          },
+          "paymentMethods": {
+            "value": null,
+            "evidenceState": "unknown",
+            "sourceRefs": [],
+            "observedOn": null,
+            "reviewAfter": null
+          },
+          "regularClosures": null
+        },
+        "googlePlaceId": {
+          "value": null,
+          "evidenceState": "unknown",
+          "sourceRefs": [],
+          "observedOn": null,
+          "reviewAfter": null
+        }
+      },
+      "after": {
+        "snapshotOrigin": "outputs/shilin-google-maps-review-20261218/catalog/v1/places.json",
+        "fields": {
+          "openingHours": {
+            "value": {
+              "timeZone": "Asia/Taipei",
+              "weekly": [
+                {
+                  "dayOfWeek": 1,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "16:00",
+                      "closes": "00:00",
+                      "endsNextDay": true
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 2,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "16:00",
+                      "closes": "00:00",
+                      "endsNextDay": true
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 3,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "16:00",
+                      "closes": "00:00",
+                      "endsNextDay": true
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 4,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "16:00",
+                      "closes": "00:00",
+                      "endsNextDay": true
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 5,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "16:00",
+                      "closes": "01:00",
+                      "endsNextDay": true
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 6,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "16:00",
+                      "closes": "01:00",
+                      "endsNextDay": true
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 7,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "15:40",
+                      "closes": "00:30",
+                      "endsNextDay": true
+                    }
+                  ]
+                }
+              ],
+              "exceptions": [],
+              "unknownDays": []
+            },
+            "evidenceState": "published_source",
+            "sourceRefs": [
+              "src-maps-20261218-slm-p0013"
+            ],
+            "observedOn": null,
+            "reviewAfter": null,
+            "checkedOn": "2026-12-18",
+            "sourcePublishedOn": null,
+            "coverage": "complete_schedule",
+            "notes": "Google 地圖刊載的一般時段，並非已確認每天都營業或今日會開門。固定公休另列，未找到可採用的官方公告即維持未知。 週日15:40–翌日00:30為地圖原列時段，沒有修成整點；與舊食記不同，未向店家確認。"
+          },
+          "prices": {
+            "value": [
+              {
+                "itemName": "王子綜合起司馬鈴薯",
+                "currency": "TWD",
+                "amount": 100,
+                "unit": "份",
+                "channel": "in_store"
+              }
+            ],
+            "evidenceState": "published_source",
+            "sourceRefs": [
+              "src-web-20261218-prince-tenjo"
+            ],
+            "observedOn": null,
+            "reviewAfter": "2026-03-17",
+            "checkedOn": "2026-12-18",
+            "sourcePublishedOn": "2026-02-15",
+            "coverage": "price_examples",
+            "notes": "只採基河路1號食記明確品項；80–100區間未拆成未確認的個別口味價。"
+          },
+          "paymentMethods": {
+            "value": [
+              "cash"
+            ],
+            "evidenceState": "published_source",
+            "sourceRefs": [
+              "src-maps-20261218-slm-p0013"
+            ],
+            "observedOn": null,
+            "reviewAfter": null,
+            "checkedOn": "2026-12-18",
+            "sourcePublishedOn": null,
+            "coverage": "reported_cash_only",
+            "notes": "Google 地圖簡介明列「只收現金」；記為平台刊載，未向店家確認；未列出電子支付品牌。"
+          },
+          "regularClosures": {
+            "value": null,
+            "evidenceState": "unknown",
+            "sourceRefs": [],
+            "observedOn": null,
+            "reviewAfter": null
+          }
+        },
+        "googlePlaceId": {
+          "value": null,
+          "evidenceState": "unknown",
+          "sourceRefs": [],
+          "observedOn": null,
+          "reviewAfter": null
+        }
+      }
+    },
+    {
+      "eventId": "evt-maps-20261218-slm-p0014",
+      "previousSha256": "319ad71c375fa57a45f1e1602e34d07ab0d37ba096e8bb64274848928f864c71",
+      "resultSha256": "363267b386290a54a07eb3ff632315fe436c58b4903c44275d20740d9c14ec62",
+      "before": {
+        "snapshotOrigin": "outputs/shilin-business-research-20261218/catalog/v1/places.json",
+        "fields": {
+          "openingHours": {
+            "value": {
+              "timeZone": "Asia/Taipei",
+              "weekly": [
+                {
+                  "dayOfWeek": 1,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "13:00",
+                      "closes": "21:00",
+                      "endsNextDay": false
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 2,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "13:00",
+                      "closes": "21:00",
+                      "endsNextDay": false
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 3,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "13:00",
+                      "closes": "21:00",
+                      "endsNextDay": false
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 4,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "13:00",
+                      "closes": "21:00",
+                      "endsNextDay": false
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 5,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "13:00",
+                      "closes": "21:00",
+                      "endsNextDay": false
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 6,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "13:00",
+                      "closes": "21:00",
+                      "endsNextDay": false
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 7,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "13:00",
+                      "closes": "21:00",
+                      "endsNextDay": false
+                    }
+                  ]
+                }
+              ],
+              "exceptions": [],
+              "unknownDays": []
+            },
+            "evidenceState": "published_source",
+            "sourceRefs": [
+              "src-web-20261218-flower-mirror",
+              "src-web-20261218-flower-wanteat"
+            ],
+            "observedOn": null,
+            "reviewAfter": "2026-10-01",
+            "checkedOn": "2026-12-18",
+            "sourcePublishedOn": "2026-09-17",
+            "coverage": "complete_schedule",
+            "notes": "13–21為2026-09-17轉載商家貼文列示例行時間；不定休，不能據例行時間保證某天營業。官方Facebook本次未成功直接開啟。"
+          },
+          "prices": {
+            "value": [
+              {
+                "itemName": "宇治金時雪",
+                "currency": "TWD",
+                "amount": 200,
+                "unit": "份",
+                "channel": "in_store",
+                "validFrom": "2026-03-20"
+              },
+              {
+                "itemName": "宇治金時雪霜",
+                "currency": "TWD",
+                "amount": 220,
+                "unit": "份",
+                "channel": "in_store",
+                "validFrom": "2026-03-20"
+              }
+            ],
+            "evidenceState": "published_source",
+            "sourceRefs": [
+              "src-web-20261218-flower-mirror"
+            ],
+            "observedOn": null,
+            "reviewAfter": "2026-04-17",
+            "checkedOn": "2026-12-18",
+            "sourcePublishedOn": "2026-03-18",
+            "coverage": "price_examples",
+            "notes": "保存轉載的商家調價公告：自2026-03-20生效；不是官方原貼文直接確認，不採調價前160／180元。"
+          },
+          "paymentMethods": {
+            "value": null,
+            "evidenceState": "unknown",
+            "sourceRefs": [],
+            "observedOn": null,
+            "reviewAfter": null
+          },
+          "regularClosures": null
+        },
+        "googlePlaceId": {
+          "value": null,
+          "evidenceState": "unknown",
+          "sourceRefs": [],
+          "observedOn": null,
+          "reviewAfter": null
+        }
+      },
+      "after": {
+        "snapshotOrigin": "current validated catalog",
+        "fields": {
+          "openingHours": {
+            "value": {
+              "timeZone": "Asia/Taipei",
+              "weekly": [
+                {
+                  "dayOfWeek": 1,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "13:30",
+                      "closes": "21:00",
+                      "endsNextDay": false
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 2,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "13:30",
+                      "closes": "21:00",
+                      "endsNextDay": false
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 3,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "13:30",
+                      "closes": "21:00",
+                      "endsNextDay": false
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 4,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "13:30",
+                      "closes": "21:00",
+                      "endsNextDay": false
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 5,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "13:30",
+                      "closes": "21:00",
+                      "endsNextDay": false
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 6,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "13:00",
+                      "closes": "21:00",
+                      "endsNextDay": false
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 7,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "13:00",
+                      "closes": "21:00",
+                      "endsNextDay": false
+                    }
+                  ]
+                }
+              ],
+              "exceptions": [],
+              "unknownDays": []
+            },
+            "evidenceState": "published_source",
+            "sourceRefs": [
+              "src-maps-20261218-slm-p0014"
+            ],
+            "observedOn": null,
+            "reviewAfter": null,
+            "checkedOn": "2026-12-18",
+            "sourcePublishedOn": null,
+            "coverage": "complete_schedule",
+            "notes": "Google 地圖刊載的一般時段，並非已確認每天都營業或今日會開門。固定公休另列，未找到可採用的官方公告即維持未知。 與先前商家貼文轉載13:00開店不同；目前地圖分平日13:30／週末13:00，實際變更生效日未知。"
+          },
+          "prices": {
+            "value": [
+              {
+                "itemName": "宇治金時雪",
+                "currency": "TWD",
+                "amount": 200,
+                "unit": "份",
+                "channel": "in_store",
+                "validFrom": "2026-03-20"
+              },
+              {
+                "itemName": "宇治金時雪霜",
+                "currency": "TWD",
+                "amount": 220,
+                "unit": "份",
+                "channel": "in_store",
+                "validFrom": "2026-03-20"
+              }
+            ],
+            "evidenceState": "published_source",
+            "sourceRefs": [
+              "src-web-20261218-flower-mirror"
+            ],
+            "observedOn": null,
+            "reviewAfter": "2026-04-17",
+            "checkedOn": "2026-12-18",
+            "sourcePublishedOn": "2026-03-18",
+            "coverage": "price_examples",
+            "notes": "保存轉載的商家調價公告：自2026-03-20生效；不是官方原貼文直接確認，不採調價前160／180元。"
+          },
+          "paymentMethods": {
+            "value": [
+              "cash"
+            ],
+            "evidenceState": "published_source",
+            "sourceRefs": [
+              "src-maps-20261218-slm-p0014"
+            ],
+            "observedOn": null,
+            "reviewAfter": null,
+            "checkedOn": "2026-12-18",
+            "sourcePublishedOn": null,
+            "coverage": "reported_cash_only",
+            "notes": "Google 地圖簡介明列「只收現金」；記為平台刊載，未向店家確認；未列出電子支付品牌。"
+          },
+          "regularClosures": {
+            "value": null,
+            "evidenceState": "unknown",
+            "sourceRefs": [],
+            "observedOn": null,
+            "reviewAfter": null
+          }
+        },
+        "googlePlaceId": {
+          "value": null,
+          "evidenceState": "unknown",
+          "sourceRefs": [],
+          "observedOn": null,
+          "reviewAfter": null
+        }
+      }
+    },
+    {
+      "eventId": "evt-maps-20261218-slm-p0015",
+      "previousSha256": "5c669730d49bfb3faa266a61c9181e06d439f4ded38ed36d2767e01db7f57b9e",
+      "resultSha256": "711200009997f44a906270cfbbf034255efa7d796a9eb4a973ccac5481c785f7",
+      "before": {
+        "snapshotOrigin": "outputs/shilin-business-research-20261218/catalog/v1/places.json",
+        "fields": {
+          "openingHours": {
+            "value": null,
+            "evidenceState": "unknown",
+            "sourceRefs": [],
+            "observedOn": null,
+            "reviewAfter": null
+          },
+          "prices": {
+            "value": null,
+            "evidenceState": "unknown",
+            "sourceRefs": [],
+            "observedOn": null,
+            "reviewAfter": null
+          },
+          "paymentMethods": {
+            "value": [
+              "cash"
+            ],
+            "evidenceState": "published_source",
+            "sourceRefs": [
+              "src-web-20261218-deng-openrice"
+            ],
+            "observedOn": null,
+            "reviewAfter": null,
+            "checkedOn": "2026-12-18",
+            "sourcePublishedOn": null,
+            "coverage": "known_methods_only",
+            "notes": "列表付款欄列現金；Uber Eats線上付款不代表門市接受相同支付方式。"
+          },
+          "regularClosures": null
+        },
+        "googlePlaceId": {
+          "value": null,
+          "evidenceState": "unknown",
+          "sourceRefs": [],
+          "observedOn": null,
+          "reviewAfter": null
+        }
+      },
+      "after": {
+        "snapshotOrigin": "current validated catalog",
+        "fields": {
+          "openingHours": {
+            "value": {
+              "timeZone": "Asia/Taipei",
+              "weekly": [
+                {
+                  "dayOfWeek": 1,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "16:00",
+                      "closes": "22:00",
+                      "endsNextDay": false
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 3,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "16:00",
+                      "closes": "22:00",
+                      "endsNextDay": false
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 4,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "16:00",
+                      "closes": "22:00",
+                      "endsNextDay": false
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 5,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "16:00",
+                      "closes": "23:00",
+                      "endsNextDay": false
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 6,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "16:00",
+                      "closes": "23:00",
+                      "endsNextDay": false
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 7,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "16:00",
+                      "closes": "22:00",
+                      "endsNextDay": false
+                    }
+                  ]
+                }
+              ],
+              "exceptions": [],
+              "unknownDays": [
+                2
+              ]
+            },
+            "evidenceState": "published_source",
+            "sourceRefs": [
+              "src-maps-20261218-slm-p0015"
+            ],
+            "observedOn": null,
+            "reviewAfter": null,
+            "checkedOn": "2026-12-18",
+            "sourcePublishedOn": null,
+            "coverage": "partial_schedule",
+            "notes": "Google 地圖刊載的一般時段，並非已確認每天都營業或今日會開門。固定公休另列，未找到可採用的官方公告即維持未知。 地圖顯示「休息」的週二未轉成固定公休，該日時段未知。"
+          },
+          "prices": {
+            "value": null,
+            "evidenceState": "unknown",
+            "sourceRefs": [],
+            "observedOn": null,
+            "reviewAfter": null
+          },
+          "paymentMethods": {
+            "value": [
+              "cash"
+            ],
+            "evidenceState": "published_source",
+            "sourceRefs": [
+              "src-maps-20261218-slm-p0015"
+            ],
+            "observedOn": null,
+            "reviewAfter": null,
+            "checkedOn": "2026-12-18",
+            "sourcePublishedOn": null,
+            "coverage": "reported_cash_only",
+            "notes": "Google 地圖簡介明列「只收現金」；記為平台刊載，未向店家確認；未列出電子支付品牌。"
+          },
+          "regularClosures": {
+            "value": null,
+            "evidenceState": "unknown",
+            "sourceRefs": [],
+            "observedOn": null,
+            "reviewAfter": null
+          }
+        },
+        "googlePlaceId": {
+          "value": null,
+          "evidenceState": "unknown",
+          "sourceRefs": [],
+          "observedOn": null,
+          "reviewAfter": null
+        }
+      }
+    },
+    {
+      "eventId": "evt-branch-id-20261221-slm-p0001",
+      "previousSha256": "7f6f980785ab3306943603a15c70b99035cab80322cedc64a9ea0a1204c63518",
+      "resultSha256": "f1e24d2136fd0ed191b4c3fc5569d25f4dec7c4576dc7721aae4111dbb536f84",
+      "before": {
+        "snapshotOrigin": "outputs/shilin-google-maps-review-20261218/catalog/v1/places.json",
+        "fields": {
+          "openingHours": {
+            "value": {
+              "timeZone": "Asia/Taipei",
+              "weekly": [
+                {
+                  "dayOfWeek": 1,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "15:30",
+                      "closes": "23:30",
+                      "endsNextDay": false
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 2,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "15:30",
+                      "closes": "23:30",
+                      "endsNextDay": false
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 3,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "15:30",
+                      "closes": "23:30",
+                      "endsNextDay": false
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 4,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "15:30",
+                      "closes": "23:30",
+                      "endsNextDay": false
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 5,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "15:30",
+                      "closes": "23:30",
+                      "endsNextDay": false
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 6,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "15:30",
+                      "closes": "23:30",
+                      "endsNextDay": false
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 7,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "15:30",
+                      "closes": "23:30",
+                      "endsNextDay": false
+                    }
+                  ]
+                }
+              ],
+              "exceptions": [],
+              "unknownDays": []
+            },
+            "evidenceState": "published_source",
+            "sourceRefs": [
+              "src-maps-20261218-slm-p0001"
+            ],
+            "observedOn": null,
+            "reviewAfter": null,
+            "checkedOn": "2026-12-18",
+            "sourcePublishedOn": null,
+            "coverage": "complete_schedule",
+            "notes": "Google 地圖刊載的一般時段，並非已確認每天都營業或今日會開門。固定公休另列，未找到可採用的官方公告即維持未知。"
+          },
+          "prices": {
+            "value": [
+              {
+                "itemName": "綜合麵線（小）",
+                "currency": "TWD",
+                "amount": 60,
+                "unit": "碗",
+                "channel": "in_store"
+              },
+              {
+                "itemName": "綜合麵線（大）",
+                "currency": "TWD",
+                "amount": 70,
+                "unit": "碗",
+                "channel": "in_store"
+              }
+            ],
+            "evidenceState": "published_source",
+            "sourceRefs": [
+              "src-maps-20261218-ahui-menu-photo"
+            ],
+            "observedOn": null,
+            "reviewAfter": null,
+            "checkedOn": "2026-12-18",
+            "sourcePublishedOn": null,
+            "coverage": "price_examples",
+            "notes": "Google 地圖菜單相簿第2張標「2026年3月」，價牌小60／大70。與2026年小60食記一致，另一40元文章仍保留於歷史查閱。照片標示月份不是可確認的拍攝日，現價仍須以店家公告為準。"
+          },
+          "paymentMethods": {
+            "value": [
+              "cash"
+            ],
+            "evidenceState": "published_source",
+            "sourceRefs": [
+              "src-maps-20261218-slm-p0001"
+            ],
+            "observedOn": null,
+            "reviewAfter": null,
+            "checkedOn": "2026-12-18",
+            "sourcePublishedOn": null,
+            "coverage": "known_methods_only",
+            "notes": "Google 地圖列只收現金，但政府及部分食記提及電子支付，排他性說法仍有歧異；只填已支持的現金，不填現金限定或未確認的支付品牌。"
+          },
+          "regularClosures": {
+            "value": null,
+            "evidenceState": "unknown",
+            "sourceRefs": [],
+            "observedOn": null,
+            "reviewAfter": null
+          }
+        },
+        "googlePlaceId": {
+          "value": null,
+          "evidenceState": "unknown",
+          "sourceRefs": [],
+          "observedOn": null,
+          "reviewAfter": null
+        }
+      },
+      "after": {
+        "snapshotOrigin": "current validated catalog",
+        "fields": {
+          "openingHours": {
+            "value": {
+              "timeZone": "Asia/Taipei",
+              "weekly": [
+                {
+                  "dayOfWeek": 1,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "15:30",
+                      "closes": "23:30",
+                      "endsNextDay": false
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 2,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "15:30",
+                      "closes": "23:30",
+                      "endsNextDay": false
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 3,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "15:30",
+                      "closes": "23:30",
+                      "endsNextDay": false
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 4,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "15:30",
+                      "closes": "23:30",
+                      "endsNextDay": false
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 5,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "15:30",
+                      "closes": "23:30",
+                      "endsNextDay": false
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 6,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "15:30",
+                      "closes": "23:30",
+                      "endsNextDay": false
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 7,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "15:30",
+                      "closes": "23:30",
+                      "endsNextDay": false
+                    }
+                  ]
+                }
+              ],
+              "exceptions": [],
+              "unknownDays": []
+            },
+            "evidenceState": "published_source",
+            "sourceRefs": [
+              "src-maps-20261218-slm-p0001"
+            ],
+            "observedOn": null,
+            "reviewAfter": null,
+            "checkedOn": "2026-12-18",
+            "sourcePublishedOn": null,
+            "coverage": "complete_schedule",
+            "notes": "Google 地圖刊載的一般時段，並非已確認每天都營業或今日會開門。固定公休另列，未找到可採用的官方公告即維持未知。"
+          },
+          "prices": {
+            "value": [
+              {
+                "itemName": "綜合麵線（小）",
+                "currency": "TWD",
+                "amount": 60,
+                "unit": "碗",
+                "channel": "in_store"
+              },
+              {
+                "itemName": "綜合麵線（大）",
+                "currency": "TWD",
+                "amount": 70,
+                "unit": "碗",
+                "channel": "in_store"
+              }
+            ],
+            "evidenceState": "published_source",
+            "sourceRefs": [
+              "src-maps-20261218-ahui-menu-photo"
+            ],
+            "observedOn": null,
+            "reviewAfter": null,
+            "checkedOn": "2026-12-18",
+            "sourcePublishedOn": null,
+            "coverage": "price_examples",
+            "notes": "Google 地圖菜單相簿第2張標「2026年3月」，價牌小60／大70。與2026年小60食記一致，另一40元文章仍保留於歷史查閱。照片標示月份不是可確認的拍攝日，現價仍須以店家公告為準。"
+          },
+          "paymentMethods": {
+            "value": [
+              "cash"
+            ],
+            "evidenceState": "published_source",
+            "sourceRefs": [
+              "src-maps-20261218-slm-p0001"
+            ],
+            "observedOn": null,
+            "reviewAfter": null,
+            "checkedOn": "2026-12-18",
+            "sourcePublishedOn": null,
+            "coverage": "known_methods_only",
+            "notes": "Google 地圖列只收現金，但政府及部分食記提及電子支付，排他性說法仍有歧異；只填已支持的現金，不填現金限定或未確認的支付品牌。"
+          },
+          "regularClosures": {
+            "value": null,
+            "evidenceState": "unknown",
+            "sourceRefs": [],
+            "observedOn": null,
+            "reviewAfter": null
+          }
+        },
+        "googlePlaceId": {
+          "value": "ChIJ7eHIpLquQjQRA7-Zdc5fy7w",
+          "evidenceState": "published_source",
+          "sourceRefs": [
+            "src-reviewed-identifier-slm-p0001-20261218"
+          ],
+          "observedOn": null,
+          "reviewAfter": null,
+          "checkedOn": "2026-12-18",
+          "sourcePublishedOn": null
+        }
+      }
+    },
+    {
+      "eventId": "evt-branch-id-20261221-slm-p0010",
+      "previousSha256": "a9ada05abe38bee3145e7df173a64da46c0e870a45c2aa929d5f5434f7868481",
+      "resultSha256": "947f264af001c7a974ac9aee61d540218f73a1acb5c291bd74513beb01d8195b",
+      "before": {
+        "snapshotOrigin": "outputs/shilin-google-maps-review-20261218/catalog/v1/places.json",
+        "fields": {
+          "openingHours": {
+            "value": {
+              "timeZone": "Asia/Taipei",
+              "weekly": [
+                {
+                  "dayOfWeek": 1,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "14:00",
+                      "closes": "00:00",
+                      "endsNextDay": true
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 2,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "14:00",
+                      "closes": "00:00",
+                      "endsNextDay": true
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 3,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "14:00",
+                      "closes": "00:00",
+                      "endsNextDay": true
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 4,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "14:00",
+                      "closes": "00:00",
+                      "endsNextDay": true
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 5,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "14:00",
+                      "closes": "00:00",
+                      "endsNextDay": true
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 6,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "14:00",
+                      "closes": "00:00",
+                      "endsNextDay": true
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 7,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "14:00",
+                      "closes": "00:00",
+                      "endsNextDay": true
+                    }
+                  ]
+                }
+              ],
+              "exceptions": [],
+              "unknownDays": []
+            },
+            "evidenceState": "published_source",
+            "sourceRefs": [
+              "src-maps-20261218-slm-p0010"
+            ],
+            "observedOn": null,
+            "reviewAfter": null,
+            "checkedOn": "2026-12-18",
+            "sourcePublishedOn": null,
+            "coverage": "complete_schedule",
+            "notes": "Google 地圖刊載的一般時段，並非已確認每天都營業或今日會開門。固定公休另列，未找到可採用的官方公告即維持未知。"
+          },
+          "prices": {
+            "value": null,
+            "evidenceState": "unknown",
+            "sourceRefs": [],
+            "observedOn": null,
+            "reviewAfter": null
+          },
+          "paymentMethods": {
+            "value": null,
+            "evidenceState": "unknown",
+            "sourceRefs": [],
+            "observedOn": null,
+            "reviewAfter": null
+          },
+          "regularClosures": {
+            "value": null,
+            "evidenceState": "unknown",
+            "sourceRefs": [],
+            "observedOn": null,
+            "reviewAfter": null
+          }
+        },
+        "googlePlaceId": {
+          "value": null,
+          "evidenceState": "unknown",
+          "sourceRefs": [],
+          "observedOn": null,
+          "reviewAfter": null
+        }
+      },
+      "after": {
+        "snapshotOrigin": "current validated catalog",
+        "fields": {
+          "openingHours": {
+            "value": {
+              "timeZone": "Asia/Taipei",
+              "weekly": [
+                {
+                  "dayOfWeek": 1,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "14:00",
+                      "closes": "00:00",
+                      "endsNextDay": true
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 2,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "14:00",
+                      "closes": "00:00",
+                      "endsNextDay": true
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 3,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "14:00",
+                      "closes": "00:00",
+                      "endsNextDay": true
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 4,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "14:00",
+                      "closes": "00:00",
+                      "endsNextDay": true
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 5,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "14:00",
+                      "closes": "00:00",
+                      "endsNextDay": true
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 6,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "14:00",
+                      "closes": "00:00",
+                      "endsNextDay": true
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 7,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "14:00",
+                      "closes": "00:00",
+                      "endsNextDay": true
+                    }
+                  ]
+                }
+              ],
+              "exceptions": [],
+              "unknownDays": []
+            },
+            "evidenceState": "published_source",
+            "sourceRefs": [
+              "src-maps-20261218-slm-p0010"
+            ],
+            "observedOn": null,
+            "reviewAfter": null,
+            "checkedOn": "2026-12-18",
+            "sourcePublishedOn": null,
+            "coverage": "complete_schedule",
+            "notes": "Google 地圖刊載的一般時段，並非已確認每天都營業或今日會開門。固定公休另列，未找到可採用的官方公告即維持未知。"
+          },
+          "prices": {
+            "value": null,
+            "evidenceState": "unknown",
+            "sourceRefs": [],
+            "observedOn": null,
+            "reviewAfter": null
+          },
+          "paymentMethods": {
+            "value": null,
+            "evidenceState": "unknown",
+            "sourceRefs": [],
+            "observedOn": null,
+            "reviewAfter": null
+          },
+          "regularClosures": {
+            "value": null,
+            "evidenceState": "unknown",
+            "sourceRefs": [],
+            "observedOn": null,
+            "reviewAfter": null
+          }
+        },
+        "googlePlaceId": {
+          "value": "ChIJt7Z7iLquQjQRNTa4Q9T43IE",
+          "evidenceState": "published_source",
+          "sourceRefs": [
+            "src-reviewed-identifier-slm-p0010-20261218"
+          ],
+          "observedOn": null,
+          "reviewAfter": null,
+          "checkedOn": "2026-12-18",
+          "sourcePublishedOn": null
+        }
+      }
+    },
+    {
+      "eventId": "evt-branch-id-20261221-slm-p0013",
+      "previousSha256": "a7b83479713d03ac44ede3849d147b1acc7ff1316df839046951a9abebe9a7a9",
+      "resultSha256": "20bf66f43e542c34dd10d3ebe77c4aedbe5afe17934530d1ce8529738793b6ee",
+      "before": {
+        "snapshotOrigin": "outputs/shilin-google-maps-review-20261218/catalog/v1/places.json",
+        "fields": {
+          "openingHours": {
+            "value": {
+              "timeZone": "Asia/Taipei",
+              "weekly": [
+                {
+                  "dayOfWeek": 1,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "16:00",
+                      "closes": "00:00",
+                      "endsNextDay": true
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 2,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "16:00",
+                      "closes": "00:00",
+                      "endsNextDay": true
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 3,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "16:00",
+                      "closes": "00:00",
+                      "endsNextDay": true
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 4,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "16:00",
+                      "closes": "00:00",
+                      "endsNextDay": true
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 5,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "16:00",
+                      "closes": "01:00",
+                      "endsNextDay": true
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 6,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "16:00",
+                      "closes": "01:00",
+                      "endsNextDay": true
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 7,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "15:40",
+                      "closes": "00:30",
+                      "endsNextDay": true
+                    }
+                  ]
+                }
+              ],
+              "exceptions": [],
+              "unknownDays": []
+            },
+            "evidenceState": "published_source",
+            "sourceRefs": [
+              "src-maps-20261218-slm-p0013"
+            ],
+            "observedOn": null,
+            "reviewAfter": null,
+            "checkedOn": "2026-12-18",
+            "sourcePublishedOn": null,
+            "coverage": "complete_schedule",
+            "notes": "Google 地圖刊載的一般時段，並非已確認每天都營業或今日會開門。固定公休另列，未找到可採用的官方公告即維持未知。 週日15:40–翌日00:30為地圖原列時段，沒有修成整點；與舊食記不同，未向店家確認。"
+          },
+          "prices": {
+            "value": [
+              {
+                "itemName": "王子綜合起司馬鈴薯",
+                "currency": "TWD",
+                "amount": 100,
+                "unit": "份",
+                "channel": "in_store"
+              }
+            ],
+            "evidenceState": "published_source",
+            "sourceRefs": [
+              "src-web-20261218-prince-tenjo"
+            ],
+            "observedOn": null,
+            "reviewAfter": "2026-03-17",
+            "checkedOn": "2026-12-18",
+            "sourcePublishedOn": "2026-02-15",
+            "coverage": "price_examples",
+            "notes": "只採基河路1號食記明確品項；80–100區間未拆成未確認的個別口味價。"
+          },
+          "paymentMethods": {
+            "value": [
+              "cash"
+            ],
+            "evidenceState": "published_source",
+            "sourceRefs": [
+              "src-maps-20261218-slm-p0013"
+            ],
+            "observedOn": null,
+            "reviewAfter": null,
+            "checkedOn": "2026-12-18",
+            "sourcePublishedOn": null,
+            "coverage": "reported_cash_only",
+            "notes": "Google 地圖簡介明列「只收現金」；記為平台刊載，未向店家確認；未列出電子支付品牌。"
+          },
+          "regularClosures": {
+            "value": null,
+            "evidenceState": "unknown",
+            "sourceRefs": [],
+            "observedOn": null,
+            "reviewAfter": null
+          }
+        },
+        "googlePlaceId": {
+          "value": null,
+          "evidenceState": "unknown",
+          "sourceRefs": [],
+          "observedOn": null,
+          "reviewAfter": null
+        }
+      },
+      "after": {
+        "snapshotOrigin": "current validated catalog",
+        "fields": {
+          "openingHours": {
+            "value": {
+              "timeZone": "Asia/Taipei",
+              "weekly": [
+                {
+                  "dayOfWeek": 1,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "16:00",
+                      "closes": "00:00",
+                      "endsNextDay": true
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 2,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "16:00",
+                      "closes": "00:00",
+                      "endsNextDay": true
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 3,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "16:00",
+                      "closes": "00:00",
+                      "endsNextDay": true
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 4,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "16:00",
+                      "closes": "00:00",
+                      "endsNextDay": true
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 5,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "16:00",
+                      "closes": "01:00",
+                      "endsNextDay": true
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 6,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "16:00",
+                      "closes": "01:00",
+                      "endsNextDay": true
+                    }
+                  ]
+                },
+                {
+                  "dayOfWeek": 7,
+                  "closed": false,
+                  "intervals": [
+                    {
+                      "opens": "15:40",
+                      "closes": "00:30",
+                      "endsNextDay": true
+                    }
+                  ]
+                }
+              ],
+              "exceptions": [],
+              "unknownDays": []
+            },
+            "evidenceState": "published_source",
+            "sourceRefs": [
+              "src-maps-20261218-slm-p0013"
+            ],
+            "observedOn": null,
+            "reviewAfter": null,
+            "checkedOn": "2026-12-18",
+            "sourcePublishedOn": null,
+            "coverage": "complete_schedule",
+            "notes": "Google 地圖刊載的一般時段，並非已確認每天都營業或今日會開門。固定公休另列，未找到可採用的官方公告即維持未知。 週日15:40–翌日00:30為地圖原列時段，沒有修成整點；與舊食記不同，未向店家確認。"
+          },
+          "prices": {
+            "value": [
+              {
+                "itemName": "王子綜合起司馬鈴薯",
+                "currency": "TWD",
+                "amount": 100,
+                "unit": "份",
+                "channel": "in_store"
+              }
+            ],
+            "evidenceState": "published_source",
+            "sourceRefs": [
+              "src-web-20261218-prince-tenjo"
+            ],
+            "observedOn": null,
+            "reviewAfter": "2026-03-17",
+            "checkedOn": "2026-12-18",
+            "sourcePublishedOn": "2026-02-15",
+            "coverage": "price_examples",
+            "notes": "只採基河路1號食記明確品項；80–100區間未拆成未確認的個別口味價。"
+          },
+          "paymentMethods": {
+            "value": [
+              "cash"
+            ],
+            "evidenceState": "published_source",
+            "sourceRefs": [
+              "src-maps-20261218-slm-p0013"
+            ],
+            "observedOn": null,
+            "reviewAfter": null,
+            "checkedOn": "2026-12-18",
+            "sourcePublishedOn": null,
+            "coverage": "reported_cash_only",
+            "notes": "Google 地圖簡介明列「只收現金」；記為平台刊載，未向店家確認；未列出電子支付品牌。"
+          },
+          "regularClosures": {
+            "value": null,
+            "evidenceState": "unknown",
+            "sourceRefs": [],
+            "observedOn": null,
+            "reviewAfter": null
+          }
+        },
+        "googlePlaceId": {
+          "value": "ChIJRWVo-K-uQjQR7BzO1JBMPKI",
+          "evidenceState": "published_source",
+          "sourceRefs": [
+            "src-reviewed-identifier-slm-p0013-20261218"
+          ],
+          "observedOn": null,
+          "reviewAfter": null,
+          "checkedOn": "2026-12-18",
+          "sourcePublishedOn": null
+        }
+      }
+    }
+  ]
+}

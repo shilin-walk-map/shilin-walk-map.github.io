@@ -198,14 +198,18 @@
       "reviewAfter": null
     },
     "navigation": {
-      "google": "https://www.google.com/maps/dir/?api=1&destination=%E5%A3%AB%E6%9E%97%E5%BB%9F%E5%8F%A3%E9%98%BF%E8%BC%9D%E9%BA%B5%E7%B7%9A+%E8%87%BA%E5%8C%97%E5%B8%82%E5%A3%AB%E6%9E%97%E5%8D%80%E5%A4%A7%E5%8D%97%E8%B7%AF52%E8%99%9F&travelmode=walking&dir_action=navigate",
+      "google": "https://www.google.com/maps/dir/?api=1&destination=%E5%A3%AB%E6%9E%97%E5%BB%9F%E5%8F%A3%E9%98%BF%E8%BC%9D%E9%BA%B5%E7%B7%9A+%E8%87%BA%E5%8C%97%E5%B8%82%E5%A3%AB%E6%9E%97%E5%8D%80%E5%A4%A7%E5%8D%97%E8%B7%AF52%E8%99%9F&travelmode=walking&dir_action=navigate&destination_place_id=ChIJ7eHIpLquQjQRA7-Zdc5fy7w",
       "apple": "https://maps.apple.com/directions?destination=%E5%A3%AB%E6%9E%97%E5%BB%9F%E5%8F%A3%E9%98%BF%E8%BC%9D%E9%BA%B5%E7%B7%9A+%E8%87%BA%E5%8C%97%E5%B8%82%E5%A3%AB%E6%9E%97%E5%8D%80%E5%A4%A7%E5%8D%97%E8%B7%AF52%E8%99%9F&mode=walking",
       "googlePlaceId": {
-        "value": null,
-        "evidenceState": "unknown",
-        "sourceRefs": [],
+        "value": "ChIJ7eHIpLquQjQRA7-Zdc5fy7w",
+        "evidenceState": "published_source",
+        "sourceRefs": [
+          "src-reviewed-identifier-slm-p0001-20261218"
+        ],
         "observedOn": null,
-        "reviewAfter": null
+        "reviewAfter": null,
+        "checkedOn": "2026-12-18",
+        "sourcePublishedOn": null
       },
       "targetLabel": "士林廟口阿輝麵線",
       "liveListingVerified": false
@@ -213,7 +217,7 @@
     "relationships": {
       "operatorConnection": "not_assessed"
     },
-    "recordUpdatedOn": "2026-12-18",
+    "recordUpdatedOn": "2026-12-21",
     "researchCheckedOn": "2026-12-18",
     "regularClosures": {
       "value": null,
@@ -2107,14 +2111,18 @@
       "reviewAfter": null
     },
     "navigation": {
-      "google": "https://www.google.com/maps/dir/?api=1&destination=%E5%A3%AB%E6%9E%97%E7%8E%8B%E8%A8%98%E9%9D%92%E8%9B%99%E4%B8%8B%E8%9B%8B%E5%A4%A7%E5%8D%97%E4%BA%8C%E5%BA%97+%E8%87%BA%E5%8C%97%E5%B8%82%E5%A3%AB%E6%9E%97%E5%8D%80%E5%A4%A7%E5%8D%97%E8%B7%AF136%E8%99%9F&travelmode=walking&dir_action=navigate",
+      "google": "https://www.google.com/maps/dir/?api=1&destination=%E5%A3%AB%E6%9E%97%E7%8E%8B%E8%A8%98%E9%9D%92%E8%9B%99%E4%B8%8B%E8%9B%8B%E5%A4%A7%E5%8D%97%E4%BA%8C%E5%BA%97+%E8%87%BA%E5%8C%97%E5%B8%82%E5%A3%AB%E6%9E%97%E5%8D%80%E5%A4%A7%E5%8D%97%E8%B7%AF136%E8%99%9F&travelmode=walking&dir_action=navigate&destination_place_id=ChIJt7Z7iLquQjQRNTa4Q9T43IE",
       "apple": "https://maps.apple.com/directions?destination=%E5%A3%AB%E6%9E%97%E7%8E%8B%E8%A8%98%E9%9D%92%E8%9B%99%E4%B8%8B%E8%9B%8B%E5%A4%A7%E5%8D%97%E4%BA%8C%E5%BA%97+%E8%87%BA%E5%8C%97%E5%B8%82%E5%A3%AB%E6%9E%97%E5%8D%80%E5%A4%A7%E5%8D%97%E8%B7%AF136%E8%99%9F&mode=walking",
       "googlePlaceId": {
-        "value": null,
-        "evidenceState": "unknown",
-        "sourceRefs": [],
+        "value": "ChIJt7Z7iLquQjQRNTa4Q9T43IE",
+        "evidenceState": "published_source",
+        "sourceRefs": [
+          "src-reviewed-identifier-slm-p0010-20261218"
+        ],
         "observedOn": null,
-        "reviewAfter": null
+        "reviewAfter": null,
+        "checkedOn": "2026-12-18",
+        "sourcePublishedOn": null
       },
       "targetLabel": "士林王記青蛙下蛋大南二店",
       "liveListingVerified": false
@@ -2122,7 +2130,7 @@
     "relationships": {
       "operatorConnection": "not_assessed"
     },
-    "recordUpdatedOn": "2026-12-18",
+    "recordUpdatedOn": "2026-12-21",
     "researchCheckedOn": "2026-12-18",
     "regularClosures": {
       "value": null,
@@ -2774,14 +2782,18 @@
       "reviewAfter": null
     },
     "navigation": {
-      "google": "https://www.google.com/maps/dir/?api=1&destination=%E7%8E%8B%E5%AD%90%E8%B5%B7%E5%8F%B8%E9%A6%AC%E9%88%B4%E8%96%AF+%E8%87%BA%E5%8C%97%E5%B8%82%E5%A3%AB%E6%9E%97%E5%8D%80%E5%9F%BA%E6%B2%B3%E8%B7%AF1%E8%99%9F&travelmode=walking&dir_action=navigate",
+      "google": "https://www.google.com/maps/dir/?api=1&destination=%E7%8E%8B%E5%AD%90%E8%B5%B7%E5%8F%B8%E9%A6%AC%E9%88%B4%E8%96%AF+%E8%87%BA%E5%8C%97%E5%B8%82%E5%A3%AB%E6%9E%97%E5%8D%80%E5%9F%BA%E6%B2%B3%E8%B7%AF1%E8%99%9F&travelmode=walking&dir_action=navigate&destination_place_id=ChIJRWVo-K-uQjQR7BzO1JBMPKI",
       "apple": "https://maps.apple.com/directions?destination=%E7%8E%8B%E5%AD%90%E8%B5%B7%E5%8F%B8%E9%A6%AC%E9%88%B4%E8%96%AF+%E8%87%BA%E5%8C%97%E5%B8%82%E5%A3%AB%E6%9E%97%E5%8D%80%E5%9F%BA%E6%B2%B3%E8%B7%AF1%E8%99%9F&mode=walking",
       "googlePlaceId": {
-        "value": null,
-        "evidenceState": "unknown",
-        "sourceRefs": [],
+        "value": "ChIJRWVo-K-uQjQR7BzO1JBMPKI",
+        "evidenceState": "published_source",
+        "sourceRefs": [
+          "src-reviewed-identifier-slm-p0013-20261218"
+        ],
         "observedOn": null,
-        "reviewAfter": null
+        "reviewAfter": null,
+        "checkedOn": "2026-12-18",
+        "sourcePublishedOn": null
       },
       "targetLabel": "王子起司馬鈴薯",
       "liveListingVerified": false
@@ -2789,7 +2801,7 @@
     "relationships": {
       "operatorConnection": "not_assessed"
     },
-    "recordUpdatedOn": "2026-12-18",
+    "recordUpdatedOn": "2026-12-21",
     "researchCheckedOn": "2026-12-18",
     "regularClosures": {
       "value": null,

@@ -68,6 +68,7 @@ node scripts/build-business-web.mjs
 node scripts/build-discovery.mjs
 node scripts/build-visitor-answers.mjs
 node scripts/build-self-service.mjs
+node scripts/build-identity-routes.mjs
 node scripts/build-analytics.mjs
 node --test scripts/test-catalog.mjs
 ```
@@ -102,3 +103,15 @@ The visitor questions now include source-listed price examples in eight language
 Run `node scripts/audit-public-sources.mjs` when you want an anonymous HTTP availability check of currently cited food-vendor sources. It updates `data/review/source-health.json` only, not any merchant fact. HTTP success does not validate content; 404/403 does not establish a business closure. No login or private credentials are used. The most recent completed check should exist before running the self-service builder; do not relabel an old check as new by rebuilding pages.
 
 Run `scripts/build-self-service.mjs` after the visitor-answer builder and before analytics instrumentation. This adds responsive reference tables, public canonical-link copying, user-initiated native sharing, social image metadata, the machine-readable `/data/answers/index.json`, and source-health presentation. Source read dates are not changed. Social preview images reuse the existing corresponding map images; no PDF contents or third-party media license changes are made. Native sharing requires the visitor's own click and destination choice; no outreach messages are automatically sent.
+
+## Branch identity, editorial walks and readable history (2026-12-21)
+
+`/branches/`, `/walks/`, `/updates/` and seven localized versions provide branch disambiguation, three time-budget scenarios and readable edit history. The identity section is also present on each of the 120 shop pages. A permanent branch ID is independent of language or Top10 position. Co-located address records remain separate. Verified geographic coordinates and storefront descriptions are unknown; illustration pixels are never treated as latitude/longitude.
+
+Three Google Place IDs were imported from the retained 2026-12-18 name-and-address browser review, with a source and an append-only hash-linked change event for each. This import is not a fresh Maps visit, relocation, opening or current trading-status verification. Google navigation for those three records can use the recorded ID. All other identifiers remain unknown; Apple directions continue using the existing address query.
+
+The 30/60/90-minute values are visitor time budgets, not measured durations. Distances, walking time, queues, rain cover and accessibility are unknown. The short scenario uses the station/market area; classic and unhurried scenarios use the maintainer-selected existing loop, with explicitly optional landmark stops for the latter.
+
+`data/updates/values.json` retains only historical values recovered from exact record-hash matches to Git snapshots and retained data versions. The initial release recovered 18 before snapshots and 33 after snapshots. Missing prior values are not reconstructed from today's record. Public source dates stay separate from record-edit dates. `scripts/enhance-history-values.mjs` renders those snapshots; a value in historical data is not a current recommendation.
+
+Run the identity/routes builder after self-service and before analytics instrumentation. It requires the retained history values file. `scripts/prepare-branch-identifiers.mjs` is an idempotent provenance import, not a routine live recheck. Subsequent factual edits must continue the catalog change-event chain and refresh derived exports. Analytics page types `branch_identity`, `walk_plan`, and `change_log` preserve opt-in behavior. This work does not modify paper PDFs.
